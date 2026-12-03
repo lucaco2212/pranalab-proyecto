@@ -86,16 +86,15 @@
 
 .producto-visual-caja {
   position: relative;
-  background: radial-gradient(circle at center, #ffffff 0%, #f4f8f5 100%);
+  background: radial-gradient(circle at 50% 56%, rgba(232, 243, 236, 0.72) 0%, rgba(244, 249, 246, 0.3) 62%, transparent 100%);
   border-radius: 16px;
-  border: 1px solid #ebf0ec;
-  padding: 2.5rem 2rem;
+  border: 1px solid rgba(74, 124, 89, 0.08);
+  padding: 2rem 1.75rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 420px;
+  min-height: 410px;
   overflow: hidden;
-  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.02);
 
   @media (max-width: 600px) {
     min-height: 250px;
@@ -104,11 +103,12 @@
   }
 
   &__img {
+    width: 100%;
     max-height: 360px;
-    width: auto;
     object-fit: contain;
+    object-position: center;
     transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-    filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.08));
+    filter: drop-shadow(0 14px 24px rgba(47, 74, 62, 0.16));
 
     @media (max-width: 600px) {
       max-height: 220px;
@@ -263,11 +263,23 @@
 
 /* Ficha Técnica: Descripción y Contenido */
 .producto-ficha-info {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  border-top: 1px solid var(--color-gris-borde);
   padding-top: 1.75rem;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1.5px;
+    background: linear-gradient(90deg, var(--color-verde-salvia) 0%, var(--color-gris-borde) 60%, transparent 100%);
+    transform-origin: left center;
+    animation: productoLineaDibujar 0.65s cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+  }
 
   @media (max-width: 600px) {
     gap: 1.5rem;
@@ -278,6 +290,24 @@
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+  }
+
+  .producto-descripcion-bloque {
+    position: relative;
+    padding-left: 1.2rem;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0.25rem;
+      bottom: 0.25rem;
+      left: 0;
+      width: 4px;
+      border-radius: 4px;
+      background: linear-gradient(180deg, var(--color-verde-salvia) 0%, var(--color-acento) 100%);
+      transform-origin: top center;
+      animation: productoBarraCrecer 0.75s cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+    }
   }
 
   &__titulo {
@@ -308,6 +338,157 @@
       margin: 0;
     }
   }
+}
+
+/* ==========================================================================
+   COREOGRAFÍA DE ENTRADA AL DETALLE Y DESCRIPCIÓN DEL PRODUCTO
+   ========================================================================== */
+@keyframes productoEntradaSuave {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes productoEntradaLateral {
+  from {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes productoEntradaDesdeArriba {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes productoImagenZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.88) translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes productoLineaDibujar {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes productoBarraCrecer {
+  from {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes productoParrafoRevelar {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes productoSpecDeslizar {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.producto-anim-migas {
+  animation: productoEntradaDesdeArriba 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.producto-anim-tarjeta {
+  animation: productoEntradaSuave 0.6s cubic-bezier(0.16, 1, 0.3, 1) 40ms both;
+}
+
+.producto-anim-visual {
+  animation: productoEntradaSuave 0.6s cubic-bezier(0.16, 1, 0.3, 1) 80ms both;
+}
+
+.producto-anim-img {
+  animation: productoImagenZoom 0.72s cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+}
+
+.producto-anim-thumbs {
+  animation: productoEntradaSuave 0.5s cubic-bezier(0.16, 1, 0.3, 1) 200ms both;
+}
+
+.producto-anim-pastillas {
+  animation: productoEntradaSuave 0.55s cubic-bezier(0.16, 1, 0.3, 1) 260ms both;
+}
+
+.producto-anim-acciones {
+  animation: productoEntradaSuave 0.55s cubic-bezier(0.16, 1, 0.3, 1) 340ms both;
+}
+
+.producto-anim-lab {
+  animation: productoEntradaLateral 0.55s cubic-bezier(0.16, 1, 0.3, 1) 100ms both;
+}
+
+.producto-anim-titulo {
+  animation: productoEntradaLateral 0.65s cubic-bezier(0.16, 1, 0.3, 1) 160ms both;
+}
+
+.producto-anim-desc-titulo {
+  animation: productoEntradaSuave 0.55s cubic-bezier(0.16, 1, 0.3, 1) 260ms both;
+}
+
+.producto-anim-parrafo {
+  animation-name: productoParrafoRevelar;
+  animation-duration: 0.72s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+.producto-anim-specs-bloque {
+  animation: productoEntradaSuave 0.65s cubic-bezier(0.16, 1, 0.3, 1) 640ms both;
+}
+
+.producto-anim-spec {
+  animation-name: productoSpecDeslizar;
+  animation-duration: 0.52s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
 }
 
 .producto-especificaciones {

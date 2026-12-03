@@ -1,6 +1,14 @@
 <div class="layout-app">
+  @if (transicionId() > 0) {
+    @for (id of [transicionId()]; track id) {
+      <div class="barra-transicion" aria-hidden="true"></div>
+    }
+  }
   <app-header></app-header>
-  <main class="layout-app__contenido">
+  <main class="layout-app__contenido"
+        [class.layout-app__contenido--adelante]="fallbackDireccion() === 'adelante'"
+        [class.layout-app__contenido--atras]="fallbackDireccion() === 'atras'"
+        [class.layout-app__contenido--cambio]="fallbackDireccion() === 'cambio'">
     <router-outlet></router-outlet>
   </main>
   <app-footer></app-footer>

@@ -397,21 +397,136 @@ svg {
   animation: floatSubtle 4s ease-in-out infinite;
 }
 
-/* Respeta preferencias de reducción de movimiento */
-@media (prefers-reduced-motion: reduce) {
+/* ==========================================================================
+   TRANSICIONES DE PÁGINA ENTRE RUTAS (View Transitions API + Fallback)
+   ========================================================================== */
+::view-transition {
+  background: linear-gradient(155deg, #cce4dc 0%, #d8ece4 25%, #d1e5ee 52%, #ddedf4 78%, #f6fbfc 100%);
+}
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+::view-transition-group(cabecera-fija) {
+  z-index: 1000;
+  animation-duration: 0.28s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::view-transition-old(cabecera-fija),
+::view-transition-new(cabecera-fija) {
+  animation-duration: 0.22s;
+}
+
+::view-transition-group(barra-nav) {
+  z-index: 1200;
+  animation: none;
+}
+
+::view-transition-old(barra-nav),
+::view-transition-new(barra-nav) {
+  animation: none;
+}
+
+::view-transition-group(root) {
+  z-index: 1;
+}
+
+@keyframes paginaSalirIzquierda {
+  from {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-56px) scale(0.985);
+  }
+}
+
+@keyframes paginaEntrarDerecha {
+  from {
+    opacity: 0;
+    transform: translateX(64px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes paginaSalirDerecha {
+  from {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(56px) scale(0.985);
+  }
+}
+
+@keyframes paginaEntrarIzquierda {
+  from {
+    opacity: 0;
+    transform: translateX(-64px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes paginaSalirSuave {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-16px) scale(0.99);
+  }
+}
+
+@keyframes paginaEntrarSuave {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+html[data-transicion='adelante']::view-transition-old(root) {
+  animation: paginaSalirIzquierda 0.34s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+html[data-transicion='adelante']::view-transition-new(root) {
+  animation: paginaEntrarDerecha 0.48s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+html[data-transicion='atras']::view-transition-old(root) {
+  animation: paginaSalirDerecha 0.34s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+html[data-transicion='atras']::view-transition-new(root) {
+  animation: paginaEntrarIzquierda 0.48s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+html[data-transicion='cambio']::view-transition-old(root) {
+  animation: paginaSalirSuave 0.3s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+html[data-transicion='cambio']::view-transition-new(root) {
+  animation: paginaEntrarSuave 0.44s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Suaviza animaciones infinitas cuando el sistema pide reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 
-  .reveal-init {
-    opacity: 1 !important;
-    transform: none !important;
+  .efecto-flotante {
+    animation: none;
   }
 }
 

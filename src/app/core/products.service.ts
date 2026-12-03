@@ -15,7 +15,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/biotina-150mcg.jpg',
+        '/assets/images/products/biotina-150mcg.png',
         '/assets/images/products/biotina-150mcg-pack.jpg'
       ],
       composicion: 'Cada cápsula contiene Celulosa Microcristalina, Biotina (150 mcg).',
@@ -44,7 +44,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/bisglicinato-de-magnesio-400mg.jpg',
+        '/assets/images/products/bisglicinato-de-magnesio-400mg.png',
         '/assets/images/products/bisglicinato-de-magnesio-400mg-pack.jpg'
       ],
       composicion: 'Bisglicinato de Magnesio (400 mg). Cápsula: gelatina.',
@@ -74,7 +74,7 @@ export class ProductsService {
       categoria: 'Salud Ósea y Muscular',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/calciolab-calcio-vitamina-d3.jpg',
+        '/assets/images/products/calciolab-calcio-vitamina-d3.png',
         '/assets/images/products/calciolab-calcio-vitamina-d3-pack.jpg'
       ],
       composicion: 'Carbonato de Calcio, Vitamina D3 (Colecalciferol 800 UI). Cápsula: Gelatina.',
@@ -104,7 +104,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/citrato-de-magnesio-400mg.jpg',
+        '/assets/images/products/citrato-de-magnesio-400mg.png',
         '/assets/images/products/citrato-de-magnesio-400mg-pack.jpg'
       ],
       composicion: 'Citrato de Magnesio (400 mg). Cápsula: Gelatina.',
@@ -134,7 +134,7 @@ export class ProductsService {
       categoria: 'Salud Articular y Piel',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/colageno-hidrolizado-500mg.jpg',
+        '/assets/images/products/colageno-hidrolizado-500mg.png',
         '/assets/images/products/colageno-hidrolizado-500mg-pack.jpg'
       ],
       composicion: 'Colágeno Hidrolizado (500 mg). Cápsula: Gelatina.',
@@ -227,7 +227,7 @@ export class ProductsService {
       categoria: 'Salud Digestiva',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/colon-detox.jpg',
+        '/assets/images/products/colon-detox.png',
         '/assets/images/products/colon-detox-pack.jpg'
       ],
       composicion: 'Manzanilla (Matricaria chamomilla), Aloe Vera (Aloe barbadensis), Bailahuén (Haplopappus baylahuen), Almidón de maíz. Cápsula: Gelatina.',
@@ -258,7 +258,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/complejo-b-multivitaminico.jpg',
+        '/assets/images/products/complejo-b-multivitaminico.png',
         '/assets/images/products/complejo-b-multivitaminico-pack.jpg'
       ],
       composicion: 'Carbonato de Calcio, Almidón de maíz, Celulosa microcristalina, Tiamina Mononitrato (Vit. B1), Riboflavina (Vit. B2), Niacinamida (Vit. B3), Ácido Pantoténico (Vit. B5), Piridoxina (Vit. B6), Biotina (Vit. B7), Ácido Fólico (Vit. B9), Cianocobalamina (Vit. B12). Cápsula: Gelatina.',
@@ -382,7 +382,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/fat-burner.png',
+        '/assets/images/products/fat-burner-sin-fondo.png',
         '/assets/images/products/fat-burner-pack.jpg'
       ],
       composicion: 'L-Carnitina, L-Metionina, Guaraná en polvo (Paullinia cupana), Cafeína, Carbonato de Calcio, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -444,7 +444,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/l-arginina-500mg.jpg',
+        '/assets/images/products/l-arginina-500mg.png',
         '/assets/images/products/l-arginina-500mg-pack.png'
       ],
       composicion: 'L-Arginina 500 mg. Cápsula: Gelatina.',
@@ -506,7 +506,7 @@ export class ProductsService {
       categoria: 'Salud Nerviosa y Descanso',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/l-triptofano-300mg.jpg',
+        '/assets/images/products/l-triptofano-300mg.png',
         '/assets/images/products/l-triptofano-300mg-pack.jpg'
       ],
       composicion: 'L-Triptófano 300 mg. Cápsula: Gelatina.',
@@ -537,7 +537,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/magnesio-300mg.jpg',
+        '/assets/images/products/magnesio-300mg.png',
         '/assets/images/products/magnesio-300mg-pack.jpg'
       ],
       composicion: 'Carbonato de Magnesio, Carbonato de Calcio. Cápsula: Gelatina.',
@@ -568,7 +568,7 @@ export class ProductsService {
       categoria: 'Salud Cognitiva y Adaptógenos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/melena-de-leon.jpg',
+        '/assets/images/products/melena-de-leon.png',
         '/assets/images/products/melena-de-leon-pack.jpg'
       ],
       composicion: 'Extracto de Melena de León (Hericium erinaceus). Cápsula: Gelatina.',
@@ -818,7 +818,7 @@ export class ProductsService {
       categoria: 'Metabolismo y Control de Peso',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/picolinato-de-cromo-30-capsulas.jpg',
+        '/assets/images/products/picolinato-de-cromo-30-capsulas.png',
         '/assets/images/products/picolinato-de-cromo-30-capsulas-pack.jpg'
       ],
       composicion: 'Picolinato de Cromo, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -849,7 +849,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/potasio-500mg-30-capsulas.jpg',
+        '/assets/images/products/potasio-500mg-30-capsulas.png',
         '/assets/images/products/potasio-500mg-30-capsulas-pack.jpg'
       ],
       composicion: 'Citrato de Potasio, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -1007,7 +1007,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-b12-30-capsulas.jpg',
+        '/assets/images/products/vitamina-b12-30-capsulas.png',
         '/assets/images/products/vitamina-b12-30-capsulas-pack.jpg'
       ],
       composicion: 'Cianocobalamina (Vitamina B12), Almidón de Maíz, Celulosa Microcristalina, Maltodextrina. Cápsula: Gelatina.',
@@ -1163,7 +1163,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-d3-800ui-30-capsulas.jpg',
+        '/assets/images/products/vitamina-d3-800ui-30-capsulas.png',
         '/assets/images/products/vitamina-d3-800ui-30-capsulas-pack.jpg'
       ],
       composicion: 'Colecalciferol (Vitamina D3 800 UI - 20 µg), Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -1258,7 +1258,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-creatina-30-gomitas.jpg'
+        '/assets/images/products/gummies-creatina-30-gomitas.png'
       ],
       composicion: 'Creatina Monohidrato. Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural frutas tropicales, colorantes naturales.',
       presentacion: 'Frasco transparente con tapa de seguridad (30 gomitas masticables)',
@@ -1289,7 +1289,7 @@ export class ProductsService {
       categoria: 'Salud Articular y Piel',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-colageno-plus-30-gomitas.jpg'
+        '/assets/images/products/gummies-colageno-plus-30-gomitas.png'
       ],
       composicion: 'Colágeno Hidrolizado, Ácido Ascórbico (Vitamina C). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1321,7 +1321,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-biotina-plus-30-gomitas.jpg'
+        '/assets/images/products/gummies-biotina-plus-30-gomitas.png'
       ],
       composicion: 'Biotina (D-Biotina / Vitamina B7). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1353,7 +1353,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-multivitaminico-forte-probioticos-30-gomitas.jpg'
+        '/assets/images/products/gummies-multivitaminico-forte-probioticos-30-gomitas.png'
       ],
       composicion: 'Complejo vitamínico (Vitaminas A, C, D3, E, B1, B2, B3, B6, B12, Ácido Fólico, Biotina), Mezcla de cepas probióticas (Lactobacillus acidophilus, Bifidobacterium lactis). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1385,7 +1385,7 @@ export class ProductsService {
       categoria: 'Salud Cognitiva y Adaptógenos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-melena-de-leon-30-gomitas.jpg'
+        '/assets/images/products/gummies-melena-de-leon-30-gomitas.png'
       ],
       composicion: 'Extracto de Hongo Melena de León (Hericium erinaceus). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1417,7 +1417,7 @@ export class ProductsService {
       categoria: 'Metabolismo y Control de Peso',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-vinagre-manzana-30-gomitas.jpg'
+        '/assets/images/products/gummies-vinagre-manzana-30-gomitas.png'
       ],
       composicion: 'Vinagre de Sidra de Manzana en polvo (con ácido acético natural). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural manzana verde, colorantes naturales (clorofila cúprica).',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1449,7 +1449,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-vitamina-c-30-gomitas.jpg'
+        '/assets/images/products/gummies-vitamina-c-30-gomitas.png'
       ],
       composicion: 'Ácido Ascórbico (Vitamina C). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural naranja, colorantes naturales (betacaroteno / extracto de pimentón).',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',

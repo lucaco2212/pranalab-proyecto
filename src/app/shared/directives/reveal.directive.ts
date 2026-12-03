@@ -46,6 +46,14 @@ export class RevealDirective implements OnInit, OnDestroy {
       this.renderer.setStyle(element, 'transition-duration', `${this.revealDuration}ms`);
     }
 
+    // Elementos ya visibles en el primer pliegue se muestran de inmediato para que
+    // las transiciones entre páginas capturen el contenido completo sin parpadeos.
+    const rect = element.getBoundingClientRect();
+    const docTop = rect.top + window.scrollY;
+    if (docTop < window.innerHeight * 0.95) {
+      this.renderer.addClass(element, 'reveal-visible');
+    }
+
     // Check if IntersectionObserver is supported
     if ('IntersectionObserver' in window) {
       this.observer = new IntersectionObserver(

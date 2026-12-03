@@ -21,7 +21,8 @@
     border-color: rgba(74, 124, 89, 0.45);
 
     .tarjeta-producto__img {
-      transform: scale(1.06);
+      transform: translateY(-4px) scale(1.06);
+      filter: drop-shadow(0 14px 22px rgba(47, 74, 62, 0.2));
     }
 
     .tarjeta-producto__boton {
@@ -62,30 +63,32 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: radial-gradient(circle at center, #ffffff 0%, #f4f8f5 100%);
-    border: 1px solid #edf2ee;
-    padding: 1.25rem;
-    border-radius: 12px;
-    margin-bottom: 1.25rem;
-    min-height: 200px;
-    overflow: hidden;
+    background: radial-gradient(circle at 50% 56%, rgba(232, 243, 236, 0.72) 0%, rgba(244, 249, 246, 0.32) 60%, transparent 100%);
+    border: none;
+    padding: 0.9rem 1.15rem;
+    border-radius: 14px;
+    margin-bottom: 1.15rem;
+    height: 215px;
+    overflow: visible;
     position: relative;
 
     @media (max-width: 480px) {
-      min-height: 180px;
-      padding: 1rem;
+      height: 185px;
+      padding: 0.75rem;
     }
   }
 
   &__img {
-    max-height: 175px;
-    width: auto;
+    width: 100%;
+    height: 100%;
+    max-height: 188px;
     object-fit: contain;
-    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.06));
+    object-position: center;
+    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), filter 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    filter: drop-shadow(0 10px 16px rgba(47, 74, 62, 0.14));
 
     @media (max-width: 480px) {
-      max-height: 155px;
+      max-height: 160px;
     }
   }
 
@@ -244,18 +247,18 @@
     /* Imagen visual compacta sin desperdiciar altura vertical */
     &__visual {
       aspect-ratio: unset !important;
-      height: 112px !important;
-      max-height: 112px !important;
-      min-height: 112px !important;
+      height: 118px !important;
+      max-height: 118px !important;
+      min-height: 118px !important;
       padding: 0.35rem !important;
       margin-bottom: 0.35rem !important;
-      border-radius: 8px !important;
+      border-radius: 10px !important;
     }
 
     &__img {
-      max-height: 102px !important;
-      height: 102px !important;
-      width: auto !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-height: 108px !important;
       object-fit: contain !important;
       margin: 0 auto !important;
     }

@@ -39,7 +39,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       slug: this.productsService.getById(2)?.slug ?? '',
       nombre: 'Bisglicinato de Magnesio 400 mg',
       subtitulo: 'Alta biodisponibilidad y tolerancia digestiva para el confort muscular, relajación y descanso reparador.',
-      imagen: '/assets/images/products/bisglicinato-de-magnesio-400mg.jpg',
+      imagen: '/assets/images/products/bisglicinato-de-magnesio-400mg.png',
       badge: 'Minerales & Descanso'
     },
     {
@@ -71,7 +71,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       slug: this.productsService.getById(9)?.slug ?? '',
       nombre: 'Complejo B Multivitamínico',
       subtitulo: '8 vitaminas esenciales del grupo B para activar el metabolismo energético, defensas inmunes y equilibrio del sistema nervioso.',
-      imagen: '/assets/images/products/complejo-b-multivitaminico.jpg',
+      imagen: '/assets/images/products/complejo-b-multivitaminico.png',
       badge: 'Energía & Vitalidad'
     },
     {
@@ -79,7 +79,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       slug: this.productsService.getById(3)?.slug ?? '',
       nombre: 'Calciolab Vitamina D3 800 UI',
       subtitulo: 'Formulación sinérgica para el fortalecimiento óseo, dental y el correcto soporte musculoesquelético.',
-      imagen: '/assets/images/products/calciolab-calcio-vitamina-d3.jpg',
+      imagen: '/assets/images/products/calciolab-calcio-vitamina-d3.png',
       badge: 'Salud Ósea'
     }
   ];

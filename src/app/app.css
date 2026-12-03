@@ -7,3 +7,79 @@
 .layout-app__contenido {
   flex: 1 0 auto;
 }
+
+.barra-transicion {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3.5px;
+  z-index: 1200;
+  pointer-events: none;
+  view-transition-name: barra-nav;
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--color-verde-profundo) 0%, var(--color-verde-salvia) 55%, var(--color-acento) 100%);
+  box-shadow: 0 1px 8px rgba(74, 124, 89, 0.45);
+  animation: barraTransicionBarrido 0.58s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes barraTransicionBarrido {
+  0% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  65% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+/* Fallback para navegadores sin View Transitions API */
+.layout-app__contenido--adelante {
+  animation: fallbackEntrarDerecha 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.layout-app__contenido--atras {
+  animation: fallbackEntrarIzquierda 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.layout-app__contenido--cambio {
+  animation: fallbackEntrarSuave 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fallbackEntrarDerecha {
+  from {
+    opacity: 0;
+    transform: translateX(48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fallbackEntrarIzquierda {
+  from {
+    opacity: 0;
+    transform: translateX(-48px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fallbackEntrarSuave {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

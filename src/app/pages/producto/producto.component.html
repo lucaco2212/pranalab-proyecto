@@ -1,9 +1,9 @@
 <div class="seccion seccion--clara seccion-detalle-producto">
   <div class="contenedor">
 
-    @if (producto; as prod) {
+    @for (prod of producto ? [producto] : []; track prod.slug) {
       <!-- Navegación de migas de pan / Volver -->
-      <nav class="producto-migas" appReveal="fade-down" [revealDuration]="500">
+      <nav class="producto-migas producto-anim-migas">
         <a routerLink="/catalogo" class="producto-migas__enlace">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="19" y1="12" x2="5" y2="12"></line>
@@ -16,18 +16,20 @@
       </nav>
 
       <!-- Tarjeta Principal del Producto -->
-      <div class="tarjeta-detalle" appReveal="fade-up" [revealDuration]="700">
+      <div class="tarjeta-detalle producto-anim-tarjeta">
 
         <!-- COLUMNA IZQUIERDA: Imagen y Pastillas Informativas -->
         <div class="tarjeta-detalle__col-visual">
-          <div class="producto-visual-caja">
-            <img [src]="imagenSeleccionada || prod.imagenes[0]"
-                 [alt]="prod.nombre"
-                 class="producto-visual-caja__img" />
+          <div class="producto-visual-caja producto-anim-visual">
+            @for (imgSrc of [imagenSeleccionada || prod.imagenes[0]]; track imgSrc) {
+              <img [src]="imgSrc"
+                   [alt]="prod.nombre"
+                   class="producto-visual-caja__img producto-anim-img" />
+            }
           </div>
 
           @if (prod.imagenes && prod.imagenes.length > 1) {
-            <div class="producto-galeria-thumbs">
+            <div class="producto-galeria-thumbs producto-anim-thumbs">
               @for (img of prod.imagenes; track img; let i = $index) {
                 <button type="button"
                         class="producto-thumb-btn"
@@ -41,7 +43,7 @@
           }
 
           <!-- Pastillas informativas inferiores -->
-          <div class="producto-pastillas">
+          <div class="producto-pastillas producto-anim-pastillas">
             @if (prod.principioActivo) {
               <div class="producto-pastilla producto-pastilla--morada">
                 {{ prod.principioActivo }}
@@ -56,7 +58,7 @@
           </div>
 
           <!-- Botones de consulta contextualizados con el producto -->
-          <div class="producto-acciones">
+          <div class="producto-acciones producto-anim-acciones">
             <a [routerLink]="['/contacto']"
                [queryParams]="{ producto: prod.nombre }"
                class="boton boton--primario">
@@ -80,70 +82,70 @@
         <div class="tarjeta-detalle__col-info">
 
           <!-- Laboratorio / Fabricante -->
-          <span class="producto-laboratorio">{{ prod.laboratorio || 'PRANALAB LABORATORIOS CHILE' }}</span>
+          <span class="producto-laboratorio producto-anim-lab">{{ prod.laboratorio || 'PRANALAB LABORATORIOS CHILE' }}</span>
 
           <!-- Título del Producto -->
-          <h1 class="producto-titulo">{{ prod.nombre }}</h1>
+          <h1 class="producto-titulo producto-anim-titulo">{{ prod.nombre }}</h1>
 
           <!-- BLOQUE DE INFORMACIÓN: DESCRIPCIÓN Y CONTENIDO -->
           <div class="producto-ficha-info">
 
-            <!-- Descripción del producto -->
-            <div class="producto-ficha-info__seccion">
-              <h2 class="producto-ficha-info__titulo">Descripción del producto</h2>
+            <!-- Descripción del producto (Animación escalonada de revelación) -->
+            <div class="producto-ficha-info__seccion producto-descripcion-bloque">
+              <h2 class="producto-ficha-info__titulo producto-anim-desc-titulo">Descripción del producto</h2>
               <div class="producto-ficha-info__texto">
                 @if (prod.descripcionParrafos && prod.descripcionParrafos.length > 0) {
-                  @for (parrafo of prod.descripcionParrafos; track $index) {
-                    <p>{{ parrafo }}</p>
+                  @for (parrafo of prod.descripcionParrafos; track $index; let i = $index) {
+                    <p class="producto-anim-parrafo" [style.animationDelay.ms]="340 + i * 140">{{ parrafo }}</p>
                   }
                 } @else {
-                  <p>{{ prod.descripcionCorta }}</p>
+                  <p class="producto-anim-parrafo" [style.animationDelay.ms]="340">{{ prod.descripcionCorta }}</p>
                 }
               </div>
             </div>
 
             <!-- Contenido y Modo de Uso -->
-            <div class="producto-ficha-info__seccion">
+            <div class="producto-ficha-info__seccion producto-anim-specs-bloque">
               <h2 class="producto-ficha-info__titulo">Contenido &amp; Modo de Uso</h2>
               <div class="producto-especificaciones">
 
                 @if (prod.contenido) {
-                  <div class="producto-especificacion">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="720">
                     <span class="producto-especificacion__label">Contenido:</span>
                     <span class="producto-especificacion__valor">{{ prod.contenido }}</span>
                   </div>
                 }
 
                 @if (prod.modoUso) {
-                  <div class="producto-especificacion">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="790">
                     <span class="producto-especificacion__label">Modo de uso / Posología:</span>
                     <span class="producto-especificacion__valor">{{ prod.modoUso }}</span>
                   </div>
                 }
 
                 @if (prod.composicion) {
-                  <div class="producto-especificacion">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="860">
                     <span class="producto-especificacion__label">Composición:</span>
                     <span class="producto-especificacion__valor">{{ prod.composicion }}</span>
                   </div>
                 }
 
                 @if (prod.almacenamiento) {
-                  <div class="producto-especificacion">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="930">
                     <span class="producto-especificacion__label">Almacenamiento:</span>
                     <span class="producto-especificacion__valor">{{ prod.almacenamiento }}</span>
                   </div>
                 }
 
                 @if (prod.vencimiento) {
-                  <div class="producto-especificacion">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="1000">
                     <span class="producto-especificacion__label">Vencimiento:</span>
                     <span class="producto-especificacion__valor">{{ prod.vencimiento }}</span>
                   </div>
                 }
 
                 @if (prod.clasificacion) {
-                  <div class="producto-especificacion">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="1070">
                     <span class="producto-especificacion__label">Condición de venta:</span>
                     <span class="producto-especificacion__valor">
                       {{ prod.clasificacion === 'venta-directa' ? 'Venta Directa (Sin Receta Médica)' : 'Bajo Receta Médica' }}
@@ -177,7 +179,7 @@
           </div>
         </section>
       }
-    } @else {
+    } @empty {
       <!-- Estado de Producto No Encontrado -->
       <div class="producto-no-encontrado" appReveal="fade-up">
         <div class="producto-no-encontrado__icono">

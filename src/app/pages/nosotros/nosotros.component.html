@@ -1,27 +1,270 @@
-<!-- SECCIÓN 1: NUESTRA HISTORIA Y MISIÓN -->
+<!-- SECCIÓN 1: NUESTRA HISTORIA Y COMPROMISO -->
 <section class="seccion seccion-historia">
   <div class="contenedor">
-    <div class="seccion-historia__encabezado" appReveal="fade-up">
-      <span class="etiqueta seccion-historia__badge efecto-flotante">Trayectoria &amp; Propósito</span>
-      <h1 class="seccion-historia__titulo">Nuestra historia y compromiso</h1>
-      <p class="seccion-historia__parrafo">
-        Pronat es una empresa especializada en servicios de envasado y maquila, con una trayectoria que se inicia en 1991. Contamos con una infraestructura especialmente acondicionada para la industria alimentaria, maquinaria de tecnología avanzada y un firme compromiso con la calidad, la innovación y la mejora continua.
-      </p>
-      <p class="seccion-historia__parrafo">
-        Nos dedicamos a la elaboración, el envasado y la comercialización de productos naturales y suplementos alimentarios, garantizando su inocuidad y el cumplimiento de la normativa nacional vigente. Nuestro trabajo se orienta a satisfacer las necesidades de nuestros clientes, entregando soluciones confiables y adaptadas a sus requerimientos.
-      </p>
-      <p class="seccion-historia__parrafo">
-        Disponemos de tecnología y maquinaria de última generación para el desarrollo y la fabricación de una amplia variedad de productos, incluyendo cápsulas de distintos tamaños, colores y texturas, jarabes y productos en polvo. Esta capacidad nos permite ofrecer soluciones flexibles y de calidad para diferentes líneas de productos.
-      </p>
-      <p class="seccion-historia__parrafo">
-        En 2018, nace Pranalab, con el propósito de desarrollar y comercializar nuestra propia línea de productos, que incluye jarabes con propóleo, vitaminas, minerales y cápsulas elaboradas a partir de ingredientes naturales. Esta iniciativa surge con el objetivo de contribuir al bienestar y al cuidado de la salud de las personas.
-      </p>
-      <p class="seccion-historia__parrafo">
-        Posteriormente, en 2020, se crea Biodac, empresa comercializadora responsable de la distribución y venta de nuestra línea de productos propios. Su gestión se especializa en la atención de clientes del canal farmacéutico, droguerías y mercado público, fortaleciendo nuestra presencia comercial y ampliando el acceso a nuestros productos.
-      </p>
-      <p class="seccion-historia__parrafo">
-        A través de Pronat, Pranalab y Biodac, trabajamos de manera integrada para ofrecer soluciones de fabricación y comercialización, respaldadas por la experiencia, la calidad y el compromiso con el bienestar de nuestros clientes y consumidores.
-      </p>
+
+    <!-- 1. HERO EDITORIAL: Nuestra historia y compromiso -->
+    <div class="historia-hero" appReveal="fade-up">
+      <div class="historia-hero__grid">
+        <div class="historia-hero__contenido">
+          <span class="etiqueta historia-hero__badge">
+            <span class="historia-hero__badge-dot" aria-hidden="true"></span>
+            Trayectoria &amp; Propósito
+          </span>
+          <h1 class="historia-hero__titulo">Nuestra historia y compromiso</h1>
+          <div class="historia-hero__linea" aria-hidden="true"></div>
+          <p class="historia-hero__parrafo">
+            Pronat es una empresa especializada en servicios de envasado y maquila con una trayectoria que se inicia en 1991. Contamos con una infraestructura especialmente acondicionada para la industria alimentaria, maquinaria de tecnología avanzada y un firme compromiso con la calidad, la innovación y la mejora continua.
+          </p>
+        </div>
+
+        <!-- Ancla Visual: Línea de evolución 1991 · 2018 · 2020 -->
+        <div class="historia-hero__esquema" aria-hidden="true">
+          <div class="historia-spine">
+            <div class="historia-spine__nodo historia-spine__nodo--pronat">
+              <span class="historia-spine__punto"></span>
+              <div class="historia-spine__info">
+                <span class="historia-spine__anio">1991</span>
+                <span class="historia-spine__marca">Pronat</span>
+              </div>
+            </div>
+            <div class="historia-spine__nodo historia-spine__nodo--pranalab">
+              <span class="historia-spine__punto"></span>
+              <div class="historia-spine__info">
+                <span class="historia-spine__anio">2018</span>
+                <span class="historia-spine__marca">Pranalab</span>
+              </div>
+            </div>
+            <div class="historia-spine__nodo historia-spine__nodo--biodac">
+              <span class="historia-spine__punto"></span>
+              <div class="historia-spine__info">
+                <span class="historia-spine__anio">2020</span>
+                <span class="historia-spine__marca">Biodac</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. BENTO EDITORIAL: ¿Qué hacemos? + Capacidad productiva y formatos -->
+    <div class="historia-bento">
+
+      <!-- Panel Izquierdo: ¿Qué hacemos? -->
+      <article class="historia-panel historia-panel--hacemos" appReveal="fade-up" [revealDelay]="0">
+        <div class="historia-panel__cabecera">
+          <div class="historia-panel__icono">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+          </div>
+          <h2 class="historia-panel__titulo">¿Qué hacemos?</h2>
+        </div>
+
+        <p class="historia-panel__texto">
+          Nos dedicamos a la elaboración, envasado y comercialización de productos naturales y suplementos alimentarios, garantizando siempre su inocuidad y el estricto cumplimiento de la normativa nacional vigente.
+        </p>
+
+        <div class="historia-panel__destacado">
+          <p class="historia-panel__texto">
+            Nuestro trabajo se orienta a satisfacer las necesidades de cada cliente, entregando soluciones confiables y totalmente adaptadas a sus requerimientos.
+          </p>
+        </div>
+      </article>
+
+      <!-- Panel Derecho: Capacidad productiva y formatos -->
+      <article class="historia-panel historia-panel--capacidad" appReveal="fade-up" [revealDelay]="100">
+        <div class="historia-panel__cabecera">
+          <div class="historia-panel__icono historia-panel__icono--acento">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <h2 class="historia-panel__titulo">Capacidad productiva y formatos</h2>
+        </div>
+
+        <p class="historia-panel__texto">
+          Disponemos de tecnología y maquinaria de última generación para desarrollar y fabricar una amplia variedad de soluciones flexibles para distintas líneas de productos:
+        </p>
+
+        <!-- 3 Tarjetas Visuales de Formatos -->
+        <ul class="historia-formatos-grid">
+          <li class="formato-card">
+            <div class="formato-card__icono formato-card__icono--verde" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.5 20.5 20.5 10.5a4.95 4.95 0 1 0-7-7L3.5 13.5a4.95 4.95 0 1 0 7 7Z"></path>
+                <path d="m8.5 8.5 7 7"></path>
+              </svg>
+            </div>
+            <p class="formato-card__texto"><strong>Cápsulas:</strong> de distintos tamaños, colores y texturas.</p>
+          </li>
+
+          <li class="formato-card">
+            <div class="formato-card__icono formato-card__icono--ambar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <p class="formato-card__texto"><strong>Jarabes:</strong> formulaciones líquidas adaptadas a cada necesidad.</p>
+          </li>
+
+          <li class="formato-card">
+            <div class="formato-card__icono formato-card__icono--profundo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.91 5.89L20 10.8l-5.09 3.7L16.82 21 12 17.27 7.18 21l1.91-6.5L4 10.8l6.09-1.91L12 3z"></path>
+              </svg>
+            </div>
+            <p class="formato-card__texto"><strong>Productos en polvo:</strong> mezclas y suplementos de alta calidad.</p>
+          </li>
+        </ul>
+      </article>
+
+    </div>
+
+    <!-- 3. LÍNEA DE TIEMPO: Nuestras empresas y evolución -->
+    <div class="historia-evolucion" appReveal="fade-up">
+      <div class="historia-evolucion__encabezado">
+        <h2 class="historia-evolucion__titulo">Nuestras empresas y evolución</h2>
+        <p class="historia-evolucion__subtitulo">
+          A lo largo de los años, hemos expandido nuestras operaciones para abarcar desde la fabricación hasta la llegada al consumidor final:
+        </p>
+      </div>
+
+      <!-- Conector visual horizontal (escritorio) -->
+      <div class="historia-timeline-rail" aria-hidden="true">
+        <span class="historia-timeline-rail__linea"></span>
+        <span class="historia-timeline-rail__nodo historia-timeline-rail__nodo--izq"></span>
+        <span class="historia-timeline-rail__nodo historia-timeline-rail__nodo--der"></span>
+      </div>
+
+      <div class="historia-evolucion__grid">
+
+        <!-- Hito 2018: Pranalab -->
+        <article class="historia-hito historia-hito--pranalab" appReveal="fade-up" [revealDelay]="0">
+          <span class="historia-hito__marca-agua" aria-hidden="true">2018</span>
+          <div class="historia-hito__cabecera">
+            <div class="historia-hito__icono">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 2v7.31"></path>
+                <path d="M14 9.3V1.99"></path>
+                <path d="M8.5 2h7"></path>
+                <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                <path d="M5.52 16h12.96"></path>
+              </svg>
+            </div>
+            <h3 class="historia-hito__titulo">2018 · Nace Pranalab (Línea propia)</h3>
+          </div>
+
+          <p class="historia-hito__texto">
+            Creada con el propósito de desarrollar y comercializar nuestra propia línea de productos orientados a contribuir al bienestar y al cuidado de la salud de las personas. Incluye:
+          </p>
+
+          <ul class="historia-hito__lista">
+            <li>
+              <span class="historia-hito__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span>Jarabes con propóleo.</span>
+            </li>
+            <li>
+              <span class="historia-hito__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span>Vitaminas y minerales.</span>
+            </li>
+            <li>
+              <span class="historia-hito__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span>Cápsulas elaboradas a partir de ingredientes naturales.</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Hito 2020: Biodac -->
+        <article class="historia-hito historia-hito--biodac" appReveal="fade-up" [revealDelay]="150">
+          <span class="historia-hito__marca-agua" aria-hidden="true">2020</span>
+          <div class="historia-hito__cabecera">
+            <div class="historia-hito__icono">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3 class="historia-hito__titulo">2020 · Se crea Biodac (Comercialización)</h3>
+          </div>
+
+          <p class="historia-hito__texto">
+            Empresa comercializadora responsable de la distribución y venta de nuestra línea de productos propios. Su gestión fortalece nuestra presencia comercial y amplía el acceso a nuestros productos mediante la atención especializada a:
+          </p>
+
+          <ul class="historia-hito__lista">
+            <li>
+              <span class="historia-hito__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span>Canal farmacéutico.</span>
+            </li>
+            <li>
+              <span class="historia-hito__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span>Droguerías.</span>
+            </li>
+            <li>
+              <span class="historia-hito__check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+              <span>Mercado público.</span>
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- 4. BANNER DE CIERRE: Trabajo integrado -->
+    <div class="historia-integrado" appReveal="fade-up">
+      <div class="historia-integrado__principal">
+        <div class="historia-integrado__icono" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="3"></circle>
+            <circle cx="5" cy="19" r="3"></circle>
+            <circle cx="19" cy="19" r="3"></circle>
+            <line x1="10.5" y1="7.5" x2="6.5" y2="16.5"></line>
+            <line x1="13.5" y1="7.5" x2="17.5" y2="16.5"></line>
+            <line x1="8" y1="19" x2="16" y2="19"></line>
+          </svg>
+        </div>
+        <div class="historia-integrado__contenido">
+          <h2 class="historia-integrado__titulo">Trabajo integrado</h2>
+          <p class="historia-integrado__texto">
+            A través de Pronat, Pranalab y Biodac, trabajamos de manera coordinada para ofrecer soluciones integrales de fabricación y comercialización, respaldadas por nuestra experiencia, estándares de calidad y compromiso con el bienestar de clientes y consumidores.
+          </p>
+        </div>
+      </div>
+
+      <div class="historia-integrado__triada" aria-hidden="true">
+        <span class="historia-integrado__chip">Pronat</span>
+        <span class="historia-integrado__flecha">→</span>
+        <span class="historia-integrado__chip historia-integrado__chip--central">Pranalab</span>
+        <span class="historia-integrado__flecha">→</span>
+        <span class="historia-integrado__chip historia-integrado__chip--acento">Biodac</span>
+      </div>
     </div>
 
     <!-- Cifras o Métricas Corporativas -->
@@ -54,32 +297,37 @@
     </div>
 
     <div class="seccion-por-que__grid">
-      
+
       <!-- 1. Fabricación propia -->
       <div class="tarjeta seccion-por-que__tarjeta" appReveal="fade-up" [revealDelay]="0">
         <div class="seccion-por-que__icono-caja">
-          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
             <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
           </svg>
         </div>
         <h3 class="seccion-por-que__titulo">Fabricación propia con infraestructura de vanguardia</h3>
         <p class="seccion-por-que__texto">
-          Contamos con instalaciones propias para la producción de suplementos alimentarios, desde la preparación de las fórmulas hasta el envasado final. Esto nos permite trabajar directamente en la elaboración de nuestros productos y adaptarnos a diferentes necesidades de producción.
+          Contamos con instalaciones propias para la producción de suplementos alimentarios, desde la preparación de las
+          fórmulas hasta el envasado final. Esto nos permite trabajar directamente en la elaboración de nuestros
+          productos y adaptarnos a diferentes necesidades de producción.
         </p>
       </div>
 
       <!-- 2. Control de calidad riguroso -->
       <div class="tarjeta seccion-por-que__tarjeta" appReveal="fade-up" [revealDelay]="120">
         <div class="seccion-por-que__icono-caja">
-          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
             <path d="m9 12 2 2 4-4"></path>
           </svg>
         </div>
         <h3 class="seccion-por-que__titulo">Control de calidad riguroso e inocuidad certificada</h3>
         <p class="seccion-por-que__texto">
-          Nuestros procesos de producción se rigen por rigurosos estándares de calidad, ensayos fisicoquímicos y análisis microbiológicos bajo certificación HACCP, asegurando pureza, potencia y estabilidad en cada producto.
+          Nuestros procesos de producción se rigen por rigurosos estándares de calidad, ensayos fisicoquímicos y
+          análisis microbiológicos bajo certificación HACCP, asegurando pureza, potencia y estabilidad en cada producto.
         </p>
       </div>
 
@@ -101,10 +349,11 @@
     </div>
 
     <div class="seccion-certificaciones__grid">
-      
+
       <div class="tarjeta tarjeta-certificacion" appReveal="fade-up" [revealDelay]="0">
         <div class="tarjeta-certificacion__insignia">
-          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="8" r="7"></circle>
             <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
           </svg>
@@ -118,7 +367,8 @@
 
       <div class="tarjeta tarjeta-certificacion" appReveal="fade-up" [revealDelay]="120">
         <div class="tarjeta-certificacion__insignia">
-          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
             <polyline points="22 4 12 14.01 9 11.01"></polyline>
           </svg>
@@ -126,13 +376,15 @@
         <h3 class="tarjeta-certificacion__titulo">Inocuidad y Bioseguridad</h3>
         <span class="tarjeta-certificacion__sub">Estándares de Calidad</span>
         <p class="tarjeta-certificacion__texto">
-          Procesos supervisados bajo estrictos protocolos sanitarios y de higiene en todas nuestras líneas de formulación.
+          Procesos supervisados bajo estrictos protocolos sanitarios y de higiene en todas nuestras líneas de
+          formulación.
         </p>
       </div>
 
       <div class="tarjeta tarjeta-certificacion" appReveal="fade-up" [revealDelay]="240">
         <div class="tarjeta-certificacion__insignia">
-          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
             <line x1="12" y1="8" x2="12" y2="16"></line>
             <line x1="8" y1="12" x2="16" y2="12"></line>
@@ -161,14 +413,15 @@
     </div>
 
     <div class="seccion-instalaciones__grid">
-      
+
       <!-- Instalación 1 -->
       <div class="tarjeta tarjeta-instalacion" appReveal="fade-up" [revealDelay]="0">
         <div class="tarjeta-instalacion__imagen-placeholder">
           <div class="tarjeta-instalacion__overlay">
             <span class="tarjeta-instalacion__tag">Área Blanca</span>
           </div>
-          <svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.25" class="tarjeta-instalacion__icono-bg">
+          <svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.25"
+            class="tarjeta-instalacion__icono-bg">
             <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
             <line x1="8" y1="21" x2="16" y2="21"></line>
             <line x1="12" y1="17" x2="12" y2="21"></line>
@@ -177,7 +430,8 @@
         <div class="tarjeta-instalacion__cuerpo">
           <h3 class="tarjeta-instalacion__titulo">Planta de Formulación y Dosificación</h3>
           <p class="tarjeta-instalacion__texto">
-            Salas de atmósfera controlada (HEPA) destinadas al mezclado homogéneo, compresión y encapsulado con tecnología automatizada.
+            Salas de atmósfera controlada (HEPA) destinadas al mezclado homogéneo, compresión y encapsulado con
+            tecnología automatizada.
           </p>
         </div>
       </div>
@@ -190,8 +444,11 @@
           <div class="tarjeta-instalacion__overlay">
             <span class="tarjeta-instalacion__tag">Almacenamiento y Despacho</span>
           </div>
-          <svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.25" class="tarjeta-instalacion__icono-bg">
-            <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
+          <svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.25"
+            class="tarjeta-instalacion__icono-bg">
+            <path
+              d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z">
+            </path>
             <path d="m3.3 7 8.7 5 8.7-5"></path>
             <path d="M12 22V12"></path>
           </svg>
@@ -216,13 +473,15 @@
         <span class="etiqueta cta-nosotros-caja__badge efecto-flotante">Conecta con nosotros</span>
         <h2 class="cta-nosotros-caja__titulo">¿Quieres conocer más sobre Pranalab?</h2>
         <p class="cta-nosotros-caja__desc">
-          Contáctanos para resolver cualquier duda sobre nuestras formulaciones, consultar puntos de venta o coordinar pedidos y distribución.
+          Contáctanos para resolver cualquier duda sobre nuestras formulaciones, consultar puntos de venta o coordinar
+          pedidos y distribución.
         </p>
       </div>
       <div class="cta-nosotros-caja__acciones">
         <a routerLink="/contacto" class="boton boton--primario">
           <span>Contactar a nuestro Equipo</span>
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <line x1="5" y1="12" x2="19" y2="12"></line>
             <polyline points="12 5 19 12 12 19"></polyline>
           </svg>
