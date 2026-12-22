@@ -1,0 +1,169 @@
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0.75rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
+}
+
+.cookie-banner__card {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-gris-borde);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(47, 74, 62, 0.16), 0 2px 6px rgba(47, 74, 62, 0.06);
+  animation: cookieBannerEntrada 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.cookie-banner__contenido {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.cookie-banner__icono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background-color: var(--color-verde-claro);
+  color: var(--color-verde-salvia);
+  border: 1px solid rgba(74, 124, 89, 0.18);
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.cookie-banner__texto {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--color-texto);
+}
+
+.cookie-banner__enlace {
+  color: var(--color-verde-salvia);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+  transition: var(--transicion-base);
+
+  &:hover {
+    color: var(--color-verde-profundo);
+  }
+}
+
+.cookie-banner__acciones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.cookie-banner__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radio-pildora);
+  font-family: var(--font-display);
+  font-size: 0.83rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: var(--transicion-base);
+  -webkit-tap-highlight-color: transparent;
+
+  &:focus-visible {
+    outline: 2px solid var(--color-verde-salvia);
+    outline-offset: 2px;
+  }
+}
+
+.cookie-banner__btn--rechazar {
+  background-color: var(--color-verde-claro);
+  color: var(--color-verde-profundo);
+  border-color: var(--color-gris-borde);
+
+  &:hover {
+    background-color: #e4eee6;
+    border-color: rgba(74, 124, 89, 0.35);
+  }
+}
+
+.cookie-banner__btn--aceptar {
+  background-color: var(--color-verde-salvia);
+  color: var(--color-blanco);
+  box-shadow: 0 4px 12px rgba(74, 124, 89, 0.22);
+
+  &:hover {
+    background-color: var(--color-verde-profundo);
+    transform: translateY(-1px);
+  }
+}
+
+@keyframes cookieBannerEntrada {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Escritorio: barra horizontal flotante discreta en la esquina inferior izquierda (evita el botón de WhatsApp a la derecha) */
+@media (min-width: 768px) {
+  .cookie-banner {
+    justify-content: flex-start;
+    padding: 0 1.5rem 1.25rem;
+  }
+
+  .cookie-banner__card {
+    max-width: 680px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.15rem;
+    padding: 0.8rem 1.15rem;
+    border-radius: 18px;
+  }
+
+  .cookie-banner__contenido {
+    align-items: center;
+  }
+
+  .cookie-banner__texto {
+    font-size: 0.86rem;
+  }
+
+  .cookie-banner__acciones {
+    display: flex;
+    width: auto;
+    flex-shrink: 0;
+    gap: 0.5rem;
+  }
+
+  .cookie-banner__btn {
+    padding: 0.5rem 1.1rem;
+    white-space: nowrap;
+  }
+}

@@ -32,6 +32,18 @@ export const routes: Routes = [
     data: { order: 4 }
   },
   {
+    path: 'terminos-y-condiciones',
+    loadComponent: () => import('./pages/terminos/terminos.component').then(m => m.TerminosComponent),
+    title: 'Términos y Condiciones | Pranalab',
+    data: { order: 5 }
+  },
+  {
+    path: 'politica-de-privacidad',
+    loadComponent: () => import('./pages/privacidad/privacidad.component').then(m => m.PrivacidadComponent),
+    title: 'Política de Privacidad | Pranalab',
+    data: { order: 6 }
+  },
+  {
     path: '**',
     redirectTo: ''
   }

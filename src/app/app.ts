@@ -5,13 +5,14 @@ import { filter, Subscription } from 'rxjs';
 import { HeaderComponent } from './shared/header/header.component';
 import { FooterComponent } from './shared/footer/footer.component';
 import { ScrollTopComponent } from './shared/scroll-top/scroll-top.component';
+import { CookieBannerComponent } from './shared/cookie-banner/cookie-banner.component';
 
 type DireccionTransicion = 'adelante' | 'atras' | 'cambio' | '';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, HeaderComponent, FooterComponent, ScrollTopComponent],
+  imports: [RouterOutlet, HeaderComponent, FooterComponent, ScrollTopComponent, CookieBannerComponent],
   styleUrl: './app.css',
   templateUrl: './app.html',
 })

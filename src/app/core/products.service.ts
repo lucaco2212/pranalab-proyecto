@@ -15,7 +15,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/biotina-150mcg.png',
+        '/assets/images/products/portadas/biotina-150-mcg-60-capsulas.png',
         '/assets/images/products/biotina-150mcg-pack.jpg'
       ],
       composicion: 'Cada cápsula contiene Celulosa Microcristalina, Biotina (150 mcg).',
@@ -44,7 +44,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/bisglicinato-de-magnesio-400mg.png',
+        '/assets/images/products/portadas/bisglicinato-de-magnesio-400mg.png',
         '/assets/images/products/bisglicinato-de-magnesio-400mg-pack.jpg'
       ],
       composicion: 'Bisglicinato de Magnesio (400 mg). Cápsula: gelatina.',
@@ -74,7 +74,7 @@ export class ProductsService {
       categoria: 'Salud Ósea y Muscular',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/calciolab-calcio-vitamina-d3.png',
+        '/assets/images/products/portadas/calciolab-calcio-vitamina-d3-800-ui.png',
         '/assets/images/products/calciolab-calcio-vitamina-d3-pack.jpg'
       ],
       composicion: 'Carbonato de Calcio, Vitamina D3 (Colecalciferol 800 UI). Cápsula: Gelatina.',
@@ -104,7 +104,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/citrato-de-magnesio-400mg.png',
+        '/assets/images/products/portadas/citrato-de-magnesio-400mg.png',
         '/assets/images/products/citrato-de-magnesio-400mg-pack.jpg'
       ],
       composicion: 'Citrato de Magnesio (400 mg). Cápsula: Gelatina.',
@@ -134,7 +134,7 @@ export class ProductsService {
       categoria: 'Salud Articular y Piel',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/colageno-hidrolizado-500mg.png',
+        '/assets/images/products/portadas/colageno-hidrolizado-500mg.png',
         '/assets/images/products/colageno-hidrolizado-500mg-pack.jpg'
       ],
       composicion: 'Colágeno Hidrolizado (500 mg). Cápsula: Gelatina.',
@@ -165,7 +165,7 @@ export class ProductsService {
       categoria: 'Salud Articular y Piel',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/colageno-hidrolizado-300mg.png',
+        '/assets/images/products/portadas/colageno-hidrolizado-300mg.png',
         '/assets/images/products/colageno-hidrolizado-300mg-pack.jpg'
       ],
       composicion: 'Colágeno Hidrolizado (300 mg). Cápsula: Gelatina.',
@@ -196,7 +196,7 @@ export class ProductsService {
       categoria: 'Salud Articular y Piel',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/colageno-plus-biotina-vitamina-c.png',
+        '/assets/images/products/portadas/colageno-plus-biotina-vitamina-c.png',
         '/assets/images/products/colageno-plus-biotina-vitamina-c-pack.jpg'
       ],
       composicion: 'Colágeno Hidrolizado, Ácido Ascórbico (Vitamina C), Biotina (Vitamina B7), Almidón de Maíz. Cápsula: Gelatina.',
@@ -227,7 +227,7 @@ export class ProductsService {
       categoria: 'Salud Digestiva',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/colon-detox.png',
+        '/assets/images/products/portadas/colon-detox-60-capsulas.png',
         '/assets/images/products/colon-detox-pack.jpg'
       ],
       composicion: 'Manzanilla (Matricaria chamomilla), Aloe Vera (Aloe barbadensis), Bailahuén (Haplopappus baylahuen), Almidón de maíz. Cápsula: Gelatina.',
@@ -258,7 +258,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/complejo-b-multivitaminico.png',
+        '/assets/images/products/portadas/complejo-b-multivitaminico-30-capsulas.png',
         '/assets/images/products/complejo-b-multivitaminico-pack.jpg'
       ],
       composicion: 'Carbonato de Calcio, Almidón de maíz, Celulosa microcristalina, Tiamina Mononitrato (Vit. B1), Riboflavina (Vit. B2), Niacinamida (Vit. B3), Ácido Pantoténico (Vit. B5), Piridoxina (Vit. B6), Biotina (Vit. B7), Ácido Fólico (Vit. B9), Cianocobalamina (Vit. B12). Cápsula: Gelatina.',
@@ -289,8 +289,7 @@ export class ProductsService {
       categoria: 'Salud Urinaria y Antioxidante',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/cranberries-500mg.png',
-        '/assets/images/products/cranberries-500mg-pack.jpg'
+        '/assets/images/products/portadas/cranberries-500mg-60-capsulas.png'
       ],
       composicion: 'Extracto de Cranberry / Arándano Rojo (Vaccinium macrocarpon) 500 mg, Estearato de Magnesio. Cápsula: Gelatina.',
       presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
@@ -320,7 +319,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/creatina-vitamina-c.png',
+        '/assets/images/products/portadas/creatina-vitamina-c-60-capsulas.png',
         '/assets/images/products/creatina-vitamina-c-pack.jpg'
       ],
       composicion: 'Monohidrato de Creatina, Ácido Ascórbico (Vitamina C). Cápsula: Gelatina.',
@@ -351,25 +350,26 @@ export class ProductsService {
       categoria: 'Superalimentos y Nutrición',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/espirulina-500mg.png',
+        '/assets/images/products/portadas/espirulina-500mg-60-capsulas.png',
         '/assets/images/products/espirulina-500mg-pack.jpg'
       ],
-      composicion: 'Espirulina en polvo (Arthrospira platensis) 500 mg. Cápsula: Gelatina.',
+      composicion: 'Cada cápsula contiene 500 mg de Espirulina en polvo (Arthrospira platensis). Cápsula: Gelatina / Vegetal (según envase).',
       presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día con abundante agua, preferentemente 30 minutos antes de las comidas principales o según indicación profesional.',
+      posologia: 'Consumir 2 cápsulas al día (equivalente a 1.000 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
       clasificacion: 'venta-directa',
       nuevo: true,
       destacado: true,
-      descripcionCorta: 'Superalimento microalgal de alta densidad nutricional rico en proteínas, aminoácidos, hierro y antioxidantes para revitalizar la energía diaria.',
+      descripcionCorta: 'Microalga azul-verdosa pura (1.000 mg por porción diaria) rica en proteínas completas, vitaminas, minerales, clorofila y ficocianina para vitalidad y equilibrio metabólico.',
       descripcionParrafos: [
-        'La Espirulina es un superalimento de origen microalgal reconocido internacionalmente por su altísima densidad nutricional. Aporta una combinación natural de proteínas de alto valor biológico, aminoácidos esenciales, vitaminas, minerales, pigmentos como la clorofila y ficocianina, convirtiéndose en un excelente complemento para revitalizar la dieta diaria.',
-        'Soporte Nutricional Completo: Aporta una fuente concentrada de nutrientes y proteínas, siendo un gran complemento nutricional en dietas exigentes, deportistas o estilos de vida vegetarianos y veganos.',
-        'Vitalidad y Energía: Su riqueza en hierro natural y vitaminas del complejo B favorece el rendimiento físico y mental, ayudando a disminuir la sensación de cansancio y fatiga.',
-        'Salud Cardiovascular y Perfil Lipídico: Sus compuestos antioxidantes y ácidos grasos esenciales colaboran en el mantenimiento de niveles saludables de colesterol y triglicéridos en sangre, en el marco de una alimentación equilibrada.',
-        'Acción Depurativa y Antioxidante: Su contenido natural de clorofila apoya los procesos de eliminación de toxinas en el organismo y ayuda a proteger las células frente al estrés oxidativo.'
+        'La Espirulina (Arthrospira platensis) es una microalga azul-verdosa reconocida mundialmente por su extraordinaria densidad nutricional. Cada porción diaria aporta 1.000 mg de espirulina pura, constituyendo una fuente natural concentrada de proteínas de alto valor biológico, vitaminas, minerales y pigmentos antioxidantes como la clorofila y la ficocianina, ideal para apoyar la vitalidad diaria, el rendimiento físico y el equilibrio metabólico.',
+        'Aporte Proteico Completo y Nutrición Integral: Contiene un alto porcentaje de proteínas completas con aminoácidos esenciales, contribuyendo al mantenimiento y desarrollo de la masa muscular y complementando dietas activas o con requerimientos nutricionales elevados.',
+        'Energía, Vitalidad y Reducción del Cansancio: Su perfil natural de vitaminas del complejo B, hierro y minerales apoya el metabolismo energético normal y colabora en la disminución del cansancio y la fatiga diaria.',
+        'Protección Antioxidante y Clorofila: Rica en clorofila, betacarotenos y ficocianina, contribuye a la protección de las células frente al daño oxidativo y apoya los procesos naturales de depuración celular.',
+        'Soporte al Metabolismo Lipídico: Sus ácidos grasos esenciales y compuestos bioactivos colaboran en el mantenimiento de un metabolismo normal de los lípidos, integrándose como un complemento saludable dentro de una dieta equilibrada y hábitos activos.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. No consumir en caso de fenilcetonuria o hipersensibilidad a alguno de sus componentes. Mantener fuera del alcance de los niños.'
       ],
-      contenido: 'Frasco con 60 cápsulas',
-      modoUso: 'Consumir 2 cápsulas al día con abundante agua, preferentemente 30 minutos antes de las comidas principales o según indicación profesional.',
+      contenido: 'Frasco con 60 cápsulas de 500 mg',
+      modoUso: 'Consumir 2 cápsulas al día (equivalente a 1.000 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
       vencimiento: '24 meses desde la fecha de elaboración.',
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
@@ -382,7 +382,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/fat-burner-sin-fondo.png',
+        '/assets/images/products/portadas/fat-burner-60-capsulas.png',
         '/assets/images/products/fat-burner-pack.jpg'
       ],
       composicion: 'L-Carnitina, L-Metionina, Guaraná en polvo (Paullinia cupana), Cafeína, Carbonato de Calcio, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -444,7 +444,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/l-arginina-500mg.png',
+        '/assets/images/products/portadas/l-arginina-500mg-60-capsulas.png',
         '/assets/images/products/l-arginina-500mg-pack.png'
       ],
       composicion: 'L-Arginina 500 mg. Cápsula: Gelatina.',
@@ -475,7 +475,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/l-carnitina.png',
+        '/assets/images/products/portadas/l-carnitina-60-capsulas.png',
         '/assets/images/products/l-carnitina-pack.jpg'
       ],
       composicion: 'L-Carnitina Tartrato, Carbonato de Calcio, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -506,7 +506,7 @@ export class ProductsService {
       categoria: 'Salud Nerviosa y Descanso',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/l-triptofano-300mg.png',
+        '/assets/images/products/portadas/l-triptofano-300mg-30-capsulas.png',
         '/assets/images/products/l-triptofano-300mg-pack.jpg'
       ],
       composicion: 'L-Triptófano 300 mg. Cápsula: Gelatina.',
@@ -537,7 +537,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/magnesio-300mg.png',
+        '/assets/images/products/portadas/magnesio-300mg-30-capsulas.png',
         '/assets/images/products/magnesio-300mg-pack.jpg'
       ],
       composicion: 'Carbonato de Magnesio, Carbonato de Calcio. Cápsula: Gelatina.',
@@ -568,7 +568,7 @@ export class ProductsService {
       categoria: 'Salud Cognitiva y Adaptógenos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/melena-de-leon.png',
+        '/assets/images/products/portadas/melena-de-leon-30-capsulas.png',
         '/assets/images/products/melena-de-leon-pack.jpg'
       ],
       composicion: 'Extracto de Melena de León (Hericium erinaceus). Cápsula: Gelatina.',
@@ -631,7 +631,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/multivitaminico-300mg.png',
+        '/assets/images/products/portadas/multivitaminico-300mg-30-capsulas.png',
         '/assets/images/products/multivitaminico-300mg-pack.jpg'
       ],
       composicion: 'Carbonato de Calcio, Retinol (Vitamina A), Ácido Ascórbico (Vitamina C), Colecalciferol (Vitamina D3), Tocoferol (Vitamina E), Tiamina Mononitrato (Vit. B1), Riboflavina (Vit. B2), Niacinamida (Vit. B3), Ácido Pantoténico (Vit. B5), Piridoxina (Vit. B6), Biotina (Vit. B7), Ácido Fólico (Vit. B9), Cianocobalamina (Vit. B12), Almidón de maíz, Celulosa microcristalina. Cápsula: Gelatina.',
@@ -694,7 +694,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/multivitaminico-forte-300mg.png',
+        '/assets/images/products/portadas/multivitaminico-forte-300mg-30-capsulas.png',
         '/assets/images/products/multivitaminico-forte-300mg-pack.jpg'
       ],
       composicion: 'Fosfato Monopotásico, Carbonato de Calcio, Ácido Ascórbico (Vitamina C), Fosfato Tricálcico, Sulfato Ferroso, Vitamina A Acetato, Óxido de Magnesio, Sulfato de Manganeso, Sulfato de Zinc, Pantotenato de Calcio (Vit. B5), Riboflavina (Vit. B2), Niacinamida (Vit. B3), Mononitrato de Tiamina (Vit. B1), Clorhidrato de Piridoxina (Vit. B6), Cianocobalamina (Vit. B12), Bifidobacterium animalis lactis, Lactobacillus acidophilus, Lactobacillus casei, Fructo-oligosacáridos (FOS), Almidón de maíz, Maltodextrina, Estearato de Magnesio, Dióxido de Silicio. Cápsula: Gelatina.',
@@ -726,7 +726,7 @@ export class ProductsService {
       categoria: 'Salud Cardiovascular y Bienestar',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/omega-3-30-capsulas.png',
+        '/assets/images/products/portadas/omega-3-30-capsulas.png',
         '/assets/images/products/omega-3-30-capsulas-pack.jpg'
       ],
       composicion: 'Aceite de Pescado concentrado (fuente natural de ácidos grasos EPA y DHA). Cápsula blanda: Gelatina, Glicerina, Agua purificada.',
@@ -788,7 +788,7 @@ export class ProductsService {
       categoria: 'Salud Prostática y Urinaria',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/aceite-pepa-calabaza-30-capsulas.png',
+        '/assets/images/products/portadas/aceite-pepa-calabaza-30-capsulas.png',
         '/assets/images/products/aceite-pepa-calabaza-30-capsulas-pack.jpg'
       ],
       composicion: 'Aceite de Pepa de Calabaza (Cucurbita pepo). Cápsula blanda: Gelatina, Glicerina, Agua purificada.',
@@ -818,7 +818,7 @@ export class ProductsService {
       categoria: 'Metabolismo y Control de Peso',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/picolinato-de-cromo-30-capsulas.png',
+        '/assets/images/products/portadas/picolinato-de-cromo-30-capsulas.png',
         '/assets/images/products/picolinato-de-cromo-30-capsulas-pack.jpg'
       ],
       composicion: 'Picolinato de Cromo, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -849,7 +849,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/potasio-500mg-30-capsulas.png',
+        '/assets/images/products/portadas/potasio-500mg-30-capsulas.png',
         '/assets/images/products/potasio-500mg-30-capsulas-pack.jpg'
       ],
       composicion: 'Citrato de Potasio, Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -1007,7 +1007,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-b12-30-capsulas.png',
+        '/assets/images/products/portadas/vitamina-b12-30-capsulas.png',
         '/assets/images/products/vitamina-b12-30-capsulas-pack.jpg'
       ],
       composicion: 'Cianocobalamina (Vitamina B12), Almidón de Maíz, Celulosa Microcristalina, Maltodextrina. Cápsula: Gelatina.',
@@ -1038,7 +1038,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-c-zinc-60-capsulas.png',
+        '/assets/images/products/portadas/vitamina-c-zinc-60-capsulas.png',
         '/assets/images/products/vitamina-c-zinc-60-capsulas-pack.jpg'
       ],
       composicion: 'Ácido Ascórbico (Vitamina C 500 mg), Sulfato de Zinc / Gluconato de Zinc (20 mg de Zinc elemental). Cápsula: Gelatina.',
@@ -1069,7 +1069,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-c-500mg-30-capsulas.png',
+        '/assets/images/products/portadas/vitamina-c-500mg-30-capsulas.png',
         '/assets/images/products/vitamina-c-500mg-30-capsulas-pack.jpg'
       ],
       composicion: 'Ácido Ascórbico (Vitamina C 500 mg). Cápsula: Gelatina.',
@@ -1100,7 +1100,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-c-500mg-60-capsulas.png',
+        '/assets/images/products/portadas/vitamina-c-500mg-60-capsulas.png',
         '/assets/images/products/vitamina-c-500mg-60-capsulas-pack.jpg'
       ],
       composicion: 'Ácido Ascórbico (Vitamina C 500 mg). Cápsula: Gelatina.',
@@ -1131,7 +1131,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-c-1000mg-30-capsulas.png',
+        '/assets/images/products/portadas/vitamina-c-1000mg-30-capsulas.png',
         '/assets/images/products/vitamina-c-1000mg-30-capsulas-pack.jpg'
       ],
       composicion: 'Ácido Ascórbico (Vitamina C) 1000 mg. Cápsula: Gelatina.',
@@ -1163,7 +1163,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-d3-800ui-30-capsulas.png',
+        '/assets/images/products/portadas/vitamina-d3-800ui-30-capsulas.png',
         '/assets/images/products/vitamina-d3-800ui-30-capsulas-pack.jpg'
       ],
       composicion: 'Colecalciferol (Vitamina D3 800 UI - 20 µg), Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -1194,7 +1194,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/vitamina-e-400ui-30-capsulas.png',
+        '/assets/images/products/portadas/vitamina-e-400ui-30-capsulas.png',
         '/assets/images/products/vitamina-e-400ui-30-capsulas-pack.png'
       ],
       composicion: 'DL-Alfa Tocoferol (Vitamina E 400 mg por porción de 1 cápsula), Aceite de Soya. Cápsula blanda: Gelatina, Glicerina, Agua purificada.',
@@ -1225,7 +1225,7 @@ export class ProductsService {
       categoria: 'Minerales y Suplementos',
       formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/zinc-15mg-30-capsulas.png',
+        '/assets/images/products/portadas/zinc-15mg-30-capsulas.png',
         '/assets/images/products/zinc-15mg-30-capsulas-pack.jpg'
       ],
       composicion: 'Sulfato de Zinc (equivalente a 15 mg de Zinc elemental), Celulosa Microcristalina. Cápsula: Gelatina.',
@@ -1258,7 +1258,7 @@ export class ProductsService {
       categoria: 'Nutrición Deportiva y Energía',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-creatina-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-creatina-frutas-tropicales-30-gomitas.png'
       ],
       composicion: 'Creatina Monohidrato. Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural frutas tropicales, colorantes naturales.',
       presentacion: 'Frasco transparente con tapa de seguridad (30 gomitas masticables)',
@@ -1289,7 +1289,7 @@ export class ProductsService {
       categoria: 'Salud Articular y Piel',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-colageno-plus-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-colageno-plus-vitamina-c-berries-30-gomitas.png'
       ],
       composicion: 'Colágeno Hidrolizado, Ácido Ascórbico (Vitamina C). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1321,7 +1321,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-biotina-plus-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-biotina-plus-berries-30-gomitas.png'
       ],
       composicion: 'Biotina (D-Biotina / Vitamina B7). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1353,7 +1353,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-multivitaminico-forte-probioticos-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-multivitaminico-forte-probioticos-berries-30-gomitas.png'
       ],
       composicion: 'Complejo vitamínico (Vitaminas A, C, D3, E, B1, B2, B3, B6, B12, Ácido Fólico, Biotina), Mezcla de cepas probióticas (Lactobacillus acidophilus, Bifidobacterium lactis). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1385,7 +1385,7 @@ export class ProductsService {
       categoria: 'Salud Cognitiva y Adaptógenos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-melena-de-leon-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-melena-de-leon-berries-30-gomitas.png'
       ],
       composicion: 'Extracto de Hongo Melena de León (Hericium erinaceus). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural berries, colorantes naturales.',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1417,7 +1417,7 @@ export class ProductsService {
       categoria: 'Metabolismo y Control de Peso',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-vinagre-manzana-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-vinagre-de-manzana-30-gomitas.png'
       ],
       composicion: 'Vinagre de Sidra de Manzana en polvo (con ácido acético natural). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural manzana verde, colorantes naturales (clorofila cúprica).',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1449,7 +1449,7 @@ export class ProductsService {
       categoria: 'Vitaminas y Suplementos',
       formaFarmaceutica: 'Gomitas',
       imagenes: [
-        '/assets/images/products/gummies-vitamina-c-30-gomitas.png'
+        '/assets/images/products/portadas/gummies-vitamina-c-naranja-30-gomitas.png'
       ],
       composicion: 'Ácido Ascórbico (Vitamina C). Base de gomita: Jarabe de glucosa, azúcar, agua purificada, gelatina, pectina, ácido cítrico, aromatizante idéntico a natural naranja, colorantes naturales (betacaroteno / extracto de pimentón).',
       presentacion: 'Frasco transparente con sello de seguridad (30 gomitas masticables)',
@@ -1471,6 +1471,253 @@ export class ProductsService {
       modoUso: 'Consumir 1 a 2 gomitas al día, masticando completamente antes de tragar.',
       vencimiento: '24 meses desde la fecha de elaboración.',
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa y del calor para evitar la alteración de la consistencia de las gomitas. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 48,
+      slug: 'paltolab-jarabe-125ml',
+      nombre: 'Paltolab Jarabe x 125 ml',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Miel + Propóleo + Infusión de Palto + Eucalipto',
+      categoria: 'Salud Respiratoria e Inmunidad',
+      formaFarmaceutica: 'Jarabes',
+      imagenes: [
+        '/assets/images/products/portadas/paltolab-jarabe-125ml.png'
+      ],
+      composicion: 'Agua Purificada, Miel, Fructosa, Sorbitol, Celulosa Microcristalina, Propóleo, Infusión de Palto (Persea americana), Sabor Eucalipto, Colorante Caramelo, Benzoato de Sodio, Metilparabeno.',
+      presentacion: 'Frasco de 125 ml con estuche protector y tapa de seguridad',
+      posologia: 'Consumir 1 a 2 cucharaditas de té (5 a 10 ml) al día, solas o disueltas en una bebida tibia, o según indicación profesional. Agitar bien antes de usar.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Jarabe natural con Miel, Propóleo, Infusión de Hojas de Palto y Eucalipto para suavizar la garganta, refrescar las vías respiratorias y apoyar las defensas naturales.',
+      descripcionParrafos: [
+        'Paltolab Jarabe combina ingredientes tradicionales de origen natural como Miel, Propóleo, Infusión de Hojas de Palto y esencia de Eucalipto en una base líquida agradable y reconfortante. Está diseñado para suavizar y proteger la garganta, proporcionar sensación de frescura en las vías respiratorias superiores y apoyar las defensas naturales del organismo, especialmente durante los cambios de estación o épocas de bajas temperaturas.',
+        'Suavidad y Confort para la Garganta: La miel y los extractos vegetales contribuyen a suavizar la mucosa faríngea, brindando una sensación calmante y reconfortante frente a la irritación o resequedad de garganta.',
+        'Frescura en las Vías Respiratorias: La combinación de infusión de palto y aroma de eucalipto favorece una sensación de bienestar y despeje en las vías respiratorias superiores, facilitando una respiración más fresca y confortable.',
+        'Aporte Antioxidante y Defensas Naturales: El propóleo, rico en bioflavonoides naturales, apoya la protección celular frente al estrés oxidativo y colabora con el funcionamiento normal de las defensas del organismo.',
+        'Fórmula Tradicional de Agradable Sabor: Su textura viscosa permite que los ingredientes recubran suavemente la garganta tras su ingesta, siendo ideal para el consumo diario en adultos y niños mayores.',
+        'Advertencias y Precauciones: Por contener miel y propóleo, no administrar a menores de 1 año ni a personas con hipersensibilidad o alergia a productos apícolas. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco de 125 ml con estuche protector y tapa de seguridad',
+      modoUso: 'Consumir 1 a 2 cucharaditas de té (5 a 10 ml) al día, solas o disueltas en una bebida tibia, o según indicación profesional. Agitar bien antes de usar.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 49,
+      slug: 'jarabe-paltolab-kids-125ml',
+      nombre: 'Jarabe Paltolab Kids x 125 ml',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Miel + Propóleo + Infusión de Palto + Eucalipto',
+      categoria: 'Salud Respiratoria e Inmunidad',
+      formaFarmaceutica: 'Jarabes',
+      imagenes: [
+        '/assets/images/products/portadas/jarabe-paltolab-kids-125ml.png'
+      ],
+      composicion: 'Agua Purificada, Miel, Fructosa, Sorbitol, Celulosa Microcristalina, Propóleo, Infusión de Palto (Persea americana), Sabor Eucalipto, Colorante Caramelo, Benzoato de Sodio, Metilparabeno.',
+      presentacion: 'Frasco de 125 ml con estuche protector y tapa de seguridad',
+      posologia: 'Consumir 1 a 2 cucharaditas de té (5 a 10 ml) al día, directamente o diluidas en una bebida tibia, o según recomendación profesional. Agitar bien antes de cada toma.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Fórmula líquida infantil con Miel, Propóleo, Infusión de Palto y Eucalipto para suavizar la garganta, entregar frescura respiratoria y apoyar las defensas de los niños.',
+      descripcionParrafos: [
+        'Jarabe Paltolab Kids reúne la nobleza de ingredientes naturales tradicionales —Miel, Propóleo, Infusión de Hojas de Palto y esencia de Eucalipto— en una fórmula líquida suave y de agradable sabor pensada para el bienestar diario de los niños. Es un aliado ideal para humectar y suavizar la garganta, promover una sensación de frescura respiratoria y acompañar el funcionamiento normal de las defensas ante los cambios bruscos de temperatura.',
+        'Protección y Suavidad de la Garganta: La miel y los componentes botánicos forman una película suave sobre la mucosa faríngea, ayudando a calmar la resequedad e irritación leve provocada por el frío o el aire seco.',
+        'Sensación de Frescura Respiratoria: La sinergia entre la infusión de palto y el aroma de eucalipto favorece el confort de las vías respiratorias superiores, entregando una sensación refrescante que facilita una respiración agradable.',
+        'Respaldo Antioxidante y Defensas Naturales: Gracias a los flavonoides naturales del propóleo, contribuye a la protección celular frente al estrés oxidativo y apoya las defensas naturales del organismo en épocas invernales.',
+        'Fórmula Adaptada al Público Infantil: Su consistencia fluida y sabor equilibrado facilitan su administración diaria en niños mayores de un año sin generar rechazo.',
+        'Advertencias y Precauciones: No administrar a niños menores de 1 año por su contenido de miel. Evitar su consumo en niños con alergia o hipersensibilidad conocida a productos apícolas (miel, propóleo). Utilizar bajo la supervisión de un adulto. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco de 125 ml con estuche protector y tapa de seguridad',
+      modoUso: 'Consumir 1 a 2 cucharaditas de té (5 a 10 ml) al día, directamente o diluidas en una bebida tibia, o según recomendación profesional. Agitar bien antes de cada toma.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 50,
+      slug: 'espirulina-300mg-60-capsulas',
+      nombre: 'Espirulina 300 mg x 60 cápsulas',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Espirulina en polvo (Arthrospira platensis)',
+      categoria: 'Superalimentos y Nutrición',
+      formaFarmaceutica: 'Cápsulas',
+      imagenes: [
+        '/assets/images/products/portadas/espirulina-300mg-60-capsulas.png'
+      ],
+      composicion: 'Cada cápsula contiene 300 mg de Espirulina en polvo (Arthrospira platensis). Cápsula: Gelatina / Vegetal (según envase).',
+      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
+      posologia: 'Consumir 2 cápsulas al día (equivalente a 600 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Dosificación equilibrada y versátil de espirulina pura (600 mg diarios), fuente natural de proteínas, vitaminas, minerales y clorofila para energía y equilibrio metabólico.',
+      descripcionParrafos: [
+        'La Espirulina 300 mg (Arthrospira platensis) ofrece una dosificación equilibrada y versátil de esta reconocida microalga azul-verdosa, ideal para quienes se inician en la suplementación natural o buscan un complemento nutricional ligero para el día a día. Cada porción diaria aporta 600 mg de espirulina pura, fuente natural de proteínas completas, vitaminas, minerales y pigmentos bioactivos como la clorofila y la ficocianina, diseñados para apoyar la energía, el equilibrio metabólico y el bienestar general.',
+        'Nutrición Completa y Proteínas de Alto Valor Biológico: Aporta aminoácidos esenciales, vitaminas y minerales que complementan la alimentación diaria y contribuyen al mantenimiento de la masa muscular.',
+        'Vitalidad y Metabolismo Energético: Sus micronutrientes naturales apoyan el metabolismo energético normal y colaboran en la reducción del cansancio y la fatiga cotidiana.',
+        'Defensa Antioxidante Natural: Su contenido de clorofila, betacarotenos y ficocianina contribuye a la protección de las células frente al estrés oxidativo, favoreciendo el cuidado celular.',
+        'Apoyo al Equilibrio Metabólico y Lipídico: Sus ácidos grasos esenciales y compuestos bioactivos colaboran en el mantenimiento de un metabolismo normal de los lípidos, actuando como respaldo dentro de un estilo de vida saludable y una dieta balanceada.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. No consumir en caso de fenilcetonuria o hipersensibilidad a alguno de sus componentes. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con 60 cápsulas de 300 mg',
+      modoUso: 'Consumir 2 cápsulas al día (equivalente a 600 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 51,
+      slug: 'probiolab-probioticos-30-capsulas',
+      nombre: 'Probiolab Probióticos x 30 cápsulas',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: '3 Cepas Probióticas (L. acidophilus, B. lactis, L. casei - 3 Billones UFC)',
+      categoria: 'Cuidado Digestivo',
+      formaFarmaceutica: 'Cápsulas',
+      imagenes: [
+        '/assets/images/products/portadas/probiolab-probioticos-30-capsulas.png'
+      ],
+      composicion: 'Mezcla probiótica de Lactobacillus acidophilus, Bifidobacterium lactis y Lactobacillus casei. Concentración garantizada: 3 Billones (3 x 10⁹) de UFC (Unidades Formadoras de Colonias) por cápsula.',
+      presentacion: 'Frasco con 30 cápsulas',
+      posologia: 'Consumir 1 cápsula al día con agua, preferentemente junto con una comida, o según indicación profesional.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Combinación sinérgica de 3 cepas probióticas seleccionadas (3 Billones de UFC por cápsula) para el equilibrio de la microbiota, tránsito digestivo y defensas naturales.',
+      descripcionParrafos: [
+        'Probiolab Probióticos aporta una combinación sinérgica de tres cepas probióticas seleccionadas (Lactobacillus acidophilus, Bifidobacterium lactis y Lactobacillus casei), con una concentración de 3 Billones de microorganismos activos por cápsula. Su fórmula está diseñada para favorecer el equilibrio de la microbiota intestinal, apoyar el tránsito digestivo normal y colaborar con las defensas naturales del organismo.',
+        'Equilibrio de la Microbiota Intestinal: Aporta microorganismos beneficiosos que contribuyen a mantener y restaurar el balance saludable de la flora intestinal, favoreciendo un entorno microbiano óptimo frente a factores externos.',
+        'Bienestar Digestivo y Tránsito Normal: Apoya la función digestiva diaria y colabora con un tránsito intestinal regular, ayudando a disminuir la sensación de pesadez o hinchazón ocasional.',
+        'Protección de la Barrera Digestiva: Favorece el mantenimiento de la integridad de la mucosa intestinal, contribuyendo al confort digestivo general y a una adecuada asimilación de nutrientes.',
+        'Apoyo al Sistema Inmunológico: Una microbiota equilibrada colabora con el funcionamiento normal de las defensas naturales del organismo, dado el estrecho vínculo entre la salud intestinal y la respuesta inmunitaria.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con 30 cápsulas',
+      modoUso: 'Consumir 1 cápsula al día con agua, preferentemente junto con una comida, o según indicación profesional.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa y del calor para preservar la viabilidad de los microorganismos probióticos.'
+    },
+    {
+      id: 52,
+      slug: 'propolab-c-spray-30ml',
+      nombre: 'Propolab-C Spray x 30 ml',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Extracto de Propóleo + Mentol + Esencia de Miel',
+      categoria: 'Salud Respiratoria e Inmunidad',
+      formaFarmaceutica: 'Spray',
+      imagenes: [
+        '/assets/images/products/portadas/propolab-c-spray-30ml.png'
+      ],
+      composicion: 'Agua Purificada, Glicerina, Extracto de Propóleo, Mentol, Esencia de Miel, Sucralosa, Ácido Benzoico, Metilparabeno.',
+      presentacion: 'Frasco atomizador bucal de 30 ml con estuche protector',
+      posologia: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), utilizar según necesidad durante el día.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Solución bucal en spray con Extracto de Propóleo, Mentol y Esencia de Miel para suavizar la garganta, refrescar al instante y apoyar las defensas naturales.',
+      descripcionParrafos: [
+        'Propolab-C Spray es una solución bucal práctica y refrescante formulada con Extracto de Propóleo, Mentol y Esencia de Miel. Su formato atomizador permite una aplicación directa en la cavidad bucofaríngea, diseñada para suavizar y humectar la garganta, brindar una sensación inmediata de frescura y bienestar respiratorio, y aportar compuestos antioxidantes naturales en cualquier momento del día.',
+        'Confort y Suavidad Bucofaríngea: La glicerina y el extracto de propóleo contribuyen a humectar y suavizar la mucosa de la garganta, ayudando a calmar la resequedad, aspereza o irritación leve causada por el aire frío, ambientes secos o el esfuerzo vocal.',
+        'Frescura Inmediata y Aliento Agradable: Gracias al mentol y la esencia de miel, proporciona una sensación refrescante y despejada en boca y garganta, dejando un sabor agradable y aliento fresco.',
+        'Aporte Antioxidante y Defensas Naturales: El propóleo es fuente natural de bioflavonoides que contribuyen a la protección celular frente al estrés oxidativo y colaboran con el funcionamiento normal de las defensas del organismo.',
+        'Aplicación Práctica y Portátil: Su envase de 30 ml con atomizador facilita una dosificación rápida, higiénica y localizada en cualquier lugar.',
+        'Advertencias y Precauciones: No administrar a niños menores de 1 año ni a personas con hipersensibilidad o alergia conocida a productos apícolas (propóleo o miel). Su uso en embarazadas, nodrizas o menores de 8 años debe realizarse bajo indicación profesional. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con válvula atomizadora de 30 ml y estuche individual',
+      modoUso: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), utilizar según necesidad durante el día.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz solar directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 53,
+      slug: 'propolab-c-spray-kids-30ml',
+      nombre: 'Propolab-C Spray Kids x 30 ml',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Extracto de Propóleo + Vitamina C + Mentol + Frambuesa y Miel',
+      categoria: 'Salud Respiratoria e Inmunidad',
+      formaFarmaceutica: 'Spray',
+      imagenes: [
+        '/assets/images/products/portadas/propolab-c-spray-kids-30ml.png'
+      ],
+      composicion: 'Agua Purificada, Glicerol, Extracto de Propóleo, Vitamina C (Ácido Ascórbico), Carboximetilcelulosa (C.M.C.), Mentol, Esencia de Frambuesa, Esencia de Miel, Sucralosa, Ácido Benzoico, Metilparabeno.',
+      presentacion: 'Frasco atomizador bucal de 30 ml con estuche protector',
+      posologia: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), aplicar según necesidad durante el día o según indicación profesional.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Solución bucal infantil en spray con Propóleo, Vitamina C y sabor Frambuesa-Miel para suavizar la garganta y apoyar las defensas naturales de los niños.',
+      descripcionParrafos: [
+        'Propolab-C Spray Kids es una solución bucal especialmente desarrollada para los niños, que combina Extracto de Propóleo y Vitamina C con un suave toque refrescante de Mentol y agradable sabor a Frambuesa y Miel. Su práctico formato en spray permite una aplicación directa en la garganta para suavizar y humectar la mucosa bucofaríngea, brindar una sensación de frescura reconfortante y apoyar el funcionamiento normal de las defensas durante los cambios de estación.',
+        'Apoyo al Sistema Inmunitario: Gracias a su aporte de Vitamina C, contribuye al funcionamiento normal del sistema inmunitario, acompañando las defensas naturales de los niños en épocas invernales o de alta exigencia escolar.',
+        'Suavidad y Protección para la Garganta: El glicerol y el extracto de propóleo ayudan a humectar y suavizar la mucosa de la garganta, aliviando la sensación de resequedad, picazón o aspereza leve causada por el aire frío o ambientes secos.',
+        'Protección Antioxidante Celular: La Vitamina C junto a los bioflavonoides naturales del propóleo contribuyen a la protección de las células frente al daño oxidativo.',
+        'Sabor Amigable y Aplicación Práctica: Su agradable sabor a frambuesa con un suave toque de miel y mentol facilita la aceptación en los niños, permitiendo una aplicación rápida e higiénica en cualquier momento del día.',
+        'Advertencias y Precauciones: No administrar a niños menores de 1 año ni a personas con alergia o hipersensibilidad conocida a productos apícolas (propóleo). En niños mayores, utilizar bajo la supervisión de un adulto. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con válvula atomizadora de 30 ml y estuche individual',
+      modoUso: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), aplicar según necesidad durante el día o según indicación profesional.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 52,
+      slug: 'propolab-c-spray-30ml',
+      nombre: 'Propolab-C Spray x 30 ml',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Extracto de Propóleo + Mentol + Esencia de Miel',
+      categoria: 'Salud Respiratoria e Inmunidad',
+      formaFarmaceutica: 'Spray',
+      imagenes: [
+        '/assets/images/products/portadas/propolab-c-spray-30ml.png'
+      ],
+      composicion: 'Agua Purificada, Glicerina, Extracto de Propóleo, Mentol, Esencia de Miel, Sucralosa, Ácido Benzoico, Metilparabeno.',
+      presentacion: 'Frasco atomizador bucal de 30 ml con estuche protector',
+      posologia: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), utilizar según necesidad durante el día.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Solución bucal en spray con Extracto de Propóleo, Mentol y Esencia de Miel para suavizar la garganta, refrescar al instante y apoyar las defensas naturales.',
+      descripcionParrafos: [
+        'Propolab-C Spray es una solución bucal práctica y refrescante formulada con Extracto de Propóleo, Mentol y Esencia de Miel. Su formato atomizador permite una aplicación directa en la cavidad bucofaríngea, diseñada para suavizar y humectar la garganta, brindar una sensación inmediata de frescura y bienestar respiratorio, y aportar compuestos antioxidantes naturales en cualquier momento del día.',
+        'Confort y Suavidad Bucofaríngea: La glicerina y el extracto de propóleo contribuyen a humectar y suavizar la mucosa de la garganta, ayudando a calmar la resequedad, aspereza o irritación leve causada por el aire frío, ambientes secos o el esfuerzo vocal.',
+        'Frescura Inmediata y Aliento Agradable: Gracias al mentol y la esencia de miel, proporciona una sensación refrescante y despejada en boca y garganta, dejando un sabor agradable y aliento fresco.',
+        'Aporte Antioxidante y Defensas Naturales: El propóleo es fuente natural de bioflavonoides que contribuyen a la protección celular frente al estrés oxidativo y colaboran con el funcionamiento normal de las defensas del organismo.',
+        'Aplicación Práctica y Portátil: Su envase de 30 ml con atomizador facilita una dosificación rápida, higiénica y localizada en cualquier lugar.',
+        'Advertencias y Precauciones: No administrar a niños menores de 1 año ni a personas con hipersensibilidad o alergia conocida a productos apícolas (propóleo o miel). Su uso en embarazadas, nodrizas o menores de 8 años debe realizarse bajo indicación profesional. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con válvula atomizadora de 30 ml y estuche individual',
+      modoUso: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), utilizar según necesidad durante el día.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz solar directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 53,
+      slug: 'propolab-c-spray-kids-30ml',
+      nombre: 'Propolab-C Spray Kids x 30 ml',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Extracto de Propóleo + Vitamina C + Mentol + Frambuesa y Miel',
+      categoria: 'Salud Respiratoria e Inmunidad',
+      formaFarmaceutica: 'Spray',
+      imagenes: [
+        '/assets/images/products/portadas/propolab-c-spray-kids-30ml.png'
+      ],
+      composicion: 'Agua Purificada, Glicerol, Extracto de Propóleo, Vitamina C (Ácido Ascórbico), Carboximetilcelulosa (C.M.C.), Mentol, Esencia de Frambuesa, Esencia de Miel, Sucralosa, Ácido Benzoico, Metilparabeno.',
+      presentacion: 'Frasco atomizador bucal de 30 ml con estuche protector',
+      posologia: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), aplicar según necesidad durante el día o según indicación profesional.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Solución bucal infantil en spray con Propóleo, Vitamina C y sabor Frambuesa-Miel para suavizar la garganta y apoyar las defensas naturales de los niños.',
+      descripcionParrafos: [
+        'Propolab-C Spray Kids es una solución bucal especialmente desarrollada para los niños, que combina Extracto de Propóleo y Vitamina C con un suave toque refrescante de Mentol y agradable sabor a Frambuesa y Miel. Su práctico formato en spray permite una aplicación directa en la garganta para suavizar y humectar la mucosa bucofaríngea, brindar una sensación de frescura reconfortante y apoyar el funcionamiento normal de las defensas durante los cambios de estación.',
+        'Apoyo al Sistema Inmunitario: Gracias a su aporte de Vitamina C, contribuye al funcionamiento normal del sistema inmunitario, acompañando las defensas naturales de los niños en épocas invernales o de alta exigencia escolar.',
+        'Suavidad y Protección para la Garganta: El glicerol y el extracto de propóleo ayudan a humectar y suavizar la mucosa de la garganta, aliviando la sensación de resequedad, picazón o aspereza leve causada por el aire frío o ambientes secos.',
+        'Protección Antioxidante Celular: La Vitamina C junto a los bioflavonoides naturales del propóleo contribuyen a la protección de las células frente al daño oxidativo.',
+        'Sabor Amigable y Aplicación Práctica: Su agradable sabor a frambuesa con un suave toque de miel y mentol facilita la aceptación en los niños, permitiendo una aplicación rápida e higiénica en cualquier momento del día.',
+        'Advertencias y Precauciones: No administrar a niños menores de 1 año ni a personas con alergia o hipersensibilidad conocida a productos apícolas (propóleo). En niños mayores, utilizar bajo la supervisión de un adulto. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con válvula atomizadora de 30 ml y estuche individual',
+      modoUso: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), aplicar según necesidad durante el día o según indicación profesional.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     }
   ];
 
