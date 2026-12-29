@@ -157,68 +157,6 @@ export class ProductsService {
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
     {
-      id: 6,
-      slug: 'colageno-hidrolizado-300mg',
-      nombre: 'Colágeno Hidrolizado 300 mg x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Colágeno Hidrolizado',
-      categoria: 'Salud Articular y Piel',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/colageno-hidrolizado-300mg.png',
-        '/assets/images/products/colageno-hidrolizado-300mg-pack.jpg'
-      ],
-      composicion: 'Colágeno Hidrolizado (300 mg). Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día con abundante agua, preferentemente con los alimentos, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Péptidos de colágeno de fácil absorción en presentación compacta. Ideal para complementar el cuidado diario de articulaciones, piel, cabello y uñas.',
-      descripcionParrafos: [
-        'El Colágeno Hidrolizado aporta aminoácidos esenciales en forma de péptidos de fácil absorción. Esta proteína es clave para el soporte estructural de los tejidos conectivos, constituyendo una excelente alternativa para complementar el cuidado diario de las articulaciones, la piel y las faneras (cabello y uñas).',
-        'Movilidad y Cuidado Articular: Aporta nutrientes esenciales que contribuyen a mantener el confort y la flexibilidad de las articulaciones y cartílagos en las actividades cotidianas.',
-        'Cuidado Cutáneo: Apoya la elasticidad y firmeza natural de la piel, colaborando en la preservación de su textura suave y de un aspecto saludable.',
-        'Fortalecimiento Capilar y Uñas: Nutre la matriz de uñas y cabello, favoreciendo su resistencia frente a la fragilidad o el quiebre diario.',
-        'Integridad Estructural: Aporta al mantenimiento general de los tejidos conectivos del cuerpo.'
-      ],
-      contenido: 'Frasco con 60 cápsulas de 300 mg',
-      modoUso: 'Consumir 2 cápsulas al día con abundante agua, preferentemente con los alimentos, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 7,
-      slug: 'colageno-plus-biotina-vitamina-c',
-      nombre: 'Colágeno Plus + (Biotina - Vitamina C) x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Colágeno Hidrolizado + Vitamina C + Biotina',
-      categoria: 'Salud Articular y Piel',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/colageno-plus-biotina-vitamina-c.png',
-        '/assets/images/products/colageno-plus-biotina-vitamina-c-pack.jpg'
-      ],
-      composicion: 'Colágeno Hidrolizado, Ácido Ascórbico (Vitamina C), Biotina (Vitamina B7), Almidón de Maíz. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día con un vaso de agua, preferentemente junto a las comidas principales, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Fórmula integral con Colágeno Hidrolizado, Vitamina C y Biotina para estimular la síntesis de colágeno, iluminación cutánea y soporte articular.',
-      descripcionParrafos: [
-        'Colágeno Plus + es una fórmula integral altamente biodisponible que combina péptidos de colágeno hidrolizado con Vitamina C y Biotina. Esta combinación enérgica está diseñada para estimular la producción natural de colágeno y favorecer el cuidado de tejidos conectivos, articulaciones, piel, cabello y uñas.',
-        'Sinergia en la Síntesis de Colágeno: La Vitamina C actúa como un cofactor indispensable que contribuye a la formación normal de colágeno en el cuerpo para el correcto funcionamiento de cartílagos, huesos, ligamentos, tendones y piel.',
-        'Nutrición e Iluminación Cutánea: Apoya la elasticidad, hidratación y firmeza de la piel, colaborando en la mejora de su textura y protegiendo a las células del daño oxidativo diario.',
-        'Fortalecimiento de Cabello y Uñas: La Biotina favorece el mantenimiento del cabello y la piel en condiciones normales, ayudando a fortalecer las uñas quebradizas o frágiles.',
-        'Soporte Articular y Estructural: Aporta aminoácidos y nutrientes esenciales que ayudan a preservar la movilidad, flexibilidad y resistencia de la estructura musculoesquelética.'
-      ],
-      contenido: 'Frasco con 60 cápsulas',
-      modoUso: 'Consumir 2 cápsulas al día con un vaso de agua, preferentemente junto a las comidas principales, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
       id: 8,
       slug: 'colon-detox-60-capsulas',
       nombre: 'COLON DETOX x 60 cápsulas',
@@ -281,36 +219,6 @@ export class ProductsService {
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
     {
-      id: 10,
-      slug: 'cranberries-500mg-60-capsulas',
-      nombre: 'Cranberries 500 mg x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Extracto de Cranberry / Arándano Rojo (Vaccinium macrocarpon)',
-      categoria: 'Salud Urinaria y Antioxidante',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/cranberries-500mg-60-capsulas.png'
-      ],
-      composicion: 'Extracto de Cranberry / Arándano Rojo (Vaccinium macrocarpon) 500 mg, Estearato de Magnesio. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con abundante agua, de preferencia en la mañana o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Extracto concentrado de Arándano Rojo rico en proantocianidinas (PACs) y antioxidantes, formulado para el bienestar de las vías urinarias y la protección celular.',
-      descripcionParrafos: [
-        'Cranberries 500 mg contiene un extracto concentrado de Arándano Rojo, reconocido por su riqueza natural en proantocianidinas (PACs), polifenoles y antioxidantes. Es un suplemento de origen natural diseñado para apoyar la salud de las vías urinarias y brindar protección celular contra el estrés oxidativo.',
-        'Soporte de las Vías Urinarias: Su alto contenido de proantocianidinas ayuda a dificultar la adhesión de agentes externos en las paredes del tracto urinario, favoreciendo la salud, higiene y equilibrio de la vejiga y vías urinarias.',
-        'Poder Antioxidante: Los polifenoles y flavonoides presentes en el arándano contribuyen a proteger las células frente al daño oxidativo, apoyando la vitalidad general, la salud cutánea y la nutrición capilar desde el interior.',
-        'Salud Cardiovascular Complementaria: Sus compuestos fitoquímicos colaboran en la protección del sistema cardiovascular, apoyando el mantenimiento de niveles saludables de lípidos en sangre en el marco de una alimentación equilibrada.',
-        'Cuidado Oral: Aporta al cuidado de la higiene bucal al dificultar la acumulación de placa en la superficie dental.'
-      ],
-      contenido: 'Frasco con 60 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con abundante agua, de preferencia en la mañana o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
       id: 11,
       slug: 'creatina-vitamina-c-60-capsulas',
       nombre: 'Creatina + Vitamina C x 60 cápsulas',
@@ -338,38 +246,6 @@ export class ProductsService {
       ],
       contenido: 'Frasco con 60 cápsulas',
       modoUso: 'Consumir 2 cápsulas al día con abundante agua o jugo natural, preferentemente antes o después de la actividad física, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 12,
-      slug: 'espirulina-500mg-60-capsulas',
-      nombre: 'Espirulina 500 mg x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Espirulina en polvo (Arthrospira platensis)',
-      categoria: 'Superalimentos y Nutrición',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/espirulina-500mg-60-capsulas.png',
-        '/assets/images/products/espirulina-500mg-pack.jpg'
-      ],
-      composicion: 'Cada cápsula contiene 500 mg de Espirulina en polvo (Arthrospira platensis). Cápsula: Gelatina / Vegetal (según envase).',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día (equivalente a 1.000 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Microalga azul-verdosa pura (1.000 mg por porción diaria) rica en proteínas completas, vitaminas, minerales, clorofila y ficocianina para vitalidad y equilibrio metabólico.',
-      descripcionParrafos: [
-        'La Espirulina (Arthrospira platensis) es una microalga azul-verdosa reconocida mundialmente por su extraordinaria densidad nutricional. Cada porción diaria aporta 1.000 mg de espirulina pura, constituyendo una fuente natural concentrada de proteínas de alto valor biológico, vitaminas, minerales y pigmentos antioxidantes como la clorofila y la ficocianina, ideal para apoyar la vitalidad diaria, el rendimiento físico y el equilibrio metabólico.',
-        'Aporte Proteico Completo y Nutrición Integral: Contiene un alto porcentaje de proteínas completas con aminoácidos esenciales, contribuyendo al mantenimiento y desarrollo de la masa muscular y complementando dietas activas o con requerimientos nutricionales elevados.',
-        'Energía, Vitalidad y Reducción del Cansancio: Su perfil natural de vitaminas del complejo B, hierro y minerales apoya el metabolismo energético normal y colabora en la disminución del cansancio y la fatiga diaria.',
-        'Protección Antioxidante y Clorofila: Rica en clorofila, betacarotenos y ficocianina, contribuye a la protección de las células frente al daño oxidativo y apoya los procesos naturales de depuración celular.',
-        'Soporte al Metabolismo Lipídico: Sus ácidos grasos esenciales y compuestos bioactivos colaboran en el mantenimiento de un metabolismo normal de los lípidos, integrándose como un complemento saludable dentro de una dieta equilibrada y hábitos activos.',
-        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. No consumir en caso de fenilcetonuria o hipersensibilidad a alguno de sus componentes. Mantener fuera del alcance de los niños.'
-      ],
-      contenido: 'Frasco con 60 cápsulas de 500 mg',
-      modoUso: 'Consumir 2 cápsulas al día (equivalente a 1.000 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
       vencimiento: '24 meses desde la fecha de elaboración.',
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
@@ -623,38 +499,6 @@ export class ProductsService {
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
     {
-      id: 21,
-      slug: 'multivitaminico-300mg-30-capsulas',
-      nombre: 'Multivitamínico 300 mg x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Vitaminas Liposolubles (A, D, E), Hidrosolubles (C, Complejo B) + Calcio',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/multivitaminico-300mg-30-capsulas.png',
-        '/assets/images/products/multivitaminico-300mg-pack.jpg'
-      ],
-      composicion: 'Carbonato de Calcio, Retinol (Vitamina A), Ácido Ascórbico (Vitamina C), Colecalciferol (Vitamina D3), Tocoferol (Vitamina E), Tiamina Mononitrato (Vit. B1), Riboflavina (Vit. B2), Niacinamida (Vit. B3), Ácido Pantoténico (Vit. B5), Piridoxina (Vit. B6), Biotina (Vit. B7), Ácido Fólico (Vit. B9), Cianocobalamina (Vit. B12), Almidón de maíz, Celulosa microcristalina. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente por la mañana junto con el desayuno, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Fórmula balanceada con vitaminas A, C, D, E, complejo B y calcio para complementar la nutrición diaria, reforzar defensas y energía.',
-      descripcionParrafos: [
-        'El Multivitamínico reúne una selección equilibrada de vitaminas liposolubles (A, D, E), hidrosolubles (C y Complejo B) y minerales esenciales en una práctica dosis diaria. Esta fórmula está concebida para complementar los requerimientos nutricionales diarios, apoyar las defensas naturales del organismo y favorecer la vitalidad física y mental.',
-        'Soporte de las Defensas e Inmunidad: Las Vitaminas A, C, D, B6, B9 y B12 contribuyen al funcionamiento normal del sistema inmunitario, reforzando la protección natural del cuerpo ante los desafíos diarios.',
-        'Visión y Mantenimiento de Tejidos: La Vitamina A (Retinol) contribuye al mantenimiento de la visión en condiciones normales y al cuidado adecuado de la piel y las mucosas.',
-        'Energía y Reducción del Cansancio: El complejo de vitaminas B (B1, B2, B3, B5, B6, B12) junto a la Vitamina C favorecen el metabolismo energético normal, ayudando a disminuir la sensación de fatiga y agotamiento.',
-        'Protección Antioxidante Celular: Las Vitaminas C y E contribuyen a la protección de las células frente al daño oxidativo causado por los radicales libres.',
-        'Salud Ósea y Estructural: La combinación de Calcio y Vitamina D3 colabora en el mantenimiento de los huesos y dientes en condiciones normales, facilitando una adecuada absorción de minerales.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente por la mañana con el desayuno, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
       id: 22,
       slug: 'minilab-multivitaminico-jarabe-125ml',
       nombre: 'Minilab Multivitamínico Jarabe 125 ml',
@@ -686,69 +530,6 @@ export class ProductsService {
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
     {
-      id: 23,
-      slug: 'multivitaminico-forte-300mg-30-capsulas',
-      nombre: 'Multivitamínico Forte 300 mg x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Vitaminas + Minerales + Probióticos (3 Cepas) + Prebióticos (FOS)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/multivitaminico-forte-300mg-30-capsulas.png',
-        '/assets/images/products/multivitaminico-forte-300mg-pack.jpg'
-      ],
-      composicion: 'Fosfato Monopotásico, Carbonato de Calcio, Ácido Ascórbico (Vitamina C), Fosfato Tricálcico, Sulfato Ferroso, Vitamina A Acetato, Óxido de Magnesio, Sulfato de Manganeso, Sulfato de Zinc, Pantotenato de Calcio (Vit. B5), Riboflavina (Vit. B2), Niacinamida (Vit. B3), Mononitrato de Tiamina (Vit. B1), Clorhidrato de Piridoxina (Vit. B6), Cianocobalamina (Vit. B12), Bifidobacterium animalis lactis, Lactobacillus acidophilus, Lactobacillus casei, Fructo-oligosacáridos (FOS), Almidón de maíz, Maltodextrina, Estearato de Magnesio, Dióxido de Silicio. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con abundante agua, preferentemente por la mañana con el desayuno, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Fórmula integral de alta complejidad con vitaminas, minerales esenciales, 3 cepas probióticas y prebióticos (FOS) para microbiota, defensas y vitalidad.',
-      descripcionParrafos: [
-        'Multivitamínico Forte es una fórmula integral de alta complejidad que combina un amplio espectro de vitaminas, minerales esenciales, cepas probióticas y fibra prebiótica (FOS). Está diseñada para brindar un soporte nutricional avanzado, potenciar la función inmunológica, apoyar el rendimiento físico-mental y favorecer el equilibrio de la microbiota intestinal.',
-        'Sostenimiento de la Microbiota e Inmunidad Intestinal: La combinación de probióticos y FOS (prebióticos) colabora en el mantenimiento de la flora intestinal en condiciones saludables, favoreciendo la digestión de nutrientes y reforzando las defensas naturales del organismo desde el intestino.',
-        'Energía, Vitalidad y Formación Sanguínea: El complejo de Vitaminas B, junto al Hierro y Manganeso, favorecen el metabolismo energético normal y la formación adecuada de glóbulos rojos, ayudando a reducir la sensación de fatiga y cansancio.',
-        'Refuerzo Inmunológico Avanzado: Las Vitaminas A y C, en conjunto con minerales como el Zinc, Hierro y Manganeso, contribuyen al funcionamiento normal del sistema inmunitario y a la protección celular frente al daño oxidativo.',
-        'Rendimiento Cognitivo y Función Nerviosa: El Zinc y el Magnesio apoyan la función cognitiva, la síntesis de proteínas y el equilibrio del sistema nervioso, favoreciendo la concentración y la claridad mental.',
-        'Salud Óssea y Función Muscular: La sinergia de Calcio, Fósforo, Magnesio y Potasio colabora con el mantenimiento de huesos fuertes y contribuye al funcionamiento normal de los músculos y al equilibrio electrolítico.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con abundante agua, preferentemente por la mañana con el desayuno, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 24,
-      slug: 'omega-3-30-capsulas',
-      nombre: 'Omega 3 x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Aceite de Pescado Concentrado (EPA y DHA)',
-      categoria: 'Salud Cardiovascular y Bienestar',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/omega-3-30-capsulas.png',
-        '/assets/images/products/omega-3-30-capsulas-pack.jpg'
-      ],
-      composicion: 'Aceite de Pescado concentrado (fuente natural de ácidos grasos EPA y DHA). Cápsula blanda: Gelatina, Glicerina, Agua purificada.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente junto a una comida principal, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Ácidos grasos esenciales EPA y DHA derivados de aceite de pescado refinado para el cuidado cardiovascular, función cerebral y visión.',
-      descripcionParrafos: [
-        'Omega 3 aporta una fuente concentrada de ácidos grasos esenciales EPA (Ácido Eicosapentaenoico) y DHA (Ácido Docosahexaenoico) obtenidos de aceite de pescado refinado. Estos nutrientes esenciales no son sintetizados de forma eficiente por el organismo, por lo que su consumo suplementario es ideal para respaldar la salud cardiovascular, cerebral y la visión.',
-        'Salud Cardiovascular: Los ácidos grasos EPA y DHA contribuyen al funcionamiento normal del corazón, apoyando la salud del sistema circulatorio.',
-        'Soporte de Lipídico y Circulatorio: Su consumo habitual dentro de una dieta balanceada colabora en el mantenimiento de niveles saludables de triglicéridos en sangre, promoviendo un buen flujo sanguíneo.',
-        'Función Cerebral y Cognitiva: El DHA contribuye al mantenimiento de la función cerebral normal, favoreciendo la agilidad mental y la concentración.',
-        'Cuidado de la Visión: El aporte de DHA ayuda a mantener la visión en condiciones normales, protegiendo la salud ocular frente al desgaste diario.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente junto a una comida principal, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
       id: 25,
       slug: 'osteolab-plus-30-capsulas',
       nombre: 'Osteolab Plus x 30 cápsulas',
@@ -776,36 +557,6 @@ export class ProductsService {
       ],
       contenido: 'Frasco con 30 cápsulas',
       modoUso: 'Consumir 1 cápsula al día con un vaso de agua, de preferencia junto a una comida principal, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 26,
-      slug: 'aceite-pepa-calabaza-30-capsulas',
-      nombre: 'Aceite de Pepa de Calabaza x 30 cápsulas blandas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Aceite de Pepa de Calabaza (Cucurbita pepo)',
-      categoria: 'Salud Prostática y Urinaria',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/aceite-pepa-calabaza-30-capsulas.png',
-        '/assets/images/products/aceite-pepa-calabaza-30-capsulas-pack.jpg'
-      ],
-      composicion: 'Aceite de Pepa de Calabaza (Cucurbita pepo). Cápsula blanda: Gelatina, Glicerina, Agua purificada.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas blandas)',
-      posologia: 'Consumir 1 cápsula blanda al día con un vaso de agua, preferentemente junto a una comida principal, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Extracto lipídico rico en fitoesteroles, ácidos grasos esenciales y vitamina E para el confort urinario, salud prostática y protección celular.',
-      descripcionParrafos: [
-        'El Aceite de Pepa de Calabaza es un extracto lipídico natural caracterizado por su alto contenido en ácidos grasos esenciales (como el ácido linoleico y oleico), fitoesteroles, carotenoides y vitamina E. Este perfil bioactivo está diseñado para brindar un soporte integral al confort urinario y la salud prostática, además de ofrecer una potente protección celular.',
-        'Soporte de la Salud Prostática y Urinaria: Sus fitoesteroles y fitoquímicos naturales contribuyen al mantenimiento del funcionamiento normal de la próstata, favoreciendo el flujo y el confort del tracto urinario inferior.',
-        'Protección Antioxidante y Celular: Su riqueza en carotenoides y Vitamina E ayuda a proteger las células frente al daño oxidativo provocado por los radicales libres, apoyando el bienestar de las membranas celulares.',
-        'Perfil Lipídico Saludable: Aporta ácidos grasos esenciales insaturados que colaboran con el mantenimiento del equilibrio lipídico del organismo dentro de un estilo de vida saludable.'
-      ],
-      contenido: 'Frasco con 30 cápsulas blandas',
-      modoUso: 'Consumir 1 cápsula blanda al día con un vaso de agua, preferentemente junto a una comida principal, o según indicación profesional.',
       vencimiento: '24 meses desde la fecha de elaboración.',
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
@@ -1026,226 +777,6 @@ export class ProductsService {
       ],
       contenido: 'Frasco con 30 cápsulas',
       modoUso: 'Consumir 1 cápsula al día con un vaso de agua, de preferencia junto a una comida principal, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 34,
-      slug: 'vitamina-c-zinc-60-capsulas',
-      nombre: 'Vitamina C + Zinc x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Ácido Ascórbico (Vitamina C 500 mg) + Zinc (20 mg)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/vitamina-c-zinc-60-capsulas.png',
-        '/assets/images/products/vitamina-c-zinc-60-capsulas-pack.jpg'
-      ],
-      composicion: 'Ácido Ascórbico (Vitamina C 500 mg), Sulfato de Zinc / Gluconato de Zinc (20 mg de Zinc elemental). Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día con abundante agua, de preferencia acompañadas de una comida principal, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Fórmula sinérgica de Ácido Ascórbico y Zinc para reforzar las defensas inmunitarias, brindar potente protección antioxidante y estimular la síntesis de colágeno.',
-      descripcionParrafos: [
-        'Vitamina C + Zinc es un suplemento alimenticio de acción sinérgica que combina una alta concentración de Ácido Ascórbico con el mineral traza Zinc. Esta potente alianza nutricional está concebida para reforzar la respuesta inmunológica, proteger las células frente al daño oxidativo y estimular la firmeza y salud de la piel.',
-        'Refuerzo Inmunológico de Doble Acción: La Vitamina C y el Zinc contribuyen al funcionamiento normal del sistema inmunitario, apoyando las defensas naturales del organismo para responder eficazmente ante las agresiones ambientales y los cambios de estación.',
-        'Potente Protección Antioxidante Celular: La acción combinada de la Vitamina C y el Zinc contribuye a la protección de las células frente al daño oxidativo provocado por los radicales libres, retardando los efectos del estrés celular y el envejecimiento prematuro de los tejidos.',
-        'Síntesis de Colágeno y Salud Cutánea: La Vitamina C contribuye a la formación normal de colágeno para el funcionamiento adecuado de la piel, cartílagos y vasos sanguíneos, favoreciendo la elasticidad, firmeza y capacidad natural de reparación de la piel.',
-        'Metabolismo y Energía: Favorecen el metabolismo energético normal y disminuyen el cansancio y la fatiga, además de respaldar la síntesis normal de proteínas y el mantenimiento de las barreras mucosas.'
-      ],
-      contenido: 'Frasco con 60 cápsulas',
-      modoUso: 'Consumir 2 cápsulas al día con abundante agua, de preferencia acompañadas de una comida principal, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 35,
-      slug: 'vitamina-c-500mg-30-capsulas',
-      nombre: 'Vitamina C 500 mg x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Ácido Ascórbico (Vitamina C 500 mg)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/vitamina-c-500mg-30-capsulas.png',
-        '/assets/images/products/vitamina-c-500mg-30-capsulas-pack.jpg'
-      ],
-      composicion: 'Ácido Ascórbico (Vitamina C 500 mg). Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente junto al desayuno o comida principal, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Nutriente esencial en dosis concentrada de 500 mg para reforzar las defensas inmunes, estimular la síntesis de colágeno, mejorar la absorción de hierro y brindar protección antioxidante.',
-      descripcionParrafos: [
-        'La Vitamina C (Ácido Ascórbico) es un nutriente hidrosoluble e hidrófilo esencial que el cuerpo no sintetiza de manera endógena. Aporta una dosis concentrada de 500 mg por cápsula, concebida para reforzar la respuesta defensiva del organismo, potenciar la absorción de hierro, apoyar la producción natural de colágeno y brindar una potente protección antioxidante.',
-        'Soporte de las Defensas Naturales: La Vitamina C contribuye al funcionamiento normal del sistema inmunitario, apoyando las barreras de defensa durante y después de la actividad física o ante variaciones climáticas.',
-        'Optimizador de la Absorción de Hierro: Mejora la absorción del hierro no hemo procedente de los alimentos, colaborando en el mantenimiento de niveles sanguíneos óptimos de este mineral vital.',
-        'Síntesis de Colágeno y Tejidos Conectivos: Contribuye a la formación normal de colágeno para el funcionamiento adecuado de los vasos sanguíneos, huesos, cartílagos, encías y piel, favoreciendo el mantenimiento de las estructuras corporales.',
-        'Protección Antioxidante y Energía: Contribuye a la protección de las células frente al daño oxidativo provocado por el estrés ambiental y los radicales libres, además de favorecer el metabolismo energético normal y la reducción del cansancio.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente junto al desayuno o comida principal, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 36,
-      slug: 'vitamina-c-500mg-60-capsulas',
-      nombre: 'Vitamina C 500 mg x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Ácido Ascórbico (Vitamina C 500 mg)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/vitamina-c-500mg-60-capsulas.png',
-        '/assets/images/products/vitamina-c-500mg-60-capsulas-pack.jpg'
-      ],
-      composicion: 'Ácido Ascórbico (Vitamina C 500 mg). Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día con abundante agua, preferentemente distribuidas junto con las comidas principales, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Aporte continuo y concentrado de Vitamina C para reforzar las defensas inmunitarias, optimizar la absorción de hierro, apoyar la formación de colágeno y reducir el cansancio.',
-      descripcionParrafos: [
-        'La Vitamina C (Ácido Ascórbico) es un nutriente esencial que actúa como un potente agente antioxidante en el organismo. Esta presentación de 60 cápsulas permite un aporte continuo y concentrado diseñado para reforzar el sistema inmunitario, optimizar la absorción de hierro, estimular la síntesis natural de colágeno y favorecer la protección antioxidante frente al desgaste diario.',
-        'Refuerzo del Sistema Inmunitario: La Vitamina C contribuye al funcionamiento normal del sistema inmunitario, apoyando las defensas naturales del organismo frente a cambios de estación y agentes externos.',
-        'Optimización de la Absorción de Hierro: Mejora la absorción del hierro de origen vegetal (no hemo) presente en la dieta, apoyando el mantenimiento de niveles saludables de este mineral esencial.',
-        'Formación de Colágeno y Salud Articular/Cutánea: Contribuye a la formación normal de colágeno para el funcionamiento adecuado de los cartílagos, huesos, vasos sanguíneos, encías y piel, favoreciendo la firmeza de los tejidos conectivos.',
-        'Protección Antioxidante y Reducción de la Fatiga: Contribuye a la protección de las células frente al daño oxidativo y favorece el metabolismo energético normal, ayudando a reducir el cansancio y el agotamiento físico.'
-      ],
-      contenido: 'Frasco con 60 cápsulas',
-      modoUso: 'Consumir 2 cápsulas al día con abundante agua, preferentemente distribuidas junto con las comidas principales, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 37,
-      slug: 'vitamina-c-1000mg-30-capsulas',
-      nombre: 'Vitamina C 1000 mg x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Ácido Ascórbico (Vitamina C 1000 mg)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/vitamina-c-1000mg-30-capsulas.png',
-        '/assets/images/products/vitamina-c-1000mg-30-capsulas-pack.jpg'
-      ],
-      composicion: 'Ácido Ascórbico (Vitamina C) 1000 mg. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con abundante agua, preferentemente por la mañana junto con el desayuno, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Fórmula intensiva de alta potencia con 1000 mg de Vitamina C por cápsula para un soporte inmune reforzado, máxima acción antioxidante y síntesis de colágeno.',
-      descripcionParrafos: [
-        'La Vitamina C (Ácido Ascórbico) en alta concentración de 1000 mg aporta una dosis intensiva de este nutriente esencial hidrosoluble. Su formato de alta potencia está diseñado para potenciar la respuesta inmunológica, maximizar la protección antioxidante frente al estrés celular, mejorar la absorción de hierro y respaldar la producción de colágeno en los tejidos corporales.',
-        'Soporte Intensivo de la Inmunidad: La Vitamina C contribuye al funcionamiento normal del sistema inmunitario, reforzando las defensas naturales del cuerpo ante exigencias físicas, cambios de estación o factores ambientales.',
-        'Potente Acción Antioxidante: Contribuye a la protección de las células frente al daño oxidativo generado por los radicales libres, ayudando a frenar el envejecimiento y desgaste celular prematuro.',
-        'Optimización de la Absorción de Hierro: Mejora la absorción del hierro de origen vegetal en el tracto digestivo, apoyando el mantenimiento de niveles sanguíneos adecuados de este mineral.',
-        'Síntesis de Colágeno y Salud Articular y Cutánea: Contribuye a la formación normal de colágeno para el funcionamiento adecuado de cartílagos, huesos, vasos sanguíneos, encías y piel, favoreciendo la firmeza de los tejidos conectivos.',
-        'Reducción de la Fatiga y Metabolismo: Favorece el metabolismo energético normal, colaborando activamente en la disminución del cansancio y la fatiga diaria.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con abundante agua, preferentemente por la mañana junto con el desayuno, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 38,
-      slug: 'vitamina-d3-800ui-30-capsulas',
-      nombre: 'Vitamina D3 800 UI x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Colecalciferol (Vitamina D3 800 UI / 20 µg)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/vitamina-d3-800ui-30-capsulas.png',
-        '/assets/images/products/vitamina-d3-800ui-30-capsulas-pack.jpg'
-      ],
-      composicion: 'Colecalciferol (Vitamina D3 800 UI - 20 µg), Celulosa Microcristalina. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente junto con una comida que contenga materia grasa para optimizar su absorción, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Forma activa y altamente biodisponible de Vitamina D3 para optimizar la absorción de calcio y fósforo, fortalecer la masa ósea y respaldar la respuesta inmunitaria.',
-      descripcionParrafos: [
-        'La Vitamina D3 (Colecalciferol) es la forma biológicamente activa y de mayor biodisponibilidad de la vitamina D. Este nutriente liposoluble esencial es fundamental para favorecer la absorción y utilización del calcio y fósforo, mantener la densidad y fortaleza ósea, y respaldar la respuesta inmunológica natural.',
-        'Absorción y Fijación del Calcio: La Vitamina D contribuye a la absorción y utilización normal del calcio y del fósforo en el tracto digestivo, así como al mantenimiento de niveles normales de calcio en sangre.',
-        'Salud Ósea y Dental: Contribuye al mantenimiento de los huesos y dientes en condiciones normales, ayudando a preservar la estructura y densidad del sistema esquelético a lo largo de la vida.',
-        'Soporte del Sistema Inmunitario: Contribuye al funcionamiento normal del sistema inmunitario, apoyando las defensas naturales del organismo frente a factores ambientales.',
-        'Función Muscular y Cardiovascular: Contribuye al mantenimiento de la función muscular normal, favoreciendo la fuerza, la coordinación motora y el bienestar del sistema circulatorio.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 cápsula al día con un vaso de agua, preferentemente junto con una comida que contenga materia grasa para optimizar su absorción, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 39,
-      slug: 'vitamina-e-400ui-30-capsulas',
-      nombre: 'Vitamina E 400 UI x 30 cápsulas blandas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'DL-Alfa Tocoferol (Vitamina E 400 UI / 400 mg)',
-      categoria: 'Vitaminas y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/vitamina-e-400ui-30-capsulas.png',
-        '/assets/images/products/vitamina-e-400ui-30-capsulas-pack.png'
-      ],
-      composicion: 'DL-Alfa Tocoferol (Vitamina E 400 mg por porción de 1 cápsula), Aceite de Soya. Cápsula blanda: Gelatina, Glicerina, Agua purificada.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas blandas)',
-      posologia: 'Consumir 1 cápsula blanda al día con un vaso de agua, preferentemente junto con una comida principal (para favorecer su absorción al ser liposoluble), o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Nutriente liposoluble en cápsulas blandas softgel de alta biodisponibilidad para una potente protección antioxidante celular, nutrición cutánea y soporte cardiovascular.',
-      descripcionParrafos: [
-        'La Vitamina E (DL-Alfa Tocoferol) es un nutriente liposoluble con una destacada acción antioxidante en el organismo. Formulada en cápsulas blandas con base lipídica para maximizar su biodisponibilidad, esta vitamina es fundamental para proteger las células frente al estrés oxidativo, favorecer la salud de la piel y dar soporte al sistema cardiovascular e inmunitario.',
-        'Protección Antioxidante Celular: La Vitamina E contribuye a la protección de las células frente al daño oxidativo, neutralizando el efecto de los radicales libres y preservando la integridad de las membranas celulares.',
-        'Cuidado y Salud Cutánea: Colabora en la nutrición de la epidermis y la protección de los tejidos cutáneos, apoyando la retención de humedad, la elasticidad natural y el mantenimiento de la piel frente al envejecimiento ambiental.',
-        'Soporte Cardiovascular: Favorece la protección de las estructuras lipídicas y vasos sanguíneos frente a la oxidación, colaborando con la salud cardiovascular en el marco de una dieta equilibrada.',
-        'Refuerzo del Sistema Inmunitario: Contribuye al funcionamiento normal del sistema inmunitario, apoyando la respuesta defensiva celular en adultos.'
-      ],
-      contenido: 'Frasco con 30 cápsulas blandas (700 mg c/u)',
-      modoUso: 'Consumir 1 cápsula blanda al día con un vaso de agua, preferentemente junto con una comida principal, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 40,
-      slug: 'zinc-15mg-30-capsulas',
-      nombre: 'Zinc 15 mg x 30 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Sulfato de Zinc (Zinc elemental 15 mg)',
-      categoria: 'Minerales y Suplementos',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/zinc-15mg-30-capsulas.png',
-        '/assets/images/products/zinc-15mg-30-capsulas-pack.jpg'
-      ],
-      composicion: 'Sulfato de Zinc (equivalente a 15 mg de Zinc elemental), Celulosa Microcristalina. Cápsula: Gelatina.',
-      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
-      posologia: 'Consumir 1 a 2 cápsulas al día con abundante agua, preferentemente junto a una comida principal, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Mineral traza esencial con 15 mg de Zinc elemental para reforzar las defensas inmunológicas, protección celular antioxidante, balance hormonal y salud de piel, cabello y uñas.',
-      descripcionParrafos: [
-        'El Zinc es un mineral traza esencial implicado en más de 300 reacciones enzimáticas en el organismo. Aporta 15 mg de Zinc elemental por cápsula, constituyendo un pilar fundamental para reforzar la respuesta inmunológica, apoyar la salud reproductiva y hormonal, favorecer la síntesis de proteínas y mantener la integridad de la piel, cabello y uñas.',
-        'Soporte del Sistema Inmunitario: El Zinc contribuye al funcionamiento normal del sistema inmunitario, apoyando las defensas naturales del organismo frente a factores ambientales.',
-        'Protección Antioxidante Celular: Contribuye a la protección de las células frente al daño oxidativo, resguardando las estructuras celulares del envejecimiento prematuro.',
-        'Salud Reproductiva y Balance Hormonal: Contribuye a la fertilidad y reproducción normales, además de colaborar en el mantenimiento de niveles normales de testosterona en sangre.',
-        'Síntesis de Proteínas y División Celular: Contribuye a la síntesis proteica normal y participa en el proceso de división celular, favoreciendo la renovación y regeneración de los tejidos.',
-        'Mantenimiento de Piel, Cabello y Uñas: Contribuye al mantenimiento de la piel, cabello y uñas en condiciones normales, apoyando su estructura, firmeza y vitalidad.',
-        'Metabolismo de Macronutrientes: Contribuye al metabolismo normal de los carbohidratos, ácidos grasos y la Vitamina A, optimizando el aprovechamiento de los nutrientes consumidos.'
-      ],
-      contenido: 'Frasco con 30 cápsulas',
-      modoUso: 'Consumir 1 a 2 cápsulas al día con abundante agua, preferentemente junto a una comida principal, o según indicación profesional.',
       vencimiento: '24 meses desde la fecha de elaboración.',
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
@@ -1535,37 +1066,6 @@ export class ProductsService {
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
     {
-      id: 50,
-      slug: 'espirulina-300mg-60-capsulas',
-      nombre: 'Espirulina 300 mg x 60 cápsulas',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Espirulina en polvo (Arthrospira platensis)',
-      categoria: 'Superalimentos y Nutrición',
-      formaFarmaceutica: 'Cápsulas',
-      imagenes: [
-        '/assets/images/products/portadas/espirulina-300mg-60-capsulas.png'
-      ],
-      composicion: 'Cada cápsula contiene 300 mg de Espirulina en polvo (Arthrospira platensis). Cápsula: Gelatina / Vegetal (según envase).',
-      presentacion: 'Frasco con sello de seguridad (60 cápsulas)',
-      posologia: 'Consumir 2 cápsulas al día (equivalente a 600 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Dosificación equilibrada y versátil de espirulina pura (600 mg diarios), fuente natural de proteínas, vitaminas, minerales y clorofila para energía y equilibrio metabólico.',
-      descripcionParrafos: [
-        'La Espirulina 300 mg (Arthrospira platensis) ofrece una dosificación equilibrada y versátil de esta reconocida microalga azul-verdosa, ideal para quienes se inician en la suplementación natural o buscan un complemento nutricional ligero para el día a día. Cada porción diaria aporta 600 mg de espirulina pura, fuente natural de proteínas completas, vitaminas, minerales y pigmentos bioactivos como la clorofila y la ficocianina, diseñados para apoyar la energía, el equilibrio metabólico y el bienestar general.',
-        'Nutrición Completa y Proteínas de Alto Valor Biológico: Aporta aminoácidos esenciales, vitaminas y minerales que complementan la alimentación diaria y contribuyen al mantenimiento de la masa muscular.',
-        'Vitalidad y Metabolismo Energético: Sus micronutrientes naturales apoyan el metabolismo energético normal y colaboran en la reducción del cansancio y la fatiga cotidiana.',
-        'Defensa Antioxidante Natural: Su contenido de clorofila, betacarotenos y ficocianina contribuye a la protección de las células frente al estrés oxidativo, favoreciendo el cuidado celular.',
-        'Apoyo al Equilibrio Metabólico y Lipídico: Sus ácidos grasos esenciales y compuestos bioactivos colaboran en el mantenimiento de un metabolismo normal de los lípidos, actuando como respaldo dentro de un estilo de vida saludable y una dieta balanceada.',
-        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. No consumir en caso de fenilcetonuria o hipersensibilidad a alguno de sus componentes. Mantener fuera del alcance de los niños.'
-      ],
-      contenido: 'Frasco con 60 cápsulas de 300 mg',
-      modoUso: 'Consumir 2 cápsulas al día (equivalente a 600 mg de espirulina diaria) con abundante agua, preferentemente antes de las comidas principales, o según indicación profesional.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
-    },
-    {
       id: 51,
       slug: 'probiolab-probioticos-30-capsulas',
       nombre: 'Probiolab Probióticos x 30 cápsulas',
@@ -1658,66 +1158,159 @@ export class ProductsService {
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
     },
     {
-      id: 52,
-      slug: 'propolab-c-spray-30ml',
-      nombre: 'Propolab-C Spray x 30 ml',
+      id: 54,
+      slug: 'acido-folico-400mcg-30-capsulas',
+      nombre: 'Ácido Fólico 400 mcg x 30 cápsulas',
       laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Extracto de Propóleo + Mentol + Esencia de Miel',
-      categoria: 'Salud Respiratoria e Inmunidad',
-      formaFarmaceutica: 'Spray',
+      principioActivo: 'Ácido Fólico (Vitamina B9) 400 mcg',
+      categoria: 'Vitaminas y Suplementos',
+      formaFarmaceutica: 'Cápsulas',
       imagenes: [
-        '/assets/images/products/portadas/propolab-c-spray-30ml.png'
+        '/assets/images/products/portadas/acido-folico-400mcg-30-capsulas.png'
       ],
-      composicion: 'Agua Purificada, Glicerina, Extracto de Propóleo, Mentol, Esencia de Miel, Sucralosa, Ácido Benzoico, Metilparabeno.',
-      presentacion: 'Frasco atomizador bucal de 30 ml con estuche protector',
-      posologia: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), utilizar según necesidad durante el día.',
+      composicion: 'Cada cápsula contiene 400 mcg de Ácido Fólico (Vitamina B9), celulosa microcristalina y cápsula de gelatina.',
+      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
+      posologia: 'Consumir 1 cápsula al día con abundante agua, o según indicación de un profesional de la salud.',
       clasificacion: 'venta-directa',
       nuevo: true,
       destacado: true,
-      descripcionCorta: 'Solución bucal en spray con Extracto de Propóleo, Mentol y Esencia de Miel para suavizar la garganta, refrescar al instante y apoyar las defensas naturales.',
+      descripcionCorta: 'Suplemento de Vitamina B9 (400 mcg) formulado para apoyar la formación normal de células sanguíneas, la división celular, el embarazo y la reducción de la fatiga.',
       descripcionParrafos: [
-        'Propolab-C Spray es una solución bucal práctica y refrescante formulada con Extracto de Propóleo, Mentol y Esencia de Miel. Su formato atomizador permite una aplicación directa en la cavidad bucofaríngea, diseñada para suavizar y humectar la garganta, brindar una sensación inmediata de frescura y bienestar respiratorio, y aportar compuestos antioxidantes naturales en cualquier momento del día.',
-        'Confort y Suavidad Bucofaríngea: La glicerina y el extracto de propóleo contribuyen a humectar y suavizar la mucosa de la garganta, ayudando a calmar la resequedad, aspereza o irritación leve causada por el aire frío, ambientes secos o el esfuerzo vocal.',
-        'Frescura Inmediata y Aliento Agradable: Gracias al mentol y la esencia de miel, proporciona una sensación refrescante y despejada en boca y garganta, dejando un sabor agradable y aliento fresco.',
-        'Aporte Antioxidante y Defensas Naturales: El propóleo es fuente natural de bioflavonoides que contribuyen a la protección celular frente al estrés oxidativo y colaboran con el funcionamiento normal de las defensas del organismo.',
-        'Aplicación Práctica y Portátil: Su envase de 30 ml con atomizador facilita una dosificación rápida, higiénica y localizada en cualquier lugar.',
-        'Advertencias y Precauciones: No administrar a niños menores de 1 año ni a personas con hipersensibilidad o alergia conocida a productos apícolas (propóleo o miel). Su uso en embarazadas, nodrizas o menores de 8 años debe realizarse bajo indicación profesional. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.'
+        'El Ácido Fólico 400 mcg (Vitamina B9) es un suplemento alimentario formulado para ayudar a cubrir los requerimientos diarios y complementar una dieta que no aporta suficiente folato natural (presente en verduras de hoja verde, legumbres y frutas). Esta vitamina hidrosoluble cumple un rol esencial en el crecimiento normal de los tejidos maternos durante el embarazo, la formación adecuada de células sanguíneas y el proceso de división celular.',
+        'Apoyo en Etapa de Embarazo y División Celular: Los folatos contribuyen al crecimiento de los tejidos maternos durante el embarazo y participan activamente en la síntesis normal de aminoácidos y en el proceso de división celular.',
+        'Formación Normal de Células Sanguíneas: Contribuye a la formación normal de las células sanguíneas (como los glóbulos rojos), apoyando la oxigenación y el funcionamiento adecuado del organismo.',
+        'Reducción del Cansancio y la Fatiga: Ayuda a disminuir el cansancio y la fatiga, colaborando con el metabolismo energético y el bienestar diario.',
+        'Respaldo al Sistema Inmunitario y Función Psicológica: Contribuye al funcionamiento normal del sistema inmunitario y apoya el mantenimiento de una función psicológica normal.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. Mantener fuera del alcance de los niños.'
       ],
-      contenido: 'Frasco con válvula atomizadora de 30 ml y estuche individual',
-      modoUso: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), utilizar según necesidad durante el día.',
-      vencimiento: '24 meses desde la fecha de elaboración.',
-      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz solar directa. Mantener fuera del alcance de los niños.'
-    },
-    {
-      id: 53,
-      slug: 'propolab-c-spray-kids-30ml',
-      nombre: 'Propolab-C Spray Kids x 30 ml',
-      laboratorio: 'PRANALAB LABORATORIOS CHILE',
-      principioActivo: 'Extracto de Propóleo + Vitamina C + Mentol + Frambuesa y Miel',
-      categoria: 'Salud Respiratoria e Inmunidad',
-      formaFarmaceutica: 'Spray',
-      imagenes: [
-        '/assets/images/products/portadas/propolab-c-spray-kids-30ml.png'
-      ],
-      composicion: 'Agua Purificada, Glicerol, Extracto de Propóleo, Vitamina C (Ácido Ascórbico), Carboximetilcelulosa (C.M.C.), Mentol, Esencia de Frambuesa, Esencia de Miel, Sucralosa, Ácido Benzoico, Metilparabeno.',
-      presentacion: 'Frasco atomizador bucal de 30 ml con estuche protector',
-      posologia: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), aplicar según necesidad durante el día o según indicación profesional.',
-      clasificacion: 'venta-directa',
-      nuevo: true,
-      destacado: true,
-      descripcionCorta: 'Solución bucal infantil en spray con Propóleo, Vitamina C y sabor Frambuesa-Miel para suavizar la garganta y apoyar las defensas naturales de los niños.',
-      descripcionParrafos: [
-        'Propolab-C Spray Kids es una solución bucal especialmente desarrollada para los niños, que combina Extracto de Propóleo y Vitamina C con un suave toque refrescante de Mentol y agradable sabor a Frambuesa y Miel. Su práctico formato en spray permite una aplicación directa en la garganta para suavizar y humectar la mucosa bucofaríngea, brindar una sensación de frescura reconfortante y apoyar el funcionamiento normal de las defensas durante los cambios de estación.',
-        'Apoyo al Sistema Inmunitario: Gracias a su aporte de Vitamina C, contribuye al funcionamiento normal del sistema inmunitario, acompañando las defensas naturales de los niños en épocas invernales o de alta exigencia escolar.',
-        'Suavidad y Protección para la Garganta: El glicerol y el extracto de propóleo ayudan a humectar y suavizar la mucosa de la garganta, aliviando la sensación de resequedad, picazón o aspereza leve causada por el aire frío o ambientes secos.',
-        'Protección Antioxidante Celular: La Vitamina C junto a los bioflavonoides naturales del propóleo contribuyen a la protección de las células frente al daño oxidativo.',
-        'Sabor Amigable y Aplicación Práctica: Su agradable sabor a frambuesa con un suave toque de miel y mentol facilita la aceptación en los niños, permitiendo una aplicación rápida e higiénica en cualquier momento del día.',
-        'Advertencias y Precauciones: No administrar a niños menores de 1 año ni a personas con alergia o hipersensibilidad conocida a productos apícolas (propóleo). En niños mayores, utilizar bajo la supervisión de un adulto. Evitar el contacto con los ojos. Mantener fuera del alcance de los niños.'
-      ],
-      contenido: 'Frasco con válvula atomizadora de 30 ml y estuche individual',
-      modoUso: 'Aplicación directa por vía oral (atomizaciones hacia la cavidad bucofaríngea), aplicar según necesidad durante el día o según indicación profesional.',
+      contenido: 'Frasco con 30 cápsulas',
+      modoUso: 'Consumir 1 cápsula al día con abundante agua, o según indicación de un profesional de la salud.',
       vencimiento: '24 meses desde la fecha de elaboración.',
       almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 55,
+      slug: 'cranberries-plus-vitamina-c-y-e',
+      nombre: 'Cranberries Plus + Vitamina C y E',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Cranberries (Arándano rojo) 500 mg + Vitamina C + Vitamina E',
+      categoria: 'Salud Urinaria y Antioxidante',
+      formaFarmaceutica: 'Cápsulas',
+      imagenes: [
+        '/assets/images/products/portadas/cranberries-plus-vitamina-c-y-e.png'
+      ],
+      composicion: 'Cada cápsula contiene Cranberries (Arándano rojo) 500 mg, Vitamina C (Ácido Ascórbico), Vitamina E y Estearato de Magnesio. Cápsula: Gelatina / Vegetal (según envase).',
+      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
+      posologia: 'Consumir 1 cápsula al día con abundante agua, o según indicación profesional.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Fórmula de 500 mg de arándano rojo con Vitamina C y Vitamina E para favorecer el bienestar del tracto urinario, brindar protección antioxidante celular y apoyar las defensas.',
+      descripcionParrafos: [
+        'Cranberries Plus combina 500 mg de arándano rojo (cranberry) con el aporte sinérgico de Vitamina C y Vitamina E. Esta fórmula rica en polifenoles y proantocianidinas naturales está diseñada para favorecer el bienestar y confort del tracto urinario, brindar protección antioxidante celular y apoyar el funcionamiento normal del sistema inmunitario.',
+        'Bienestar del Tracto Urinario: Los compuestos bioactivos del arándano rojo (proantocianidinas) contribuyen al mantenimiento y bienestar normal de las vías urinarias, ayudando a preservar un entorno saludable en el tracto urinario.',
+        'Protección Antioxidante Celular: La Vitamina E y los polifenoles del cranberry, junto a la Vitamina C, contribuyen a la protección de las células frente al daño oxidativo causado por los radicales libres.',
+        'Apoyo al Sistema Inmunitario: Gracias a su contenido de Vitamina C, colabora con el funcionamiento normal del sistema inmunitario, reforzando las defensas naturales del organismo.',
+        'Síntesis de Colágeno y Cuidado de los Tejidos: La Vitamina C contribuye a la formación normal de colágeno para el funcionamiento adecuado de la piel, encías y vasos sanguíneos, complementando el cuidado diario junto a los antioxidantes naturales.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con 30 cápsulas',
+      modoUso: 'Consumir 1 cápsula al día con abundante agua, o según indicación profesional.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 56,
+      slug: 'penta-magnesio-30-capsulas',
+      nombre: 'Penta Magnesio x 30 cápsulas',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: 'Malato, Bisglicinato, Treonato, Taurato y Citrato de Magnesio',
+      categoria: 'Minerales y Suplementos',
+      formaFarmaceutica: 'Cápsulas',
+      imagenes: [
+        '/assets/images/products/portadas/penta-magnesio-30-capsulas.png'
+      ],
+      composicion: 'Cada cápsula contiene Malato de magnesio, Bisglicinato de magnesio, Treonato de magnesio, Taurato de magnesio, Citrato de magnesio y cápsula de gelatina.',
+      presentacion: 'Frasco con sello de seguridad (30 cápsulas)',
+      posologia: 'Consumir 1 cápsula al día con abundante agua, preferentemente junto con una comida o antes de acostarse, o según indicación profesional.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Fórmula sinérgica con cinco formas de magnesio (Malato, Bisglicinato, Treonato, Taurato y Citrato) para apoyar la función muscular, el sistema nervioso, la energía y el descanso.',
+      descripcionParrafos: [
+        'Penta Magnesio combina cinco formas altamente valoradas de magnesio —Malato, Bisglicinato, Treonato, Taurato y Citrato— en una sola fórmula sinérgica diseñada para maximizar su biodisponibilidad y afinidad en distintos tejidos. Esta mezcla integral contribuye al funcionamiento normal de los músculos y del sistema nervioso, apoya el metabolismo energético y favorece la relajación y el descanso diario.',
+        'Funcionamiento Muscular Normal: El magnesio contribuye a la función normal de los músculos, apoyando el equilibrio electrolítico y favoreciendo la relajación muscular tras la actividad física o jornadas exigentes.',
+        'Equilibrio del Sistema Nervioso y Descanso: Formas como el bisglicinato, el treonato y el taurato contribuyen al funcionamiento normal del sistema nervioso y a una función psicológica normal, promoviendo la calma mental y acompañando un descanso nocturno reparador.',
+        'Energía y Reducción de la Fatiga: El malato y el citrato de magnesio apoyan el metabolismo energético normal y ayudan a disminuir el cansancio y la fatiga diaria.',
+        'Alta Sinergia y Absorción: La combinación de cinco sales orgánicas de magnesio ofrece un perfil de absorción versátil y amigable con la digestión, ayudando a cubrir de manera eficiente los requerimientos diarios de este mineral esencial.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Frasco con 30 cápsulas',
+      modoUso: 'Consumir 1 cápsula al día con abundante agua, preferentemente junto con una comida o antes de acostarse, o según indicación profesional.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 57,
+      slug: 'creatina-monohidratada-500g',
+      nombre: 'Creatina Monohidratada (Pote 500 g)',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: '100% Creatina Monohidratada',
+      categoria: 'Nutrición Deportiva y Energía',
+      formaFarmaceutica: 'Polvo',
+      imagenes: [
+        '/assets/images/products/portadas/creatina-monohidratada-500g.png'
+      ],
+      composicion: '100% Creatina Monohidratada.',
+      presentacion: 'Pote de 500 g en polvo (rinde 100 porciones de 5 g)',
+      posologia: 'Disolver 5 gramos al día (equivalente a 1 medida dosificadora rasa, según envase) en 200–250 ml de agua, jugo o batido proteico, preferentemente antes o después del entrenamiento, o según indicación profesional. Se recomienda mantener una adecuada hidratación durante su consumo.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Creatina monohidratada 100% pura en polvo (500 g / 100 porciones) para apoyar el rendimiento físico de alta intensidad, la fuerza muscular y la regeneración de ATP.',
+      descripcionParrafos: [
+        'La Creatina Monohidratada en formato de 500 g es un suplemento alimentario puro diseñado para apoyar el desempeño físico y el desarrollo muscular. Presente de forma natural en el organismo (y en alimentos como carnes y pescados), la creatina actúa como una reserva rápida de energía celular al favorecer la regeneración de ATP (adenosín trifosfato), el combustible principal para los esfuerzos musculares breves y de alta intensidad.',
+        'Rendimiento Físico en Alta Intensidad: El consumo diario de creatina contribuye a mejorar el rendimiento físico en series sucesivas de ejercicios breves de alta intensidad, apoyando la potencia y la capacidad de trabajo durante el entrenamiento.',
+        'Fuerza y Mantenimiento Muscular en Adultos: Combinada con entrenamiento de resistencia (pesas o fuerza), apoya el incremento de la fuerza y el mantenimiento de la masa muscular, siendo un aliado nutricional valioso tanto para deportistas como para adultos que buscan preservar su vitalidad física.',
+        'Respaldo Energético Celular (ATP): Participa en la reposición rápida de fosfocreatina muscular, favoreciendo la síntesis energética durante esfuerzos explosivos y colaborando en la recuperación entre series.',
+        'Fórmula Pura y Versátil: Al ser creatina monohidratada sin saborizantes ni aditivos añadidos, se disuelve fácilmente y permite mezclarse con agua, jugos o batidos de proteína sin alterar su sabor.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. Personas con afecciones renales preexistentes deben consultar a un profesional de la salud antes de consumir. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Pote con sello de seguridad (500 g / 100 porciones)',
+      modoUso: 'Disolver 5 gramos al día (equivalente a 1 medida dosificadora rasa, según envase) en 200–250 ml de agua, jugo o batido proteico, preferentemente antes o después del entrenamiento, o según indicación profesional. Se recomienda mantener una adecuada hidratación durante su consumo.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa y bien cerrado para evitar la absorción de humedad. Mantener fuera del alcance de los niños.'
+    },
+    {
+      id: 58,
+      slug: 'creatina-monohidratada-300g',
+      nombre: 'Creatina Monohidratada (Pote 300 g)',
+      laboratorio: 'PRANALAB LABORATORIOS CHILE',
+      principioActivo: '100% Creatina Monohidratada',
+      categoria: 'Nutrición Deportiva y Energía',
+      formaFarmaceutica: 'Polvo',
+      imagenes: [
+        '/assets/images/products/portadas/creatina-monohidratada-300g.png'
+      ],
+      composicion: '100% Creatina Monohidratada.',
+      presentacion: 'Pote de 300 g en polvo (rinde 60 porciones de 5 g)',
+      posologia: 'Disolver 5 gramos al día (equivalente a 1 medida dosificadora rasa, según envase) en 200–250 ml de agua, jugo o batido proteico, preferentemente antes o después del entrenamiento, o según indicación profesional. Se recomienda mantener una adecuada hidratación durante su consumo.',
+      clasificacion: 'venta-directa',
+      nuevo: true,
+      destacado: true,
+      descripcionCorta: 'Creatina monohidratada 100% pura en polvo (300 g / 60 porciones) en formato práctico de dos meses para apoyar el rendimiento físico, la fuerza muscular y la regeneración de ATP.',
+      descripcionParrafos: [
+        'La Creatina Monohidratada en formato de 300 g es un suplemento alimentario puro en presentación práctica para dos meses de uso continuo (60 porciones). Presente de forma natural en el organismo y en alimentos como carnes y pescados, la creatina actúa como reserva rápida de energía celular al favorecer la regeneración de ATP (adenosín trifosfato), el combustible principal para los esfuerzos musculares breves y de alta intensidad.',
+        'Rendimiento Físico en Alta Intensidad: El consumo diario de creatina contribuye a mejorar el rendimiento físico en series sucesivas de ejercicios breves de alta intensidad, apoyando la potencia y la capacidad de trabajo durante el entrenamiento.',
+        'Fuerza y Mantenimiento Muscular en Adultos: Combinada con entrenamiento de resistencia (pesas o fuerza), apoya el incremento de la fuerza y el mantenimiento de la masa muscular, siendo un aliado nutricional valioso tanto para deportistas como para adultos que buscan preservar su vitalidad física.',
+        'Respaldo Energético Celular (ATP): Participa en la reposición rápida de fosfocreatina muscular, favoreciendo la síntesis energética durante esfuerzos explosivos y colaborando en la recuperación entre series.',
+        'Fórmula Pura y Versátil: Al ser creatina monohidratada sin saborizantes ni aditivos añadidos, se disuelve fácilmente y permite mezclarse con agua, jugos o batidos de proteína sin alterar su sabor.',
+        'Advertencias y Precauciones: Su uso no es recomendable para menores de 8 años, embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza una alimentación balanceada. Personas con afecciones renales preexistentes deben consultar a un profesional de la salud antes de consumir. Mantener fuera del alcance de los niños.'
+      ],
+      contenido: 'Pote con sello de seguridad (300 g / 60 porciones)',
+      modoUso: 'Disolver 5 gramos al día (equivalente a 1 medida dosificadora rasa, según envase) en 200–250 ml de agua, jugo o batido proteico, preferentemente antes o después del entrenamiento, o según indicación profesional. Se recomienda mantener una adecuada hidratación durante su consumo.',
+      vencimiento: '24 meses desde la fecha de elaboración.',
+      almacenamiento: 'Conservar en un lugar fresco y seco, protegido de la luz directa y bien cerrado para evitar la absorción de humedad. Mantener fuera del alcance de los niños.'
     }
   ];
 
@@ -1756,7 +1349,7 @@ export class ProductsService {
   }
 
   getDestacadosHome(): Product[] {
-    const ids = [24, 4, 7, 37];
+    const ids = [4, 5, 19, 55];
     return ids.map(id => this.getById(id)).filter((p): p is Product => !!p);
   }
 }

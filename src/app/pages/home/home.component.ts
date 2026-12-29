@@ -43,12 +43,12 @@ export class HomeComponent implements OnInit, OnDestroy {
       badge: 'Minerales & Descanso'
     },
     {
-      id: 7,
-      slug: this.productsService.getById(7)?.slug ?? '',
-      nombre: 'Colágeno Plus + (Biotina - Vitamina C)',
-      subtitulo: 'Fórmula integral con Vitamina C y Biotina para estimular la producción de colágeno, nutrición dérmica y cuidado articular.',
-      imagen: '/assets/images/products/portadas/colageno-plus-biotina-vitamina-c.png',
-      badge: 'Fórmula Plus'
+      id: 5,
+      slug: this.productsService.getById(5)?.slug ?? '',
+      nombre: 'Colágeno Hidrolizado 500 mg',
+      subtitulo: 'Péptidos de colágeno hidrolizado para el cuidado articular, elasticidad de la piel y fortalecimiento capilar y ungueal.',
+      imagen: '/assets/images/products/portadas/colageno-hidrolizado-500mg.png',
+      badge: 'Articular & Piel'
     },
     {
       id: 22,
@@ -59,12 +59,12 @@ export class HomeComponent implements OnInit, OnDestroy {
       badge: 'Multivitamínico Jarabe'
     },
     {
-      id: 34,
-      slug: this.productsService.getById(34)?.slug ?? '',
-      nombre: 'Vitamina C + Zinc',
-      subtitulo: 'Sinergia antioxidante de alta potencia para reforzar el sistema inmune, defensas celulares y síntesis de colágeno.',
-      imagen: '/assets/images/products/portadas/vitamina-c-zinc-60-capsulas.png',
-      badge: 'Inmunidad & Antioxidante'
+      id: 55,
+      slug: this.productsService.getById(55)?.slug ?? '',
+      nombre: 'Cranberries Plus + Vitamina C y E',
+      subtitulo: 'Sinergia de arándano rojo con Vitaminas C y E para el bienestar del tracto urinario, defensas y protección antioxidante celular.',
+      imagen: '/assets/images/products/portadas/cranberries-plus-vitamina-c-y-e.png',
+      badge: 'Urinario & Antioxidante'
     },
     {
       id: 9,
