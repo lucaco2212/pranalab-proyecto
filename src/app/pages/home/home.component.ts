@@ -51,12 +51,12 @@ export class HomeComponent implements OnInit, OnDestroy {
       badge: 'Articular & Piel'
     },
     {
-      id: 22,
-      slug: this.productsService.getById(22)?.slug ?? '',
-      nombre: 'Minilab Multivitamínico Jarabe 125 ml',
-      subtitulo: 'Fórmula líquida multivitamínica de fácil absorción con delicioso sabor frambuesa-miel para apoyar el crecimiento y vitalidad.',
-      imagen: '/assets/images/products/minilab-multivitaminico-jarabe.jpg',
-      badge: 'Multivitamínico Jarabe'
+      id: 48,
+      slug: this.productsService.getById(48)?.slug ?? '',
+      nombre: 'Paltolab Jarabe x 125 ml',
+      subtitulo: 'Fórmula tradicional con Miel, Propóleo, Infusión de Hojas de Palto y Eucalipto para suavizar la garganta y apoyar las defensas.',
+      imagen: '/assets/images/products/portadas/paltolab-jarabe-125ml.png',
+      badge: 'Jarabe Natural'
     },
     {
       id: 55,
