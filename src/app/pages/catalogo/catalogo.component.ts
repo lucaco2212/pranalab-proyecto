@@ -35,21 +35,17 @@ export class CatalogoComponent implements OnInit, OnDestroy {
   private readonly router = inject(Router);
   private querySub?: Subscription;
 
-  // Lista base de productos
   readonly todosLosProductos = this.productsService.getAll();
 
-  // Signals para el estado de los filtros
   readonly terminoBusqueda = signal<string>('');
   readonly filtroSeleccionado = signal<TipoFiltro | ''>('');
 
-  // Configuración de los 3 filtros solicitados
   private readonly filtrosConfig: { id: TipoFiltro; label: string }[] = [
     { id: 'vitaminas-y-minerales', label: 'Vitaminas y Minerales' },
     { id: 'jarabes-y-spray', label: 'Jarabes y Spray' },
     { id: 'gomitas', label: 'Gomitas' }
   ];
 
-  // Opciones de filtro con conteos dinámicos en tiempo real
   readonly opcionesFiltro = computed<OpcionFiltroLinea[]>(() => {
     const termino = this.terminoBusqueda().trim();
 
@@ -69,12 +65,10 @@ export class CatalogoComponent implements OnInit, OnDestroy {
     });
   });
 
-  // Signal computado para verificar si hay algún filtro activo (incluyendo búsqueda)
   readonly hayFiltrosActivos = computed(() => {
     return this.filtroSeleccionado() !== '' || this.terminoBusqueda().trim() !== '';
   });
 
-  // Signal computado principal: combina filtro de línea + búsqueda normalizada
   readonly productosFiltrados = computed<Product[]>(() => {
     const termino = this.terminoBusqueda().trim();
     const filtro = this.filtroSeleccionado();
@@ -91,7 +85,7 @@ export class CatalogoComponent implements OnInit, OnDestroy {
   });
 
   ngOnInit(): void {
-    // Sincronización con queryParams de la URL
+
     this.querySub = this.route.queryParams.subscribe(params => {
       if (params['buscar'] !== undefined) {
         this.terminoBusqueda.set(params['buscar'] || '');
@@ -121,7 +115,6 @@ export class CatalogoComponent implements OnInit, OnDestroy {
     this.querySub?.unsubscribe();
   }
 
-  // Métodos de interacción con el buscador
   onInputBusqueda(event: Event): void {
     const input = event.target as HTMLInputElement;
     this.terminoBusqueda.set(input.value);
@@ -133,7 +126,6 @@ export class CatalogoComponent implements OnInit, OnDestroy {
     this.actualizarUrl();
   }
 
-  // Métodos de interacción con los 3 botones de filtro
   toggleFiltro(filtro: TipoFiltro, deshabilitada: boolean): void {
     if (deshabilitada) return;
     this.filtroSeleccionado.update(actual => actual === filtro ? '' : filtro);
@@ -151,7 +143,6 @@ export class CatalogoComponent implements OnInit, OnDestroy {
     this.actualizarUrl();
   }
 
-  // Normalizador de texto para omitir tildes y mayúsculas
   private normalizarTexto(texto: string): string {
     return texto
       .toLowerCase()
@@ -171,7 +162,6 @@ export class CatalogoComponent implements OnInit, OnDestroy {
     return coincideNombre || coincidePrincipio || coincideDesc || coincideCategoria || coincideForma;
   }
 
-  // Clasificación de productos en los 3 filtros
   private perteneceAFiltro(producto: Product, filtro: TipoFiltro): boolean {
     const forma = producto.formaFarmaceutica.toLowerCase();
     const nombre = producto.nombre.toLowerCase();

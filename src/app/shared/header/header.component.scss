@@ -56,7 +56,6 @@
     }
   }
 
-  /* Logo */
   &__logo {
     display: flex;
     align-items: center;
@@ -91,7 +90,6 @@
   }
 }
 
-/* Navegación Desktop */
 .cabecera__navegacion {
   display: none;
 
@@ -154,7 +152,6 @@
   }
 }
 
-/* Acciones y Redes */
 .cabecera__acciones {
   display: flex;
   align-items: center;
@@ -209,7 +206,6 @@
   }
 }
 
-/* Botón Hamburguesa */
 .boton-hamburguesa {
   display: flex;
   flex-direction: column;
@@ -257,7 +253,6 @@
   }
 }
 
-/* Menú Móvil Desplegable */
 .cabecera__movil {
   display: block;
   overflow: hidden;
@@ -323,9 +318,6 @@
   }
 }
 
-/* ==========================================================================
-   OPTIMIZACIÓN RESPONSIVA MÓVIL (SOLO <= 767px - ESCRITORIO 100% INTACTO)
-   ========================================================================== */
 @media (max-width: 767px) {
   .cabecera {
     &__contenedor {
@@ -339,13 +331,11 @@
       max-width: 155px !important;
     }
 
-    /* Ocultar redes en la barra principal para evitar duplicación con el menú */
     &__acciones .redes-sociales {
       display: none !important;
     }
   }
 
-  /* 8. Botón hamburguesa visible, accesible y con z-index seguro */
   .boton-hamburguesa {
     display: flex !important;
     width: 44px !important;
@@ -354,7 +344,6 @@
     z-index: 1100 !important;
   }
 
-  /* Menú desplegable móvil */
   .cabecera__movil {
     z-index: 1050 !important;
 
@@ -372,7 +361,6 @@
       padding: 0.65rem 0.85rem !important;
     }
 
-    /* Redes sociales visibles únicamente dentro del menú desplegable */
     &-redes {
       padding-top: 0.85rem !important;
 

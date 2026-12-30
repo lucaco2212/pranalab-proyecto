@@ -52,7 +52,6 @@
   }
 }
 
-/* Tarjeta Principal de Detalle */
 .tarjeta-detalle {
   display: grid;
   grid-template-columns: 1fr 1.35fr;
@@ -77,7 +76,6 @@
   }
 }
 
-/* COLUMNA VISUAL (IZQUIERDA) */
 .tarjeta-detalle__col-visual {
   display: flex;
   flex-direction: column;
@@ -120,7 +118,6 @@
   }
 }
 
-/* Galería de Miniaturas */
 .producto-galeria-thumbs {
   display: flex;
   align-items: center;
@@ -173,7 +170,6 @@
   }
 }
 
-/* Pastillas informativas inferiores */
 .producto-pastillas {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
@@ -233,7 +229,6 @@
   }
 }
 
-/* COLUMNA INFORMACIÓN (DERECHA) */
 .tarjeta-detalle__col-info {
   display: flex;
   flex-direction: column;
@@ -261,7 +256,6 @@
   }
 }
 
-/* Ficha Técnica: Descripción y Contenido */
 .producto-ficha-info {
   position: relative;
   display: flex;
@@ -340,9 +334,6 @@
   }
 }
 
-/* ==========================================================================
-   COREOGRAFÍA DE ENTRADA AL DETALLE Y DESCRIPCIÓN DEL PRODUCTO
-   ========================================================================== */
 @keyframes productoEntradaSuave {
   from {
     opacity: 0;
@@ -550,7 +541,6 @@
   }
 }
 
-/* Sección de Productos Relacionados */
 .producto-relacionados {
   margin-top: 4rem;
 
@@ -591,7 +581,6 @@
   }
 }
 
-/* Estado Producto No Encontrado */
 .producto-no-encontrado {
   background-color: var(--color-blanco);
   border: 1px dashed var(--color-gris-borde);
@@ -629,9 +618,6 @@
   }
 }
 
-/* ==========================================================================
-   OPTIMIZACIÓN RESPONSIVA MÓVIL (SOLO <= 767px - ESCRITORIO 100% INTACTO)
-   ========================================================================== */
 @media (max-width: 767px) {
   .seccion-detalle-producto {
     padding: 1rem 0 2.25rem 0 !important;

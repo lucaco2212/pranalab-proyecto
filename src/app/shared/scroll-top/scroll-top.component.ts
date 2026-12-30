@@ -19,8 +19,7 @@ import { isPlatformBrowser } from '@angular/common';
       </svg>
     </button>
   `,
-  styles: [`
-    .scroll-top-btn {
+  styles: [`    .scroll-top-btn {
       position: fixed;
       bottom: 2rem;
       right: 2rem;

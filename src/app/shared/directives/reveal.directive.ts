@@ -16,10 +16,10 @@ import { isPlatformBrowser } from '@angular/common';
 })
 export class RevealDirective implements OnInit, OnDestroy {
   @Input('appReveal') animationType: 'fade-up' | 'fade-down' | 'fade-left' | 'fade-right' | 'zoom-in' | 'fade' = 'fade-up';
-  @Input() revealDelay = 0; // ms
-  @Input() revealDuration = 700; // ms
+  @Input() revealDelay = 0;
+  @Input() revealDuration = 700;
   @Input() revealThreshold = 0.12;
-  @Input() revealOnce = false; // if false, fades out when leaving viewport and fades in when entering
+  @Input() revealOnce = false;
 
   private observer?: IntersectionObserver;
 

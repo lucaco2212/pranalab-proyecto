@@ -1,7 +1,6 @@
 <div class="seccion seccion--clara seccion-catalogo">
   <div class="contenedor">
-    
-    <!-- Encabezado del Catálogo -->
+
     <header class="catalogo-encabezado" appReveal="fade-up">
       <span class="etiqueta catalogo-encabezado__badge efecto-flotante">Suplementos Alimentarios</span>
       <h1 class="catalogo-encabezado__titulo">Catálogo de Productos</h1>
@@ -9,27 +8,26 @@
         Explora nuestra variedad de suplementos alimentarios, vitaminas y fórmulas diseñadas para tu salud y bienestar.
       </p>
 
-      <!-- Barra de Búsqueda en Tiempo Real -->
       <div class="catalogo-buscador">
         <div class="catalogo-buscador__caja">
           <svg class="catalogo-buscador__icono" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input 
-            type="text" 
-            class="catalogo-buscador__input" 
-            placeholder="Buscar por nombre, principio activo o indicación..." 
+          <input
+            type="text"
+            class="catalogo-buscador__input"
+            placeholder="Buscar por nombre, principio activo o indicación..."
             [value]="terminoBusqueda()"
-            (input)="onInputBusqueda($event)" 
+            (input)="onInputBusqueda($event)"
             aria-label="Buscar productos" />
-          
+
           @if (terminoBusqueda()) {
-            <button 
-              type="button" 
-              class="catalogo-buscador__btn-limpiar" 
-              (click)="limpiarBusqueda()" 
-              title="Limpiar búsqueda" 
+            <button
+              type="button"
+              class="catalogo-buscador__btn-limpiar"
+              (click)="limpiarBusqueda()"
+              title="Limpiar búsqueda"
               aria-label="Limpiar búsqueda">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -41,17 +39,15 @@
       </div>
     </header>
 
-    <!-- Barra de Filtros por Botones (3 Filtros Principales) -->
     <section class="catalogo-filtros-bar" aria-label="Filtros del catálogo" appReveal="fade-up" [revealDelay]="80">
-      
-      <!-- Fila Superior: Encabezado de Filtros, Acción Limpiar y Contador -->
+
       <div class="catalogo-filtros-bar__meta">
         <div class="catalogo-filtros-bar__etiqueta-grupo">
           <span class="catalogo-filtros-bar__titulo">Filtrar por línea</span>
           @if (filtroSeleccionado()) {
-            <button 
-              type="button" 
-              class="filtro-btn-limpiar" 
+            <button
+              type="button"
+              class="filtro-btn-limpiar"
               (click)="limpiarFiltro()"
               aria-label="Ver todos los productos">
               <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -75,10 +71,9 @@
         </div>
       </div>
 
-      <!-- Fila Única: Los 3 Botones de Filtro -->
       <div class="catalogo-filtros-bar__grupo catalogo-filtros-bar__grupo--tres" role="group" aria-label="Líneas de suplementos">
         @for (opcion of opcionesFiltro(); track opcion.id) {
-          <button 
+          <button
             type="button"
             class="filtro-btn-pildora filtro-btn-pildora--destacada"
             [class.filtro-btn-pildora--activo]="filtroSeleccionado() === opcion.id"
@@ -97,7 +92,6 @@
 
     </section>
 
-    <!-- Grid de Productos -->
     @if (productosFiltrados().length > 0) {
       <div class="catalogo-grid">
         @for (prod of productosFiltrados(); track prod.id; let i = $index) {
@@ -107,7 +101,7 @@
         }
       </div>
     } @else {
-      <!-- Estado Vacío (Sin Resultados) -->
+
       <div class="catalogo-vacio" appReveal="fade-up">
         <div class="catalogo-vacio__icono-caja">
           <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">

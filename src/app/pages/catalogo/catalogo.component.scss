@@ -2,7 +2,6 @@
   padding: 3.5rem 0 6rem 0;
 }
 
-/* ENCABEZADO */
 .catalogo-encabezado {
   text-align: center;
   max-width: 720px;
@@ -49,7 +48,6 @@
   }
 }
 
-/* BUSCADOR */
 .catalogo-buscador {
   max-width: 580px;
   margin: 0 auto;
@@ -117,9 +115,6 @@
   }
 }
 
-/* ==========================================================================
-   BARRA DE FILTROS POR BOTONES (DISEÑO COMPACTO, ELEGANTE Y ACCESIBLE)
-   ========================================================================== */
 .catalogo-filtros-bar {
   display: flex;
   flex-direction: column;
@@ -131,7 +126,6 @@
     margin-bottom: 1.75rem;
   }
 
-  /* Fila Superior: Meta información (Título, botón limpiar y contador) */
   &__meta {
     display: flex;
     align-items: center;
@@ -191,7 +185,6 @@
     border: 1px solid rgba(74, 124, 89, 0.22);
   }
 
-  /* Grupo de Botones de Categorías */
   &__grupo {
     display: flex;
     flex-wrap: wrap;
@@ -203,7 +196,6 @@
     }
   }
 
-  /* Subgrupo de Formas Farmacéuticas */
   &__subgrupo {
     display: flex;
     align-items: center;
@@ -235,7 +227,6 @@
   }
 }
 
-/* BOTONES TIPO PÍLDORA (CHIPS INTERACTIVOS) */
 .filtro-btn-pildora {
   display: inline-flex;
   align-items: center;
@@ -259,7 +250,7 @@
   white-space: nowrap;
 
   @media (max-width: 600px) {
-    min-height: 42px; /* Touch target accesible en móvil */
+    min-height: 42px;
     padding: 0 0.85rem;
     font-size: 0.74rem;
   }
@@ -281,7 +272,6 @@
     outline-offset: 2px;
   }
 
-  /* Badge con conteo dinámico */
   &__badge {
     display: inline-flex;
     align-items: center;
@@ -298,7 +288,6 @@
     transition: var(--transicion-base);
   }
 
-  /* Icono '✕' cuando está activo */
   &__icono-quitar {
     font-size: 0.72rem;
     font-weight: 700;
@@ -313,7 +302,6 @@
     }
   }
 
-  /* Estado ACTIVO: Verde Salvia con texto y badge en blanco */
   &--activo {
     background-color: var(--color-verde-salvia);
     border-color: var(--color-verde-salvia);
@@ -338,7 +326,6 @@
     }
   }
 
-  /* Variante destacada para los 3 filtros principales de línea */
   &--destacada {
     height: 44px;
     min-height: 44px;
@@ -364,7 +351,6 @@
     }
   }
 
-  /* Estado DESHABILITADO: 0 resultados con el filtro cruzado actual */
   &--deshabilitado,
   &:disabled {
     opacity: 0.42;
@@ -382,7 +368,6 @@
   }
 }
 
-/* BOTÓN DE ACCIÓN "LIMPIAR FILTROS" */
 .filtro-btn-limpiar {
   display: inline-flex;
   align-items: center;
@@ -414,8 +399,6 @@
   }
 }
 
-
-/* GRID DE PRODUCTOS CON TRANSICIÓN SUAVE */
 .catalogo-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -436,7 +419,6 @@
   }
 }
 
-/* ESTADO VACÍO (SIN RESULTADOS) */
 .catalogo-vacio {
   background-color: var(--color-blanco);
   border: 1px dashed var(--color-gris-borde);
@@ -502,9 +484,6 @@
   }
 }
 
-/* ==========================================================================
-   OPTIMIZACIÓN RESPONSIVA MÓVIL (SOLO <= 767px - ESCRITORIO 100% INTACTO)
-   ========================================================================== */
 @media (max-width: 767px) {
   .seccion-catalogo {
     padding: 1.5rem 0 3rem 0 !important;
@@ -565,7 +544,6 @@
     font-size: 0.76rem !important;
   }
 
-  /* Catálogo en 2 columnas compactas en móvil */
   .catalogo-grid {
     grid-template-columns: repeat(2, 1fr) !important;
     gap: 0.65rem !important;

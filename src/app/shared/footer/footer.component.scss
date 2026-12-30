@@ -6,9 +6,6 @@
   border-top: 5px solid var(--color-verde-salvia);
   width: 100%;
 
-  /* ==========================================================================
-     CUERPO PRINCIPAL (4 COLUMNAS EXTENDIDAS Y GRANDES)
-     ========================================================================== */
   &__contenedor {
     width: 100%;
     max-width: 1440px;
@@ -43,7 +40,6 @@
     }
   }
 
-  /* Logo Footer a la esquina */
   &__logo {
     display: inline-flex;
     align-items: center;
@@ -102,7 +98,6 @@
     }
   }
 
-  /* Lista de Enlaces */
   &__lista {
     list-style: none;
     padding: 0;
@@ -146,8 +141,6 @@
     }
   }
 
-
-  /* Lista de Contacto */
   &__contacto-lista {
     list-style: none;
     padding: 0;
@@ -196,7 +189,6 @@
     }
   }
 
-  /* Redes Sociales */
   &__redes {
     display: flex;
     align-items: center;
@@ -204,9 +196,6 @@
     margin-top: auto;
   }
 
-  /* ==========================================================================
-     BARRA INFERIOR DE COPYRIGHT
-     ========================================================================== */
   &__inferior {
     border-top: 1px solid rgba(255, 255, 255, 0.12);
     padding: 1.6rem 0;
@@ -268,7 +257,6 @@
   }
 }
 
-/* Logo en caja blanca en la esquina */
 .pie-logo-caja {
   display: inline-flex;
   align-items: center;
@@ -297,7 +285,6 @@
   }
 }
 
-/* Botones de Redes Sociales */
 .pie-red-icono {
   display: flex;
   align-items: center;
@@ -332,8 +319,6 @@
   }
 }
 
-
-/* Sello de Certificación de Calidad */
 .pie-sello-certificacion {
   display: flex;
   align-items: center;
@@ -447,12 +432,8 @@
   }
 }
 
-/* ==========================================================================
-   OPTIMIZACIÓN RESPONSIVA MÓVIL (SOLO <= 767px - ESCRITORIO 100% INTACTO)
-   ========================================================================== */
 @media (max-width: 767px) {
 
-  /* 9. Pie de página: columnas compactas y táctiles */
   .pie-pagina {
     &__contenedor {
       padding: 2.25rem 1rem 1.75rem 1rem !important;
@@ -525,7 +506,6 @@
     }
   }
 
-  /* 10. Botón flotante de WhatsApp visible solo en móvil, abajo a la derecha, 56px, z-index alto */
   .btn-flotante-whatsapp {
     display: flex !important;
     align-items: center !important;

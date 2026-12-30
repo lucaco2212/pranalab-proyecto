@@ -4,7 +4,7 @@ export const routes: Routes = [
   {
     path: '',
     loadComponent: () => import('./pages/home/home.component').then(m => m.HomeComponent),
-    title: 'Pranalab | Laboratorio Farmacéutico & Bienestar Natural',
+    title: 'Pranalab | Suplementos & Bienestar Natural',
     data: { order: 0 }
   },
   {

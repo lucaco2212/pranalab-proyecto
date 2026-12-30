@@ -2,7 +2,7 @@
   <div class="contenedor">
 
     @for (prod of producto ? [producto] : []; track prod.slug) {
-      <!-- Navegación de migas de pan / Volver -->
+
       <nav class="producto-migas producto-anim-migas">
         <a routerLink="/catalogo" class="producto-migas__enlace">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -15,10 +15,8 @@
         <span class="producto-migas__actual">{{ prod.nombre }}</span>
       </nav>
 
-      <!-- Tarjeta Principal del Producto -->
       <div class="tarjeta-detalle producto-anim-tarjeta">
 
-        <!-- COLUMNA IZQUIERDA: Imagen y Pastillas Informativas -->
         <div class="tarjeta-detalle__col-visual">
           <div class="producto-visual-caja producto-anim-visual">
             @for (imgSrc of [imagenSeleccionada || prod.imagenes[0]]; track imgSrc) {
@@ -42,7 +40,6 @@
             </div>
           }
 
-          <!-- Pastillas informativas inferiores -->
           <div class="producto-pastillas producto-anim-pastillas">
             @if (prod.principioActivo) {
               <div class="producto-pastilla producto-pastilla--morada">
@@ -57,7 +54,6 @@
             }
           </div>
 
-          <!-- Botones de consulta contextualizados con el producto -->
           <div class="producto-acciones producto-anim-acciones">
             <a [routerLink]="['/contacto']"
                [queryParams]="{ producto: prod.nombre }"
@@ -78,19 +74,14 @@
           </div>
         </div>
 
-        <!-- COLUMNA DERECHA: Información, Descripción y Contenido -->
         <div class="tarjeta-detalle__col-info">
 
-          <!-- Laboratorio / Fabricante -->
           <span class="producto-laboratorio producto-anim-lab">{{ prod.laboratorio || 'PRANALAB LABORATORIOS CHILE' }}</span>
 
-          <!-- Título del Producto -->
           <h1 class="producto-titulo producto-anim-titulo">{{ prod.nombre }}</h1>
 
-          <!-- BLOQUE DE INFORMACIÓN: DESCRIPCIÓN Y CONTENIDO -->
           <div class="producto-ficha-info">
 
-            <!-- Descripción del producto (Animación escalonada de revelación) -->
             <div class="producto-ficha-info__seccion producto-descripcion-bloque">
               <h2 class="producto-ficha-info__titulo producto-anim-desc-titulo">Descripción del producto</h2>
               <div class="producto-ficha-info__texto">
@@ -104,7 +95,6 @@
               </div>
             </div>
 
-            <!-- Contenido y Modo de Uso -->
             <div class="producto-ficha-info__seccion producto-anim-specs-bloque">
               <h2 class="producto-ficha-info__titulo">Contenido &amp; Modo de Uso</h2>
               <div class="producto-especificaciones">
@@ -162,7 +152,6 @@
 
       </div>
 
-      <!-- Sección de Productos Relacionados -->
       @if (productosRelacionados.length > 0) {
         <section class="producto-relacionados" aria-labelledby="titulo-relacionados">
           <div class="producto-relacionados__encabezado" appReveal="fade-up">
@@ -180,7 +169,7 @@
         </section>
       }
     } @empty {
-      <!-- Estado de Producto No Encontrado -->
+
       <div class="producto-no-encontrado" appReveal="fade-up">
         <div class="producto-no-encontrado__icono">
           <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">

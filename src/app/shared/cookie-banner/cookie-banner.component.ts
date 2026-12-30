@@ -43,7 +43,7 @@ export class CookieBannerComponent {
       try {
         window.localStorage.setItem(COOKIE_CONSENT_KEY, valor);
       } catch {
-        // Ignora errores de almacenamiento restringido en modo privado
+
       }
     }
     this.visible.set(false);

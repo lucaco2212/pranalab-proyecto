@@ -9,6 +9,12 @@
   box-shadow: 0 4px 14px var(--color-sombra-suave);
   transition: var(--transicion-suave);
   position: relative;
+  cursor: pointer;
+
+  &:focus-within {
+    outline: 2px solid var(--color-verde-salvia);
+    outline-offset: 2px;
+  }
 
   @media (max-width: 480px) {
     padding: 1.25rem 1rem;
@@ -157,9 +163,18 @@
     a {
       color: #0b6b3a;
       transition: color var(--transicion-base);
+      outline: none;
 
       &:hover {
         color: var(--color-verde-salvia);
+      }
+
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        border-radius: inherit;
       }
     }
   }
@@ -225,15 +240,11 @@
   }
 }
 
-/* ==========================================================================
-   OPTIMIZACIÓN RESPONSIVA MÓVIL (SOLO <= 767px - ESCRITORIO 100% INTACTO)
-   ========================================================================== */
 @media (max-width: 767px) {
   .tarjeta-producto {
     padding: 0.55rem 0.5rem !important;
     border-radius: 10px !important;
 
-    /* Badges compactos y ordenados */
     &__badges {
       margin-bottom: 0.35rem !important;
       gap: 0.2rem !important;
@@ -244,7 +255,6 @@
       }
     }
 
-    /* Imagen visual compacta sin desperdiciar altura vertical */
     &__visual {
       aspect-ratio: unset !important;
       height: 118px !important;
@@ -306,7 +316,6 @@
       min-height: 1.95rem !important;
     }
 
-    /* Descripción compacta a 2 líneas */
     &__descripcion {
       font-size: 0.68rem !important;
       line-height: 1.25 !important;
@@ -318,7 +327,6 @@
       color: #64748b !important;
     }
 
-    /* Ocultar filas de Presentación y Contenido solo en móvil */
     &__datos-tecnicos {
       display: none !important;
     }

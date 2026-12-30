@@ -1,4 +1,3 @@
-/* Encabezados de Sección Comunes */
 .seccion__subtitulo-top {
   display: inline-block;
   font-size: 0.82rem;
@@ -44,9 +43,6 @@
   }
 }
 
-/* ==========================================================================
-   1. SECCIÓN HERO (2 COLUMNAS)
-   ========================================================================== */
 .seccion-hero {
   position: relative;
   padding: 5rem 0 6rem 0;
@@ -173,9 +169,6 @@
   }
 }
 
-/* ==========================================================================
-   2. SECCIÓN QUÉ HACEMOS & PILARES
-   ========================================================================== */
 .seccion-que-hacemos {
   &__bloque {
     max-width: 1000px;
@@ -274,9 +267,6 @@
   }
 }
 
-/* ==========================================================================
-   3. SECCIÓN DE CONFIANZA
-   ========================================================================== */
 .seccion-confianza {
   padding: 4.5rem 0;
 
@@ -351,9 +341,6 @@
   }
 }
 
-/* ==========================================================================
-   4. SECCIÓN RECOMENDACIONES (CARRUSEL 1 POR 1)
-   ========================================================================== */
 .seccion-recomendaciones {
   padding: 5rem 0;
   background-color: transparent;
@@ -533,7 +520,6 @@
   }
 }
 
-/* Botones Anterior / Siguiente */
 .carrusel-btn {
   position: absolute;
   top: 50%;
@@ -587,7 +573,6 @@
   }
 }
 
-/* Indicadores / Dots */
 .carrusel-indicadores {
   display: flex;
   align-items: center;
@@ -632,9 +617,6 @@
   }
 }
 
-/* ==========================================================================
-   5. SECCIÓN DIFERENCIADORES
-   ========================================================================== */
 .seccion-diferenciadores {
   &__grid {
     display: grid;
@@ -699,9 +681,6 @@
   }
 }
 
-/* ==========================================================================
-   6. SECCIÓN CATÁLOGO DESTACADO
-   ========================================================================== */
 .seccion-destacados {
   &__grid {
     display: grid;
@@ -740,9 +719,6 @@
   }
 }
 
-/* ==========================================================================
-   7. SECCIÓN BANNER CTA FINAL
-   ========================================================================== */
 .seccion-cta-home {
   padding: 3.5rem 0 5.5rem 0;
 
@@ -823,16 +799,12 @@
   }
 }
 
-/* ==========================================================================
-   OPTIMIZACIÓN RESPONSIVA MÓVIL (SOLO <= 767px - ESCRITORIO 100% INTACTO)
-   ========================================================================== */
 @media (max-width: 767px) {
-  /* 1. Reducción de espaciados verticales globales */
+
   .seccion-hero {
     padding: 2rem 0 2.25rem 0 !important;
     min-height: auto !important;
 
-    /* 6. Hero compacto y botones apilados */
     &__titulo {
       font-size: clamp(1.6rem, 6.5vw, 2.15rem) !important;
       line-height: 1.18 !important;
@@ -859,7 +831,6 @@
       }
     }
 
-    /* 7. Chips "Explorar por línea" adaptables */
     &__filtros {
       padding-top: 1rem !important;
       flex-direction: column !important;
@@ -905,7 +876,6 @@
     line-height: 1.45 !important;
   }
 
-  /* 3. Sección "Qué hacemos" y Confianza: 2 columnas con grid */
   .seccion-que-hacemos__bloque {
     padding: 1.5rem 1rem !important;
     border-radius: 14px !important;
@@ -960,7 +930,6 @@
     }
   }
 
-  /* 2. Sección "Recomendaciones Pranalab": carrusel con centrado matemático perfecto y altura compacta anti-corte vertical */
   .seccion-recomendaciones {
     padding: 1.25rem 0 1.5rem 0 !important;
 
@@ -1124,7 +1093,6 @@
     }
   }
 
-  /* 5. Sección "Nuestros Diferenciadores": compacta */
   .seccion-diferenciadores {
     &__grid {
       gap: 0.65rem !important;
@@ -1158,7 +1126,6 @@
     }
   }
 
-  /* 4. Sección "Catálogo Destacado": 2 columnas compactas */
   .seccion-destacados {
     &__grid {
       grid-template-columns: repeat(2, 1fr) !important;
@@ -1174,7 +1141,6 @@
     }
   }
 
-  /* Sección CTA Final */
   .seccion-cta-home {
     padding: 1.75rem 0 2.25rem 0 !important;
   }

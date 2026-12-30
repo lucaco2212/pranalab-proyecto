@@ -10,7 +10,7 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
   template: `
     <div class="seccion seccion-contacto">
       <div class="contenedor">
-        
+
         <header class="contacto-encabezado" appReveal="fade-up">
           <span class="etiqueta contacto-encabezado__badge efecto-flotante">Atención y Consultas</span>
           <h1 class="contacto-encabezado__titulo">Contacto</h1>
@@ -26,8 +26,7 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
         </header>
 
         <div class="contacto-grid">
-          
-          <!-- Tarjeta Canal Teléfono -->
+
           <a href="tel:+56936264950" class="tarjeta contacto-canal" appReveal="fade-up" [revealDelay]="0">
             <div class="contacto-canal__icono">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -41,7 +40,6 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
             </div>
           </a>
 
-          <!-- Tarjeta Canal WhatsApp -->
           <a [href]="whatsappHref()" target="_blank" rel="noopener noreferrer" class="tarjeta contacto-canal" appReveal="fade-up" [revealDelay]="100">
             <div class="contacto-canal__icono contacto-canal__icono--whatsapp">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -55,10 +53,9 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
             </div>
           </a>
 
-          <!-- Tarjeta Canal Email -->
-          <div class="tarjeta contacto-canal contacto-canal--email" 
-               appReveal="fade-up" 
-               [revealDelay]="200" 
+          <div class="tarjeta contacto-canal contacto-canal--email"
+               appReveal="fade-up"
+               [revealDelay]="200"
                (click)="abrirCorreoPredeterminado($event)">
             <div class="contacto-canal__icono">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -71,10 +68,9 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
               <span class="contacto-canal__valor">acerda&#64;biodac.cl</span>
               <span class="contacto-canal__desc">Consultas sobre productos, pedidos y distribución</span>
 
-              <!-- Opciones de redacción rápida -->
               <div class="contacto-canal__acciones" (click)="$event.stopPropagation()">
-                <a [href]="mailtoHref()" 
-                   class="contacto-btn-accion" 
+                <a [href]="mailtoHref()"
+                   class="contacto-btn-accion"
                    title="Abrir en tu app o gestor de correo predeterminado">
                   <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
@@ -83,10 +79,10 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
                   App de Correo
                 </a>
 
-                <a [href]="gmailHref()" 
-                   target="_blank" 
-                   rel="noopener noreferrer" 
-                   class="contacto-btn-accion contacto-btn-accion--gmail" 
+                <a [href]="gmailHref()"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="contacto-btn-accion contacto-btn-accion--gmail"
                    title="Redactar correo directamente en Gmail Web">
                   <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
                     <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
@@ -102,8 +98,7 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
       </div>
     </div>
   `,
-  styles: [`
-    .seccion-contacto {
+  styles: [`    .seccion-contacto {
       position: relative;
       padding: 5rem 0 7rem 0;
       min-height: calc(100vh - 108px);
@@ -371,7 +366,6 @@ import { RevealDirective } from '../../shared/directives/reveal.directive';
       }
     }
 
-    /* Optimización Móvil (<= 767px) */
     @media (max-width: 767px) {
       .seccion-contacto {
         padding: 2rem 0 3rem 0 !important;

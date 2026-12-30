@@ -17,248 +17,175 @@ import { RouterLink } from '@angular/router';
         <article class="tarjeta legal-documento">
           <header class="legal-documento__cabecera">
             <span class="etiqueta legal-documento__badge">Información Legal</span>
-            <h1 class="legal-documento__titulo">Términos y Condiciones</h1>
+            <h1 class="legal-documento__titulo">Términos y Condiciones de Uso — www.pranalab.cl</h1>
           </header>
 
           <div class="legal-documento__secciones">
             <section class="legal-bloque">
-              <h2>1. Generalidades</h2>
+              <h2>1. Generalidades y Naturaleza del Sitio</h2>
               <p>
-                Las transacciones que se efectúen a través del sitio web www.pranalab.cl, desde ahora denominado
-                &ldquo;el Sitio&rdquo;, se sujetan a los presentes Términos y Condiciones y a la legislación nacional
-                vigente de la República de Chile.
-              </p>
-              <p>
-                Es requisito esencial para comprar en el Sitio la aceptación previa de estos Términos y Condiciones. Al
-                aceptarlos, los usuarios declaran haberse informado de manera clara, comprensible e inequívoca de los
-                mismos, y que han tenido la posibilidad de almacenarlos e imprimirlos.
+                El acceso y navegación en el sitio web <strong>www.pranalab.cl</strong> (en adelante, &ldquo;el
+                Sitio&rdquo;) se rigen por los presentes Términos y Condiciones y por la legislación vigente de la
+                República de Chile. El Sitio opera exclusivamente como un <strong>catálogo informativo</strong> de los
+                productos de la marca Pranalab, por lo que
+                <strong>no cuenta con registro de usuarios, carro de compras ni procesamiento de pagos en línea</strong>.
+                Al navegar en el Sitio, el usuario acepta las condiciones aquí establecidas.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>2. Representante de pranalab.cl</h2>
+              <h2>2. Identificación y Contacto</h2>
               <p>
-                Para todos los efectos legales y con el propósito de que los usuarios del Sitio puedan comunicarse con
-                la empresa, el representante es <strong>Biodac SpA</strong>.
+                El Sitio es administrado por <strong>Biodac SpA</strong>, RUT <strong>77.186.663-8</strong>, sociedad
+                constituida en la República de Chile, representada legalmente por
+                <strong>Alfonso Alejandro Cerda Sosa</strong>.
+              </p>
+              <p>
+                Para consultas, cotizaciones, compras o solicitudes relacionadas con el Sitio y sus productos, los
+                canales oficiales de contacto son:
               </p>
               <ul class="legal-lista">
                 <li>
-                  <strong>Correo electrónico de contacto:</strong>
+                  <strong>Correo electrónico:</strong>
                   <a href="mailto:acerda@biodac.cl">acerda&#64;biodac.cl</a>
                 </li>
                 <li>
-                  <strong>Teléfono / WhatsApp de contacto:</strong>
+                  <strong>Teléfono / WhatsApp:</strong>
                   <a href="tel:+56936264950">+56 9 3626 4950</a>
                 </li>
               </ul>
             </section>
 
             <section class="legal-bloque">
-              <h2>3. Cookies en el Sitio</h2>
+              <h2>3. Información del Catálogo e Imágenes</h2>
               <p>
-                Una &ldquo;cookie&rdquo; es un pequeño archivo que se almacena en el navegador del usuario al acceder a
-                determinados sitios web.
+                La información, descripciones, formatos y fotografías publicadas en el Sitio tienen carácter
+                estrictamente referencial y pueden variar por actualizaciones de etiquetado, presentaciones o
+                disponibilidad de inventario. Biodac SpA podrá modificar, agregar o retirar productos e información del
+                Sitio en cualquier momento y sin aviso previo.
               </p>
               <p>
-                Pranalab.cl utiliza cookies para mejorar el conocimiento sobre el uso del Sitio y ofrecer información a
-                los clientes respecto a sus preferencias y pautas de navegación.
-              </p>
-              <ul class="legal-lista">
-                <li>
-                  <strong>Según su duración:</strong> Pueden ser de &ldquo;sesión&rdquo; (se eliminan una vez que el
-                  usuario cierra el navegador web) o &ldquo;persistentes&rdquo; (permanecen en su dispositivo durante un
-                  periodo definido por el responsable de la cookie).
-                </li>
-                <li>
-                  <strong>Según su gestión:</strong> Pueden ser propias (gestionadas en el mismo Sitio) o de terceros
-                  (enviadas al equipo del usuario desde un dominio externo).
-                </li>
-              </ul>
-              <p>
-                El Sitio almacena cookies propias y de terceros con el objetivo de adaptar los contenidos a los
-                intereses del usuario y facilitar su navegación. Asimismo, pranalab.cl utiliza cookies de terceros para
-                recabar información y someterla a tratamiento estadístico a través de servicios como Google Analytics.
-                Una vez que el usuario se conecte nuevamente al Sitio, el servidor reconocerá el identificador
-                almacenado en la cookie, suministrando información estadística anónima.
-              </p>
-              <p>
-                El usuario podrá, en cualquier momento, revocar el consentimiento para el uso de cookies mediante su
-                desactivación a través de las opciones de privacidad y seguridad de su navegador (Google Chrome, Mozilla
-                Firefox, Apple Safari, Microsoft Edge, entre otros).
+                El Sitio no publica precios de venta; los valores vigentes, disponibilidad de stock y condiciones
+                comerciales se informan y confirman directamente a través de los canales oficiales de WhatsApp o correo
+                electrónico.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>4. Registro del Usuario</h2>
+              <h2>4. Naturaleza de los Productos y Advertencia Sanitaria</h2>
               <p>
-                El usuario que desee realizar compras a través del Sitio podrá registrarse señalando datos de carácter
-                personal referidos a su nombre, correo electrónico, dirección y número telefónico. El usuario garantiza
-                la autenticidad, exactitud y vigencia de los datos registrados.
+                Los productos exhibidos en el Sitio corresponden a suplementos alimentarios y productos nutricionales
+                regulados por la normativa sanitaria chilena vigente (Reglamento Sanitario de los Alimentos, D.S. N°
+                977/96). Las descripciones publicadas tienen fines únicamente informativos y
+                <strong>no constituyen diagnóstico, prescripción médica ni atribuyen propiedades curativas, terapéuticas o preventivas</strong>.
               </p>
+              <blockquote class="legal-advertencia">
+                <strong>Advertencia sanitaria:</strong> Su uso no es recomendable para consumo por menores de 8 años,
+                embarazadas y nodrizas, salvo indicación profesional competente y no reemplaza a una alimentación
+                balanceada.
+              </blockquote>
               <p>
-                El registro y/o compra del usuario en el Sitio implica el conocimiento y aceptación de los presentes
-                Términos y Condiciones.
-              </p>
-            </section>
-
-            <section class="legal-bloque">
-              <h2>5. Uso de Datos Personales</h2>
-              <p>
-                La información entregada por el usuario será almacenada bajo altos estándares de seguridad, tratada en
-                conformidad a la legislación chilena vigente sobre protección de datos personales (Ley N° 19.628 y sus
-                modificaciones establecidas en la Ley N° 21.719) y con el exclusivo propósito de concretar las
-                transacciones en el Sitio, gestionar los despachos y mejorar la labor de información y comercialización
-                de los productos ofrecidos. En ningún caso los datos podrán comunicarse o cederse a terceros ajenos a la
-                operación, salvo a empresas relacionadas o proveedores logísticos y de pago necesarios para cumplir con
-                el servicio prestado por Biodac SpA.
-              </p>
-              <p>
-                El usuario podrá ejercer en cualquier momento sus derechos de acceso, rectificación, cancelación,
-                oposición y/o bloqueo de sus datos personales enviando una solicitud al correo
-                <a href="mailto:acerda@biodac.cl">acerda&#64;biodac.cl</a>, al teléfono
-                <a href="tel:+56936264950">+56 9 3626 4950</a>, o mediante las herramientas disponibles en su perfil
-                dentro del Sitio.
+                Ante condiciones médicas preexistentes o consumo simultáneo de medicamentos, se recomienda consultar
+                previamente con un médico o profesional de la salud.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>6. Clave Secreta</h2>
+              <h2>5. Compras, Envíos y Garantía Legal</h2>
               <p>
-                Una vez registrado, el usuario deberá crear una clave secreta que le permitirá realizar compras en el
-                Sitio de forma segura. El uso correcto y la confidencialidad de la clave secreta son de exclusiva
-                responsabilidad del usuario. El usuario tendrá la posibilidad de modificarla en cualquier momento
-                siguiendo el procedimiento establecido en el Sitio.
+                Dado que el Sitio no procesa ventas en línea, toda cotización, compra y coordinación de despacho se
+                realiza de forma externa a través de los canales oficiales de <strong>WhatsApp</strong> o
+                <strong>correo electrónico</strong> de Biodac SpA. Antes de concretar cualquier compra, se informarán al
+                cliente los precios finales, medios de pago aceptados, plazos y tarifas de envío.
+              </p>
+              <p>
+                Todas las ventas concretadas por dichos canales se rigen plenamente por la Ley N° 19.496 sobre
+                Protección de los Derechos de los Consumidores, incluida la <strong>garantía legal de 6 meses</strong>
+                ante productos fallados, dañados o vencidos, así como las condiciones de devolución aplicables a
+                productos de consumo humano, los cuales requieren mantener su envase y sello de seguridad intactos.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>7. Comunicaciones Promocionales o Publicitarias</h2>
+              <h2>6. Cookies, Almacenamiento Local y Google Analytics</h2>
               <p>
-                El usuario podrá autorizar el envío de comunicaciones promocionales o publicitarias a su correo
-                electrónico. Sin perjuicio de ello, en cualquier momento podrá solicitar la suspensión de dichos envíos
-                haciendo clic en el enlace de desuscripción dispuesto en los mismos correos o escribiendo a
-                <a href="mailto:acerda@biodac.cl">acerda&#64;biodac.cl</a>. Biodac SpA procesará dicha solicitud en un
-                plazo máximo de siete (7) días hábiles.
+                El Sitio utiliza almacenamiento local del navegador (<code>localStorage</code>) y/o cookies técnicas
+                estrictamente necesarias para recordar preferencias básicas de navegación, como la configuración del
+                aviso de cookies y el correcto funcionamiento visual del Sitio.
+              </p>
+              <p>
+                Adicionalmente, el Sitio utiliza <strong>Google Analytics</strong> (servicio de analítica de terceros
+                provisto por Google LLC) para recopilar información estadística sobre el uso y tráfico del Sitio. Las
+                cookies de Google Analytics solo se activarán previo consentimiento libre, informado y específico del
+                usuario mediante el aviso de cookies del Sitio, y pueden implicar el procesamiento de datos estadísticos
+                en servidores ubicados fuera de Chile. El usuario puede revocar su consentimiento o eliminar estas
+                cookies en cualquier momento desde la configuración del aviso del Sitio o desde las opciones de
+                privacidad y seguridad de su navegador.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>8. Uso del Sitio</h2>
+              <h2>7. Protección de Datos Personales</h2>
               <p>
-                El Sitio entrega al usuario de forma clara y precisa los pasos e instrucciones para realizar compras en
-                línea. El solo hecho de que el usuario efectúe una compra siguiendo dichas instrucciones demuestra que
-                pranalab.cl (Biodac SpA) cumple con el deber de información previa establecido en este punto.
-              </p>
-            </section>
-
-            <section class="legal-bloque">
-              <h2>9. Medios de Pago</h2>
-              <p>Únicamente se podrán utilizar los medios de pago informados en el Sitio:</p>
-              <ul class="legal-lista">
-                <li>
-                  <strong>9.1. Tarjetas de crédito bancarias:</strong> Visa, Mastercard, Magna, Diners Club
-                  International o American Express, emitidas en Chile o en el extranjero.
-                </li>
-                <li>
-                  <strong>9.2. Tarjetas de débito bancarias:</strong> Acogidas al sistema Redcompra, emitidas por
-                  instituciones financieras nacionales.
-                </li>
-              </ul>
-              <p>
-                Las compras realizadas mediante alguna de las tarjetas aceptadas en el Sitio estarán sujetas a lo
-                establecido en estos Términos y Condiciones y a las estipulaciones de los respectivos contratos de
-                apertura suscritos por los usuarios con sus entidades financieras, los cuales predominan frente al
-                presente instrumento respecto a las condiciones bancarias. De esta forma, se excluye cualquier
-                responsabilidad que quisiera asignársele a Biodac SpA derivada de dichos contratos bancarios.
+                El Sitio no solicita ni almacena datos personales de forma automática para navegar por el catálogo. En
+                caso de que el usuario proporcione voluntariamente datos personales (como nombre, correo electrónico,
+                dirección o teléfono) al comunicarse por WhatsApp o correo electrónico, dicha información será tratada
+                conforme a la Ley N° 19.628 y sus modificaciones establecidas en la Ley N° 21.719 sobre Protección de
+                Datos Personales, con la exclusiva finalidad de responder consultas, emitir cotizaciones y coordinar
+                compras o despachos.
               </p>
               <p>
-                El pago con tarjetas se procesa a través de WebPay (u otras pasarelas de pago autorizadas e informadas
-                en el Sitio), sistemas de pago electrónico que gestionan el cobro de forma segura. La información
-                personal de los usuarios se resguarda bajo estándares de seguridad y pranalab.cl (Biodac SpA) no
-                almacena los datos de las tarjetas de crédito o débito ingresados por los usuarios al momento de
-                realizar los pagos. Los usuarios podrán utilizar libremente cualquiera de los medios de pago habilitados
-                en el Sitio.
-              </p>
-            </section>
-
-            <section class="legal-bloque">
-              <h2>10. Formación del Consentimiento</h2>
-              <p>
-                La aceptación de ofertas o compras realizadas en el Sitio requerirá para su perfeccionamiento la
-                confirmación y validación previa por parte de pranalab.cl (Biodac SpA), lo cual, junto con los
-                requisitos generales establecidos en la ley, constituye un elemento esencial para la formación del
-                consentimiento. Para confirmar la transacción, Biodac SpA verificará:
-              </p>
-              <ul class="legal-lista legal-lista--sin-vineta">
-                <li><strong>(a)</strong> Que dispone, al tiempo de aceptación de la oferta, de los productos en stock.</li>
-                <li><strong>(b)</strong> Que valida y acepta el medio de pago ofrecido por el usuario.</li>
-                <li>
-                  <strong>(c)</strong> Que los datos registrados por el usuario en el Sitio coinciden con los
-                  proporcionados al efectuar la compra.
-                </li>
-              </ul>
-              <p>
-                Una vez validada la transacción, pranalab.cl enviará una confirmación escrita (comprobante o
-                boleta/factura electrónica) a la dirección de correo electrónico registrada por el usuario. El
-                consentimiento se entenderá formado una vez enviada dicha confirmación escrita. La sola visita al Sitio
-                no impone al usuario obligación alguna, a menos que haya aceptado en forma inequívoca las condiciones
-                ofrecidas.
-              </p>
-            </section>
-
-            <section class="legal-bloque">
-              <h2>11. Condiciones de la Oferta</h2>
-              <p>
-                Los productos, precios y condiciones ofrecidas se encontrarán vigentes mientras estén publicados y
-                disponibles para su revisión en el Sitio. Biodac SpA podrá modificar la información, stock y precios
-                entregados en cualquier momento y sin aviso previo, respetando siempre las condiciones vigentes al
-                momento de recibir y validar la compra de un usuario.
-              </p>
-            </section>
-
-            <section class="legal-bloque">
-              <h2>12. Propiedades de los Productos</h2>
-              <p>
-                Las propiedades atribuidas a los productos naturales indicados en el Sitio se basan en el conocimiento
-                popular, literatura de referencia y uso tradicional de sus ingredientes. No existe afirmación médica ni
-                diagnóstico clínico detrás de estas descripciones, salvo que se indique explícitamente un respaldo
-                científico específico. Los efectos de los productos naturales pueden variar de persona a persona; se
-                recomienda consultar siempre con un médico o profesional de la salud antes de consumirlos, especialmente
-                en casos de embarazo, lactancia o condiciones médicas preexistentes.
-              </p>
-            </section>
-
-            <section class="legal-bloque">
-              <h2>13. Cupones y Descuentos Especiales</h2>
-              <p>
-                Se podrán utilizar cupones de descuento otorgados por pranalab.cl (Biodac SpA). En caso de que un usuario
-                utilice un cupón, este podrá aplicarse una sola vez y por el monto o porcentaje correspondiente. Los
-                descuentos proporcionados mediante cupones no son acumulables entre sí ni con otras promociones, salvo
-                indicación expresa. Algunos cupones pueden estar sujetos a limitaciones como cantidad de usos, compra
-                mínima o fecha de expiración. Para más información sobre las condiciones de un cupón, puedes
-                contactarnos en <a href="mailto:acerda@biodac.cl">acerda&#64;biodac.cl</a> o al
+                Los datos no serán cedidos ni comunicados a terceros ajenos a la gestión solicitada, salvo obligación
+                legal o proveedores estrictamente necesarios para cumplir con el servicio (como empresas de despacho).
+                El titular podrá ejercer en cualquier momento sus derechos de
+                <strong>acceso, rectificación, supresión, oposición, portabilidad y bloqueo</strong> enviando una
+                solicitud a <a href="mailto:acerda@biodac.cl">acerda&#64;biodac.cl</a> o al teléfono
                 <a href="tel:+56936264950">+56 9 3626 4950</a>.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>14. Despacho de Productos</h2>
+              <h2>8. Propiedad Intelectual</h2>
               <p>
-                Los productos comprados serán enviados al usuario al domicilio que este haya señalado al momento de
-                realizar la compra o registrarse en el Sitio, de acuerdo con los plazos, tarifas y condiciones
-                establecidas en la sección Políticas de Envío.
+                Todos los contenidos publicados en el Sitio —incluyendo, sin limitación, las marcas Pranalab y Biodac,
+                logotipos, textos, fichas descriptivas, fotografías de productos, diseños y código fuente— son propiedad
+                de Biodac SpA o se utilizan con autorización de sus respectivos titulares, encontrándose protegidos por
+                las leyes chilenas de propiedad intelectual e industrial. Queda prohibida su reproducción, distribución,
+                modificación o uso comercial total o parcial sin autorización previa y por escrito de Biodac SpA.
               </p>
             </section>
 
             <section class="legal-bloque">
-              <h2>15. Cambios, Devoluciones y Derecho a Retracto</h2>
+              <h2>9. Enlaces a Plataformas de Terceros</h2>
               <p>
-                Las instrucciones, plazos y especificaciones para el cambio y devolución de productos —así como el
-                ejercicio de la garantía legal y el derecho a retracto conforme a la Ley N° 19.496 sobre Protección de
-                los Derechos de los Consumidores— se encuentran detallados en la sección Política de Cambios y
-                Devoluciones del Sitio.
+                El Sitio puede contener enlaces o botones de acceso directo hacia servicios externos (como WhatsApp,
+                redes sociales u otros sitios de terceros). Biodac SpA no administra ni controla dichas plataformas, por
+                lo que no asume responsabilidad por su disponibilidad, contenidos ni por sus respectivas políticas de
+                privacidad y términos de uso.
               </p>
             </section>
+
+            <section class="legal-bloque">
+              <h2>10. Disponibilidad del Sitio y Limitación de Responsabilidad</h2>
+              <p>
+                Biodac SpA procura mantener el Sitio actualizado y operativo, pero no garantiza su disponibilidad
+                ininterrumpida ni la ausencia absoluta de errores técnicos temporales. El uso del Sitio y de la
+                información en él contenida es de exclusiva responsabilidad del visitante.
+              </p>
+            </section>
+
+            <section class="legal-bloque">
+              <h2>11. Modificaciones y Legislación Aplicable</h2>
+              <p>
+                Biodac SpA se reserva el derecho de actualizar o modificar estos Términos y Condiciones en cualquier
+                momento; las modificaciones entrarán en vigencia desde su publicación en el Sitio. Cualquier
+                controversia relacionada con el uso del Sitio se regirá por las leyes de la República de Chile y será
+                sometida a los tribunales ordinarios de justicia competentes en Chile, sin perjuicio de las normas
+                imperativas de protección al consumidor que resulten aplicables.
+              </p>
+            </section>
+
+            <p class="legal-fecha"><em>Última actualización: 30 de diciembre de 2026.</em></p>
           </div>
 
           <footer class="legal-documento__pie">
@@ -269,8 +196,7 @@ import { RouterLink } from '@angular/router';
       </div>
     </section>
   `,
-  styles: [`
-    .seccion-legal {
+  styles: [`    .seccion-legal {
       padding: 3rem 0 5rem 0;
     }
 
@@ -329,8 +255,9 @@ import { RouterLink } from '@angular/router';
     }
 
     .legal-documento__titulo {
-      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
       margin-bottom: 0;
+      line-height: 1.22;
     }
 
     .legal-documento__secciones {
@@ -372,6 +299,26 @@ import { RouterLink } from '@angular/router';
       text-decoration: underline;
     }
 
+    .legal-bloque code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--color-verde-claro);
+      color: var(--color-verde-profundo);
+      padding: 0.12rem 0.4rem;
+      border-radius: 5px;
+    }
+
+    .legal-advertencia {
+      margin: 0.85rem 0;
+      padding: 1rem 1.2rem;
+      background-color: #f6faf7;
+      border-left: 4px solid var(--color-verde-salvia);
+      border-radius: 0 12px 12px 0;
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--color-verde-profundo);
+    }
+
     .legal-lista {
       margin: 0 0 0.85rem 0;
       padding-left: 1.35rem;
@@ -387,9 +334,10 @@ import { RouterLink } from '@angular/router';
       margin-bottom: 0;
     }
 
-    .legal-lista--sin-vineta {
-      list-style: none;
-      padding-left: 0.75rem;
+    .legal-fecha {
+      margin: 0.5rem 0 0 0;
+      font-size: 0.9rem;
+      color: var(--color-gris-texto);
     }
 
     @media (max-width: 767px) {

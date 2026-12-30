@@ -38,7 +38,6 @@
   }
 }
 
-/* Fallback para navegadores sin View Transitions API */
 .layout-app__contenido--adelante {
   animation: fallbackEntrarDerecha 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
 }

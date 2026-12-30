@@ -1,8 +1,6 @@
-<!-- SECCIÓN 1: HERO -->
 <section class="seccion seccion-hero">
   <div class="contenedor seccion-hero__contenedor">
-    
-    <!-- Columna Izquierda: Mensaje y Acciones -->
+
     <div class="seccion-hero__contenido" appReveal="fade-up" [revealDuration]="800">
       <h1 class="seccion-hero__titulo">Salud, pureza y bienestar natural.</h1>
       <p class="seccion-hero__subtitulo">
@@ -22,13 +20,12 @@
         </a>
       </div>
 
-      <!-- Chips Rápidos a las 3 Líneas de Suplementos -->
       <div class="seccion-hero__filtros">
         <span class="seccion-hero__filtros-etiqueta">Explorar por línea:</span>
         <div class="seccion-hero__chips">
           @for (filtro of filtrosRapidos; track filtro.queryParam) {
-            <a [routerLink]="['/catalogo']" 
-               [queryParams]="{ filtro: filtro.queryParam }" 
+            <a [routerLink]="['/catalogo']"
+               [queryParams]="{ filtro: filtro.queryParam }"
                class="etiqueta chip-filtro">
               {{ filtro.label }}
             </a>
@@ -40,7 +37,6 @@
   </div>
 </section>
 
-<!-- SECCIÓN 2: QUÉ HACEMOS -->
 <section class="seccion seccion--clara seccion-que-hacemos">
   <div class="contenedor">
     <div class="seccion-que-hacemos__bloque" appReveal="fade-up">
@@ -50,7 +46,6 @@
         En Pranalab desarrollamos, formulamos y elaboramos suplementos alimentarios, comprometidos con la calidad, la seguridad y la confianza en cada producto. Trabajamos con formulaciones innovadoras y certificación sanitaria, buscando ofrecer productos que respondan a las necesidades de nuestros clientes.
       </p>
 
-      <!-- 3 Pilares Fundamentales -->
       <div class="seccion-que-hacemos__pilares">
         <div class="pilar-card">
           <div class="pilar-card__icono">📦</div>
@@ -72,11 +67,10 @@
   </div>
 </section>
 
-<!-- SECCIÓN 3: SECCIÓN DE CONFIANZA -->
 <section class="seccion seccion-confianza">
   <div class="contenedor">
     <div class="seccion-confianza__grid">
-      
+
       <div class="tarjeta-confianza" appReveal="fade-up" [revealDelay]="0">
         <div class="tarjeta-confianza__icono">🚚</div>
         <div class="tarjeta-confianza__info">
@@ -105,7 +99,6 @@
   </div>
 </section>
 
-<!-- SECCIÓN 4: RECOMENDACIONES DESTACADAS (CARRUSEL 1 POR 1) -->
 <section class="seccion seccion--clara seccion-recomendaciones">
   <div class="contenedor">
     <div class="seccion__encabezado-centro" appReveal="fade-up">
@@ -116,16 +109,14 @@
       </p>
     </div>
 
-    <!-- Carrusel Interactivo de Recomendaciones -->
     <div class="carrusel-recomendaciones"
          (mouseenter)="pausarAutoplay()"
          (mouseleave)="reanudarAutoplay()"
          appReveal="fade-up">
-      
-      <!-- Botón Anterior -->
-      <button type="button" 
-              class="carrusel-btn carrusel-btn--prev" 
-              (click)="anteriorRecomendacion()" 
+
+      <button type="button"
+              class="carrusel-btn carrusel-btn--prev"
+              (click)="anteriorRecomendacion()"
               aria-label="Recomendación anterior"
               title="Anterior">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -133,27 +124,25 @@
         </svg>
       </button>
 
-      <!-- Contenedor del Slide Activo -->
       <div class="carrusel-viewport">
         @for (item of recomendaciones; track item.id; let idx = $index) {
-          <div class="carrusel-slide" 
+          <div class="carrusel-slide"
                [class.carrusel-slide--activo]="idx === indiceActual()"
                [attr.aria-hidden]="idx !== indiceActual()">
-            
+
             <div class="carrusel-tarjeta">
-              <!-- Visual de la infografía -->
+
               <div class="carrusel-tarjeta__visual">
-                <img [src]="item.imagen" 
-                     [alt]="item.nombre" 
+                <img [src]="item.imagen"
+                     [alt]="item.nombre"
                      class="carrusel-tarjeta__img" />
               </div>
 
-              <!-- Información y llamada de acción -->
               <div class="carrusel-tarjeta__detalle">
                 <span class="etiqueta carrusel-tarjeta__badge">{{ item.badge }}</span>
                 <h3 class="carrusel-tarjeta__titulo">{{ item.nombre }}</h3>
                 <p class="carrusel-tarjeta__desc">{{ item.subtitulo }}</p>
-                
+
                 <div class="carrusel-tarjeta__acciones">
                   <a [routerLink]="item.slug ? ['/catalogo', item.slug] : ['/catalogo']" class="boton boton--primario">
                     <span>Ver producto en Catálogo</span>
@@ -170,10 +159,9 @@
         }
       </div>
 
-      <!-- Botón Siguiente -->
-      <button type="button" 
-              class="carrusel-btn carrusel-btn--next" 
-              (click)="siguienteRecomendacion()" 
+      <button type="button"
+              class="carrusel-btn carrusel-btn--next"
+              (click)="siguienteRecomendacion()"
               aria-label="Recomendación siguiente"
               title="Siguiente">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -183,11 +171,10 @@
 
     </div>
 
-    <!-- Indicadores / Dots -->
     <div class="carrusel-indicadores">
       @for (item of recomendaciones; track item.id; let idx = $index) {
-        <button type="button" 
-                class="carrusel-dot" 
+        <button type="button"
+                class="carrusel-dot"
                 [class.carrusel-dot--activo]="idx === indiceActual()"
                 (click)="irARecomendacion(idx)"
                 [attr.aria-label]="'Ir a recomendación ' + (idx + 1) + ': ' + item.nombre">
@@ -199,7 +186,6 @@
   </div>
 </section>
 
-<!-- SECCIÓN 5: DIFERENCIADORES -->
 <section class="seccion seccion-diferenciadores">
   <div class="contenedor">
     <div class="seccion__encabezado-centro" appReveal="fade-up">
@@ -211,7 +197,7 @@
     </div>
 
     <div class="seccion-diferenciadores__grid">
-      
+
       <div class="tarjeta seccion-diferenciadores__item" appReveal="fade-up" [revealDelay]="0">
         <div class="seccion-diferenciadores__icono-wrapper">
           <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -254,7 +240,6 @@
   </div>
 </section>
 
-<!-- SECCIÓN 6: CATÁLOGO DESTACADO -->
 <section class="seccion seccion--clara seccion-destacados">
   <div class="contenedor">
     <div class="seccion__encabezado-centro" appReveal="fade-up">
@@ -265,7 +250,6 @@
       </p>
     </div>
 
-    <!-- Grid de Productos Reales -->
     <div class="seccion-destacados__grid">
       @for (producto of productosDestacados; track producto.id; let i = $index) {
         <div appReveal="fade-up" [revealDelay]="i * 100">
@@ -274,7 +258,6 @@
       }
     </div>
 
-    <!-- Botón al Catálogo Completo -->
     <div class="seccion-destacados__acciones" appReveal="fade-up">
       <a routerLink="/catalogo" class="boton boton--primario seccion-destacados__boton">
         <span>Ver catálogo completo</span>
@@ -288,7 +271,6 @@
   </div>
 </section>
 
-<!-- SECCIÓN 7: BANNER CTA FINAL -->
 <section class="seccion seccion-cta-home">
   <div class="contenedor">
     <div class="tarjeta cta-home-caja" appReveal="fade-up">

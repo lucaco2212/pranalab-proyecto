@@ -28,8 +28,7 @@ export type TipoBadge = 'nuevo' | 'destacado' | 'con-receta' | 'venta-directa';
       }
     </span>
   `,
-  styles: [`
-    .badge-tipo {
+  styles: [`    .badge-tipo {
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.03em;

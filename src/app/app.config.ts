@@ -45,7 +45,6 @@ export const appConfig: ApplicationConfig = {
           const rutaOrigen = obtenerPathCompleto(from);
           const rutaDestino = obtenerPathCompleto(to);
 
-          // Evitar animación al cambiar únicamente filtros/búsqueda en la misma página
           if (rutaOrigen === rutaDestino) {
             transition.skipTransition();
             return;
