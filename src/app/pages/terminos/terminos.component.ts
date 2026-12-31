@@ -38,7 +38,7 @@ import { RouterLink } from '@angular/router';
               <p>
                 El Sitio es administrado por <strong>Biodac SpA</strong>, RUT <strong>77.186.663-8</strong>, sociedad
                 constituida en la República de Chile, representada legalmente por
-                <strong>Alfonso Alejandro Cerda Sosa</strong>.
+                <strong>Diego Alfonso Eliseo Cerda Muñoz</strong>.
               </p>
               <p>
                 Para consultas, cotizaciones, compras o solicitudes relacionadas con el Sitio y sus productos, los
@@ -358,4 +358,4 @@ import { RouterLink } from '@angular/router';
     }
   `]
 })
-export class TerminosComponent {}
+export class TerminosComponent { }

@@ -22,6 +22,7 @@
             @for (imgSrc of [imagenSeleccionada || prod.imagenes[0]]; track imgSrc) {
               <img [src]="imgSrc"
                    [alt]="prod.nombre"
+                   decoding="async"
                    class="producto-visual-caja__img producto-anim-img" />
             }
           </div>
@@ -87,10 +88,10 @@
               <div class="producto-ficha-info__texto">
                 @if (prod.descripcionParrafos && prod.descripcionParrafos.length > 0) {
                   @for (parrafo of prod.descripcionParrafos; track $index; let i = $index) {
-                    <p class="producto-anim-parrafo" [style.animationDelay.ms]="340 + i * 140">{{ parrafo }}</p>
+                    <p class="producto-anim-parrafo" [style.animationDelay.ms]="140 + i * 55">{{ parrafo }}</p>
                   }
                 } @else {
-                  <p class="producto-anim-parrafo" [style.animationDelay.ms]="340">{{ prod.descripcionCorta }}</p>
+                  <p class="producto-anim-parrafo" [style.animationDelay.ms]="140">{{ prod.descripcionCorta }}</p>
                 }
               </div>
             </div>
@@ -100,42 +101,42 @@
               <div class="producto-especificaciones">
 
                 @if (prod.contenido) {
-                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="720">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="280">
                     <span class="producto-especificacion__label">Contenido:</span>
                     <span class="producto-especificacion__valor">{{ prod.contenido }}</span>
                   </div>
                 }
 
                 @if (prod.modoUso) {
-                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="790">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="320">
                     <span class="producto-especificacion__label">Modo de uso / Posología:</span>
                     <span class="producto-especificacion__valor">{{ prod.modoUso }}</span>
                   </div>
                 }
 
                 @if (prod.composicion) {
-                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="860">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="360">
                     <span class="producto-especificacion__label">Composición:</span>
                     <span class="producto-especificacion__valor">{{ prod.composicion }}</span>
                   </div>
                 }
 
                 @if (prod.almacenamiento) {
-                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="930">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="400">
                     <span class="producto-especificacion__label">Almacenamiento:</span>
                     <span class="producto-especificacion__valor">{{ prod.almacenamiento }}</span>
                   </div>
                 }
 
                 @if (prod.vencimiento) {
-                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="1000">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="440">
                     <span class="producto-especificacion__label">Vencimiento:</span>
                     <span class="producto-especificacion__valor">{{ prod.vencimiento }}</span>
                   </div>
                 }
 
                 @if (prod.clasificacion) {
-                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="1070">
+                  <div class="producto-especificacion producto-anim-spec" [style.animationDelay.ms]="480">
                     <span class="producto-especificacion__label">Condición de venta:</span>
                     <span class="producto-especificacion__valor">
                       {{ prod.clasificacion === 'venta-directa' ? 'Venta Directa (Sin Receta Médica)' : 'Bajo Receta Médica' }}

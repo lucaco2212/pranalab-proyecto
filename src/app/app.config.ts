@@ -45,7 +45,7 @@ export const appConfig: ApplicationConfig = {
           const rutaOrigen = obtenerPathCompleto(from);
           const rutaDestino = obtenerPathCompleto(to);
 
-          if (rutaOrigen === rutaDestino) {
+          if (rutaOrigen === rutaDestino || rutaDestino.startsWith('/catalogo/')) {
             transition.skipTransition();
             return;
           }

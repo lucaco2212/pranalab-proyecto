@@ -37,7 +37,7 @@ import { RouterLink } from '@angular/router';
               <ul class="legal-lista">
                 <li><strong>Razón social:</strong> Biodac SpA</li>
                 <li><strong>RUT:</strong> 77.186.663-8</li>
-                <li><strong>Representante legal:</strong> Alfonso Alejandro Cerda Sosa</li>
+                <li><strong>Representante legal:</strong> Diego Alfonso Eliseo Cerda Muñoz</li>
                 <li>
                   <strong>Correo electrónico:</strong>
                   <a href="mailto:acerda@biodac.cl">acerda&#64;biodac.cl</a>
@@ -403,4 +403,4 @@ import { RouterLink } from '@angular/router';
     }
   `]
 })
-export class PrivacidadComponent {}
+export class PrivacidadComponent { }
