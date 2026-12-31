@@ -9,5 +9,5 @@ import { RouterLink } from '@angular/router';
   styleUrls: ['./footer.component.scss']
 })
 export class FooterComponent {
-  currentYear = new Date().getFullYear();
+  currentYear = 2027;
 }
